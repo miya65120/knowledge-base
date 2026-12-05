@@ -1,0 +1,32 @@
+{
+  "title": "轻资产创业实战知识库",
+  "subtitle": "面向小团队的科学试错作战手册：从需求验证、市场测试、营销获客到可扩展运营体系。",
+  "order": 1,
+  "cover": "assets/images/00-readme-roadmap.png",
+  "stages": [
+    {
+      "href": "01-需求验证/理论框架.html",
+      "meta": "Stage 01 · 还在想法阶段",
+      "title": "需求验证",
+      "desc": "避开 42% 创业死因，用访谈与三层闯关确认「真痛点」"
+    },
+    {
+      "href": "02-市场测试/理论框架.html",
+      "meta": "Stage 02 · 有了 MVP 原型",
+      "title": "市场测试",
+      "desc": "评估 TAM/SAM/SOM 盘子，通过着陆页测出最优定价"
+    },
+    {
+      "href": "03-营销获客/理论框架.html",
+      "meta": "Stage 03 · 找到 PMF 之后",
+      "title": "营销获客",
+      "desc": "用内容、社群、裂变与 SEO 构建小团队自增长引擎"
+    },
+    {
+      "href": "04-运营体系/理论框架.html",
+      "meta": "Stage 04 · 开始规模化扩张",
+      "title": "运营体系",
+      "desc": "通过 SOP 流程化、自动化与 AARRR 乘法公式实现复利"
+    }
+  ]
+}

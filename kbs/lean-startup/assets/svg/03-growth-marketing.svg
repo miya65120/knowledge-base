@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.65"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- Ambient science glows -->
+  <circle cx="1320" cy="180" r="340" fill="url(#glowTeal)"/>
+  <circle cx="240" cy="740" r="320" fill="url(#glowOrange)"/>
+
+  <!-- Top editorial frame & header -->
+  <rect x="48" y="40" width="1504" height="820" rx="28" fill="none" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7"/>
+  <rect x="84" y="76" width="132" height="36" rx="18" fill="#0F172A"/>
+  <text x="150" y="100" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC" letter-spacing="1">Stage 03</text>
+
+  <text x="236" y="103" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="34" font-weight="700" fill="#0F172A">营销获客理论框架：小团队的 PMF 阀门与自增长引擎</text>
+  <text x="84" y="144" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" font-weight="400" fill="#475569">大公司烧钱买流量，小团队用「内容、社群、裂变、SEO」构建低成本增长复利</text>
+
+  <line x1="84" y1="168" x2="1516" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+
+
+  <!-- Left: PMF Gatekeeper (Leaking Bucket vs Magnetic Beacon) -->
+  <g transform="translate(84, 200)" filter="url(#cardShadow)">
+    <rect width="680" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">第一法则：没找到 PMF 前，禁止盲目烧钱推广</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">获客成本高 = 没找到 PMF / 人群错 / 渠道错 / 漏水桶效应</text>
+
+    <!-- Leaking Bucket warning -->
+    <rect x="36" y="106" width="608" height="200" rx="16" fill="#FEF2F2" stroke="#FECACA"/>
+    <text x="60" y="140" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#B91C1C">✕ 没找到 PMF 就投放 = 给漏水桶灌水</text>
+    <!-- Bucket illustration -->
+    <g transform="translate(80, 160)">
+      <path d="M 10 10 L 90 10 L 80 110 L 20 110 Z" fill="#FFFFFF" stroke="#EF4444" stroke-width="3.5"/>
+      <path d="M 18 75 L 82 75 L 80 108 L 20 108 Z" fill="#FCA5A5" opacity="0.6"/>
+      <!-- Water drops leaking out -->
+      <circle cx="96" cy="82" r="5" fill="#EF4444"/>
+      <circle cx="106" cy="96" r="4" fill="#EF4444"/>
+      <circle cx="8" cy="86" r="4.5" fill="#EF4444"/>
+      <text x="145" y="40" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#991B1B">次周留存 &lt; 20% · 停止推广立刻停止增长</text>
+      <text x="145" y="70" font-family="PingFang SC, sans-serif" font-size="14" fill="#7F1D1D">正确动作：回到产品 → 访谈最爱你的 10 个核心用户</text>
+      <text x="145" y="96" font-family="PingFang SC, sans-serif" font-size="14" fill="#7F1D1D">先把次周留存做到 &gt; 40%，再谈规模化获客</text>
+    </g>
+
+    <!-- PMF Magnetic Beacon -->
+    <rect x="36" y="328" width="608" height="222" rx="16" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.5"/>
+    <text x="60" y="362" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#0F766E">✓ 找到 PMF 的核心信号：停掉广告依然有自然增长</text>
+    <g transform="translate(60, 386)">
+      <rect x="0" y="0" width="176" height="136" rx="14" fill="#FFFFFF" stroke="#99F6E4"/>
+      <text x="88" y="48" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="30" font-weight="800" fill="#0D9488">&gt; 40%</text>
+      <text x="88" y="80" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#0F172A">次周留存率</text>
+      <text x="88" y="106" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#64748B">用户形成使用习惯</text>
+
+      <rect x="192" y="0" width="176" height="136" rx="14" fill="#FFFFFF" stroke="#99F6E4"/>
+      <text x="280" y="48" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="30" font-weight="800" fill="#0D9488">&gt; 50</text>
+      <text x="280" y="80" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#0F172A">NPS 净推荐值</text>
+      <text x="280" y="106" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#64748B">用户主动口碑传播</text>
+
+      <rect x="384" y="0" width="176" height="136" rx="14" fill="#FFFFFF" stroke="#99F6E4"/>
+      <text x="472" y="48" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="26" font-weight="800" fill="#0D9488">5% / 20%</text>
+      <text x="472" y="80" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#0F172A">付费转化率</text>
+      <text x="472" y="106" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#64748B">B2C ≥5% · B2B ≥20%</text>
+    </g>
+  </g>
+
+  <!-- Right: Small Team 3 Principles & 4 Zero-Cost Growth Engines -->
+  <g transform="translate(796, 200)" filter="url(#cardShadow)">
+    <rect width="720" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">2 人小团队的增长策略：拼机制，不拼预算</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">三大原则：时间 &gt; 金钱 · 聚焦 1-2 个渠道做到极致 · 杠杆 &gt; 线性堆人力</text>
+
+    <!-- Growth Engine Cards -->
+    <g transform="translate(36, 108)">
+      <rect x="0" y="0" width="314" height="172" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <circle cx="40" cy="40" r="20" fill="#0D9488"/>
+      <text x="40" y="46" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="74" y="46" font-family="PingFang SC, sans-serif" font-size="19" font-weight="700" fill="#0F172A">干货内容营销</text>
+      <text x="24" y="84" font-family="PingFang SC, sans-serif" font-size="14" fill="#334155">• 不写软文，输出真实解决方案</text>
+      <text x="24" y="110" font-family="PingFang SC, sans-serif" font-size="14" fill="#334155">• 知乎 / 小红书 / 公众号 / B站</text>
+      <text x="24" y="142" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#0D9488">见效：3-6 个月 · 长期复利流量</text>
+
+      <rect x="334" y="0" width="314" height="172" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <circle cx="374" cy="40" r="20" fill="#4F46E5"/>
+      <text x="374" y="46" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="408" y="46" font-family="PingFang SC, sans-serif" font-size="19" font-weight="700" fill="#0F172A">精准社群深耕</text>
+      <text x="358" y="84" font-family="PingFang SC, sans-serif" font-size="14" fill="#334155">• 在目标人群聚集地先提供价值</text>
+      <text x="358" y="110" font-family="PingFang SC, sans-serif" font-size="14" fill="#334155">• 建立专家信任后再引导试用</text>
+      <text x="358" y="142" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#4F46E5">见效：1-3 个月 · 适合高客单价</text>
+
+      <rect x="0" y="192" width="314" height="172" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <circle cx="40" cy="232" r="20" fill="#EA580C"/>
+      <text x="40" y="238" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="74" y="238" font-family="PingFang SC, sans-serif" font-size="19" font-weight="700" fill="#0F172A">产品内口碑裂变</text>
+      <text x="24" y="276" font-family="PingFang SC, sans-serif" font-size="14" fill="#334155">• 双向激励（老带新双方得利）</text>
+      <text x="24" y="302" font-family="PingFang SC, sans-serif" font-size="14" fill="#334155">• 协作网络效应 / 成果分享海报</text>
+      <text x="24" y="334" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#EA580C">前提：PMF 成立 · 边际成本趋零</text>
+
+      <rect x="334" y="192" width="314" height="172" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <circle cx="374" cy="232" r="20" fill="#D97706"/>
+      <text x="374" y="238" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">4</text>
+      <text x="408" y="238" font-family="PingFang SC, sans-serif" font-size="19" font-weight="700" fill="#0F172A">SEO 搜索被动获客</text>
+      <text x="358" y="276" font-family="PingFang SC, sans-serif" font-size="14" fill="#334155">• 围绕用户高频搜索痛点词布局</text>
+      <text x="358" y="302" font-family="PingFang SC, sans-serif" font-size="14" fill="#334155">• 免费小工具矩阵吸引精准搜索</text>
+      <text x="358" y="334" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#D97706">特点：前期投入，后续自动获客</text>
+    </g>
+
+    <!-- Bottom takeaway -->
+    <rect x="36" y="496" width="648" height="58" rx="14" fill="#0F172A"/>
+    <text x="360" y="531" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">小团队增长公式：聚焦 1 个核心渠道 × 设计自增长飞轮 = 越跑越省钱</text>
+  </g>
+
+
+  <!-- Subtle bottom footer -->
+  <text x="84" y="832" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" fill="#64748B">轻资产创业实战知识库 · 科普图解系列</text>
+  <text x="1516" y="832" text-anchor="end" font-family="SF Mono, Menlo, Monaco, monospace" font-size="14" fill="#94A3B8">ACTION &gt; PERFECTION · DATA &gt; OPINION</text>
+</svg>

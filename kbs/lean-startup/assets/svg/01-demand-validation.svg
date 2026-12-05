@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.65"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- Ambient science glows -->
+  <circle cx="1320" cy="180" r="340" fill="url(#glowTeal)"/>
+  <circle cx="240" cy="740" r="320" fill="url(#glowOrange)"/>
+
+  <!-- Top editorial frame & header -->
+  <rect x="48" y="40" width="1504" height="820" rx="28" fill="none" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7"/>
+  <rect x="84" y="76" width="132" height="36" rx="18" fill="#0F172A"/>
+  <text x="150" y="100" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC" letter-spacing="1">Stage 01</text>
+
+  <text x="236" y="103" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="34" font-weight="700" fill="#0F172A">需求验证理论框架：避开 42% 创业失败的首要陷阱</text>
+  <text x="84" y="144" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" font-weight="400" fill="#475569">先确认「真痛点存在」，再做「最小方案」，最后验证「付费意愿」</text>
+
+  <line x1="84" y1="168" x2="1516" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+
+
+  <!-- Left: CB Insights 42% Warning & Iceberg/Filter -->
+  <g transform="translate(84, 200)" filter="url(#cardShadow)">
+    <rect width="620" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">创业第一杀手：做了没人要的东西</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">CB Insights 创业失败原因统计 · 需求验证是一切的起点</text>
+
+    <!-- Horizontal Bar Chart -->
+    <g transform="translate(36, 110)">
+      <text x="0" y="22" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#0F172A">42% · 没有市场需求（No Market Need）</text>
+      <rect x="0" y="34" width="548" height="32" rx="8" fill="#F1F5F9"/>
+      <rect x="0" y="34" width="460" height="32" rx="8" fill="url(#orangeGrad)"/>
+      <text x="476" y="56" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#EA580C">Top 1 死因</text>
+
+      <text x="0" y="102" font-family="PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#334155">29% · 现金流耗尽（往往由第 1 项导致）</text>
+      <rect x="0" y="114" width="548" height="24" rx="8" fill="#F1F5F9"/>
+      <rect x="0" y="114" width="318" height="24" rx="8" fill="#64748B"/>
+
+      <text x="0" y="172" font-family="PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#334155">23% · 团队不匹配</text>
+      <rect x="0" y="184" width="548" height="24" rx="8" fill="#F1F5F9"/>
+      <rect x="0" y="184" width="252" height="24" rx="8" fill="#94A3B8"/>
+    </g>
+
+    <!-- True vs Fake Pain Points -->
+    <g transform="translate(36, 344)">
+      <rect x="0" y="0" width="264" height="206" rx="16" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.5"/>
+      <text x="20" y="34" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#0F766E">✓ 真问题（强信号）</text>
+      <text x="20" y="70" font-family="PingFang SC, sans-serif" font-size="14" fill="#134E4A">• 用户正在主动找替代方案</text>
+      <text x="20" y="100" font-family="PingFang SC, sans-serif" font-size="14" fill="#134E4A">• 愿意付出真金白银或时间</text>
+      <text x="20" y="130" font-family="PingFang SC, sans-serif" font-size="14" fill="#134E4A">• 高频发生，现有方案很痛苦</text>
+      <text x="20" y="160" font-family="PingFang SC, sans-serif" font-size="14" fill="#134E4A">• 谈到痛点时有明显情绪波动</text>
+      <text x="20" y="190" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#0D9488">问「过去的行为」，不问未来</text>
+
+      <rect x="284" y="0" width="264" height="206" rx="16" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.5"/>
+      <text x="304" y="34" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#B91C1C">✕ 伪需求（噪音陷阱）</text>
+      <text x="304" y="70" font-family="PingFang SC, sans-serif" font-size="14" fill="#7F1D1D">• 朋友礼貌性夸奖「很不错」</text>
+      <text x="304" y="100" font-family="PingFang SC, sans-serif" font-size="14" fill="#7F1D1D">• 问卷说需要，上线却不付费</text>
+      <text x="304" y="130" font-family="PingFang SC, sans-serif" font-size="14" fill="#7F1D1D">• 偶尔遇到，现有方案凑合用</text>
+      <text x="304" y="160" font-family="PingFang SC, sans-serif" font-size="14" fill="#7F1D1D">• 闭门开发 6 个月憋大招</text>
+      <text x="304" y="190" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#DC2626">「说好」≠「真买单」</text>
+    </g>
+  </g>
+
+  <!-- Right: 3-Level Sequential Validation Ladder -->
+  <g transform="translate(736, 200)" filter="url(#cardShadow)">
+    <rect width="780" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">需求验证三层闯关模型（严禁跳级）</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">必须按顺序逐级通关，跳过任何一步都是盲目冒险</text>
+
+    <!-- Level 1 -->
+    <g transform="translate(36, 108)">
+      <rect width="708" height="126" rx="18" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2"/>
+      <rect x="20" y="22" width="110" height="82" rx="14" fill="url(#orangeGrad)"/>
+      <text x="75" y="58" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#FFEDD5">LEVEL 1</text>
+      <text x="75" y="84" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">问题验证</text>
+      <text x="152" y="44" font-family="PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#7C2D12">这个问题真的存在吗？够不够痛？</text>
+      <text x="152" y="74" font-family="PingFang SC, sans-serif" font-size="15" fill="#9A3412">方法：20~50 人深度访谈 · 观察真实工作流 · 竞品与搜索量</text>
+      <text x="152" y="102" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#EA580C">过关线：≥70% 目标用户确认有痛点，且已有不完美的替代做法</text>
+    </g>
+
+    <path d="M 390 236 L 390 264" stroke="#334155" stroke-width="3" marker-end="url(#arrowNavy)"/>
+
+    <!-- Level 2 -->
+    <g transform="translate(36, 268)">
+      <rect width="708" height="126" rx="18" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="2"/>
+      <rect x="20" y="22" width="110" height="82" rx="14" fill="url(#tealGrad)"/>
+      <text x="75" y="58" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#CCFBF1">LEVEL 2</text>
+      <text x="75" y="84" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">方案验证</text>
+      <text x="152" y="44" font-family="PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#134E4A">我们的方案真能解决吗？用户会重复用吗？</text>
+      <text x="152" y="74" font-family="PingFang SC, sans-serif" font-size="15" fill="#115E59">方法：概念原型 Mockup → 1~2 周极简 MVP → 追踪真实留存行为</text>
+      <text x="152" y="102" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#0D9488">过关线：比现有方案明显更好用 · 次周留存率 &gt; 30% · NPS &gt; 0</text>
+    </g>
+
+    <path d="M 390 396 L 390 424" stroke="#334155" stroke-width="3" marker-end="url(#arrowNavy)"/>
+
+    <!-- Level 3 -->
+    <g transform="translate(36, 428)">
+      <rect width="708" height="126" rx="18" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="2"/>
+      <rect x="20" y="22" width="110" height="82" rx="14" fill="url(#indigoGrad)"/>
+      <text x="75" y="58" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#E0E7FF">LEVEL 3</text>
+      <text x="75" y="84" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">商业验证</text>
+      <text x="152" y="44" font-family="PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#1E1B4B">用户愿意真金白银付钱吗？商业模式可持续吗？</text>
+      <text x="152" y="74" font-family="PingFang SC, sans-serif" font-size="15" fill="#312E81">方法：预售测试 / 付费转化实验 / 测算 LTV 与 CAC 单位经济模型</text>
+      <text x="152" y="102" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">过关线：用户愿意付出成本（钱、时间、习惯改变）才是真需求</text>
+    </g>
+  </g>
+
+
+  <!-- Subtle bottom footer -->
+  <text x="84" y="832" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" fill="#64748B">轻资产创业实战知识库 · 科普图解系列</text>
+  <text x="1516" y="832" text-anchor="end" font-family="SF Mono, Menlo, Monaco, monospace" font-size="14" fill="#94A3B8">ACTION &gt; PERFECTION · DATA &gt; OPINION</text>
+</svg>

@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.65"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- Ambient science glows -->
+  <circle cx="1320" cy="180" r="340" fill="url(#glowTeal)"/>
+  <circle cx="240" cy="740" r="320" fill="url(#glowOrange)"/>
+
+  <!-- Top editorial frame & header -->
+  <rect x="48" y="40" width="1504" height="820" rx="28" fill="none" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7"/>
+  <rect x="84" y="76" width="132" height="36" rx="18" fill="#0F172A"/>
+  <text x="150" y="100" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC" letter-spacing="1">科普总览</text>
+
+  <text x="236" y="103" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="34" font-weight="700" fill="#0F172A">轻资产创业实战路线图：从想法到可扩展系统的四步实验法</text>
+  <text x="84" y="144" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" font-weight="400" fill="#475569">核心理念不是「不花钱」，而是用最小实验成本换取确定性，拒绝沉没成本绑架</text>
+
+  <line x1="84" y1="168" x2="1516" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+
+
+  <!-- Connecting trajectory curve -->
+  <path d="M 220 500 C 420 500, 420 340, 560 340 C 700 340, 700 500, 860 500 C 1020 500, 1020 320, 1180 320 C 1300 320, 1340 270, 1410 245"
+        fill="none" stroke="#0D9488" stroke-width="5" stroke-dasharray="12 8" marker-end="url(#arrowTeal)"/>
+
+  <!-- Stage 1 -->
+  <g transform="translate(105, 360)" filter="url(#cardShadow)">
+    <rect width="265" height="275" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect width="265" height="10" rx="5" fill="url(#orangeGrad)"/>
+    <circle cx="132" cy="86" r="44" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2"/>
+    <!-- Magnifying glass icon -->
+    <circle cx="126" cy="80" r="20" fill="none" stroke="#EA580C" stroke-width="4.5"/>
+    <line x1="140" y1="94" x2="158" y2="112" stroke="#EA580C" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="126" cy="80" r="7" fill="#FB923C" opacity="0.4"/>
+    <rect x="90" y="144" width="84" height="24" rx="12" fill="#FFEDD5"/>
+    <text x="132" y="161" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#C2410C">STAGE 01</text>
+    <text x="132" y="198" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="24" font-weight="700" fill="#0F172A">需求验证</text>
+    <text x="132" y="226" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" fill="#475569">还在想法阶段</text>
+    <text x="132" y="250" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#EA580C">确认「有人真要」</text>
+  </g>
+
+  <!-- Stage 2 -->
+  <g transform="translate(430, 210)" filter="url(#cardShadow)">
+    <rect width="265" height="275" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect width="265" height="10" rx="5" fill="url(#amberGrad)"/>
+    <circle cx="132" cy="86" r="44" fill="#FEFCE8" stroke="#FDE047" stroke-width="2"/>
+    <!-- Lab flask icon -->
+    <path d="M 122 58 L 142 58 M 126 58 L 126 74 L 110 105 C 108 109 111 113 115 113 L 149 113 C 153 113 156 109 154 105 L 138 74 L 138 58"
+          fill="none" stroke="#D97706" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 116 96 L 148 96 L 152 106 C 153 109 151 111 148 111 L 116 111 C 113 111 111 109 112 106 Z" fill="#FBBF24" opacity="0.65"/>
+    <rect x="90" y="144" width="84" height="24" rx="12" fill="#FEF3C7"/>
+    <text x="132" y="161" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#B45309">STAGE 02</text>
+    <text x="132" y="198" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="24" font-weight="700" fill="#0F172A">市场测试</text>
+    <text x="132" y="226" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" fill="#475569">有了 MVP 原型</text>
+    <text x="132" y="250" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#D97706">验证规模与定价</text>
+  </g>
+
+  <!-- Stage 3 -->
+  <g transform="translate(755, 360)" filter="url(#cardShadow)">
+    <rect width="265" height="275" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect width="265" height="10" rx="5" fill="url(#tealGrad)"/>
+    <circle cx="132" cy="86" r="44" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="2"/>
+    <!-- Network / Viral icon -->
+    <circle cx="132" cy="86" r="10" fill="#0D9488"/>
+    <circle cx="106" cy="70" r="6" fill="#14B8A6"/>
+    <circle cx="158" cy="70" r="6" fill="#14B8A6"/>
+    <circle cx="106" cy="104" r="6" fill="#14B8A6"/>
+    <circle cx="158" cy="104" r="6" fill="#14B8A6"/>
+    <line x1="132" y1="86" x2="106" y2="70" stroke="#0D9488" stroke-width="3"/>
+    <line x1="132" y1="86" x2="158" y2="70" stroke="#0D9488" stroke-width="3"/>
+    <line x1="132" y1="86" x2="106" y2="104" stroke="#0D9488" stroke-width="3"/>
+    <line x1="132" y1="86" x2="158" y2="104" stroke="#0D9488" stroke-width="3"/>
+    <rect x="90" y="144" width="84" height="24" rx="12" fill="#CCFBF1"/>
+    <text x="132" y="161" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#0F766E">STAGE 03</text>
+    <text x="132" y="198" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="24" font-weight="700" fill="#0F172A">营销获客</text>
+    <text x="132" y="226" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" fill="#475569">找到 PMF 之后</text>
+    <text x="132" y="250" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#0D9488">低成本自增长引擎</text>
+  </g>
+
+  <!-- Stage 4 -->
+  <g transform="translate(1080, 210)" filter="url(#cardShadow)">
+    <rect width="265" height="275" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect width="265" height="10" rx="5" fill="url(#indigoGrad)"/>
+    <circle cx="132" cy="86" r="44" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="2"/>
+    <!-- Precision Gear + Trend icon -->
+    <circle cx="122" cy="90" r="16" fill="none" stroke="#4F46E5" stroke-width="4.5" stroke-dasharray="6 4"/>
+    <circle cx="122" cy="90" r="6" fill="#4F46E5"/>
+    <circle cx="148" cy="74" r="11" fill="none" stroke="#6366F1" stroke-width="3.5" stroke-dasharray="5 3"/>
+    <circle cx="148" cy="74" r="4" fill="#6366F1"/>
+    <rect x="90" y="144" width="84" height="24" rx="12" fill="#E0E7FF"/>
+    <text x="132" y="161" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#4338CA">STAGE 04</text>
+    <text x="132" y="198" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="24" font-weight="700" fill="#0F172A">运营体系</text>
+    <text x="132" y="226" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" fill="#475569">开始规模化扩张</text>
+    <text x="132" y="250" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#4F46E5">SOP 自动化与复制</text>
+  </g>
+
+  <!-- Rocket launch icon at top right -->
+  <g transform="translate(1415, 200) rotate(32)">
+    <path d="M 0 -40 C 18 -15, 18 20, 12 36 L -12 36 C -18 20, -18 -15, 0 -40 Z" fill="url(#navyGrad)"/>
+    <circle cx="0" cy="-6" r="7" fill="#38BDF8"/>
+    <path d="M -12 18 L -24 36 L -10 34 Z" fill="#F97316"/>
+    <path d="M 12 18 L 24 36 L 10 34 Z" fill="#F97316"/>
+    <path d="M -7 38 L 0 58 L 7 38 Z" fill="#FBBF24"/>
+  </g>
+
+  <!-- Bottom 6-step scientific workflow strip -->
+  <g transform="translate(105, 680)" filter="url(#softShadow)">
+    <rect width="1390" height="108" rx="18" fill="#0F172A"/>
+    <text x="34" y="42" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#5EEAD4">科学决策闭环 · 每个决策都不凭感觉</text>
+    <g transform="translate(34, 62)">
+      <rect x="0" y="0" width="185" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="92" y="20" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" fill="#F8FAFC">1. 提出可验证假设</text>
+      <path d="M 193 15 L 213 15" stroke="#5EEAD4" stroke-width="2" marker-end="url(#arrowTeal)"/>
+
+      <rect x="223" y="0" width="185" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="315" y="20" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" fill="#F8FAFC">2. 设计最小实验</text>
+      <path d="M 416 15 L 436 15" stroke="#5EEAD4" stroke-width="2" marker-end="url(#arrowTeal)"/>
+
+      <rect x="446" y="0" width="185" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="538" y="20" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" fill="#F8FAFC">3. 快速冲刺执行</text>
+      <path d="M 639 15 L 659 15" stroke="#5EEAD4" stroke-width="2" marker-end="url(#arrowTeal)"/>
+
+      <rect x="669" y="0" width="185" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="761" y="20" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" fill="#F8FAFC">4. 收集真实数据</text>
+      <path d="M 862 15 L 882 15" stroke="#5EEAD4" stroke-width="2" marker-end="url(#arrowTeal)"/>
+
+      <rect x="892" y="0" width="205" height="30" rx="8" fill="#0D9488"/>
+      <text x="994" y="20" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">5. 继续 / 调整 / 放弃</text>
+      <path d="M 1105 15 L 1125 15" stroke="#5EEAD4" stroke-width="2" marker-end="url(#arrowTeal)"/>
+
+      <rect x="1135" y="0" width="185" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="1227" y="20" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" fill="#F8FAFC">6. 沉淀学习日志</text>
+    </g>
+  </g>
+
+
+  <!-- Subtle bottom footer -->
+  <text x="84" y="832" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" fill="#64748B">轻资产创业实战知识库 · 科普图解系列</text>
+  <text x="1516" y="832" text-anchor="end" font-family="SF Mono, Menlo, Monaco, monospace" font-size="14" fill="#94A3B8">ACTION &gt; PERFECTION · DATA &gt; OPINION</text>
+</svg>

@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.65"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- Ambient science glows -->
+  <circle cx="1320" cy="180" r="340" fill="url(#glowTeal)"/>
+  <circle cx="240" cy="740" r="320" fill="url(#glowOrange)"/>
+
+  <!-- Top editorial frame & header -->
+  <rect x="48" y="40" width="1504" height="820" rx="28" fill="none" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7"/>
+  <rect x="84" y="76" width="132" height="36" rx="18" fill="#0F172A"/>
+  <text x="150" y="100" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC" letter-spacing="1">核心认知</text>
+
+  <text x="236" y="103" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="34" font-weight="700" fill="#0F172A">轻资产创业的本质：在不确定性中保持最大灵活性</text>
+  <text x="84" y="144" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" font-weight="400" fill="#475569">轻资产 ≠ 不花钱或自己全干，而是把钱花在「买认知」和「高杠杆验证」上</text>
+
+  <line x1="84" y1="168" x2="1516" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+
+
+  <!-- Left Card: Heavy vs Light Physics Lever -->
+  <g transform="translate(84, 200)" filter="url(#cardShadow)">
+    <rect width="700" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">物理隐喻：杠杆思维 vs 沉没成本陷阱</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">核心定义：在没有确定性之前，保持最大灵活性</text>
+
+    <!-- Heavy trap zone -->
+    <rect x="36" y="102" width="628" height="170" rx="16" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.5"/>
+    <text x="58" y="135" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#B91C1C">重资产模式：固定成本锁死（设备 / 场地 / 囤库存）</text>
+    <!-- Heavy anchor blocks -->
+    <g transform="translate(64, 158)">
+      <rect x="0" y="22" width="76" height="62" rx="8" fill="#94A3B8"/>
+      <rect x="18" y="6" width="40" height="16" rx="4" fill="#64748B"/>
+      <text x="38" y="58" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">设备</text>
+      <rect x="96" y="22" width="76" height="62" rx="8" fill="#94A3B8"/>
+      <text x="134" y="58" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">库存</text>
+      <rect x="192" y="22" width="76" height="62" rx="8" fill="#94A3B8"/>
+      <text x="230" y="58" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">自建</text>
+      <path d="M 296 52 L 350 52" stroke="#DC2626" stroke-width="3" marker-end="url(#arrowOrange)"/>
+      <text x="372" y="44" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#991B1B">沉没成本巨大</text>
+      <text x="372" y="70" font-family="PingFang SC, sans-serif" font-size="14" fill="#B91C1C">一旦判断失误，船大难掉头</text>
+    </g>
+
+    <!-- Light lever zone -->
+    <rect x="36" y="294" width="628" height="256" rx="16" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.5"/>
+    <text x="58" y="328" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#0F766E">轻资产杠杆：用 10% 投入撬动 100% 结果</text>
+
+    <!-- Lever diagram -->
+    <g transform="translate(65, 355)">
+      <!-- Fulcrum triangle -->
+      <polygon points="220,145 190,180 250,180" fill="#0F172A"/>
+      <text x="220" y="172" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#5EEAD4">支点</text>
+      <!-- Tilted lever beam -->
+      <line x1="60" y1="90" x2="365" y2="165" stroke="#0D9488" stroke-width="10" stroke-linecap="round"/>
+      <!-- Small input (right) -->
+      <circle cx="355" cy="135" r="24" fill="url(#orangeGrad)"/>
+      <text x="355" y="140" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">10%</text>
+      <text x="355" y="102" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" font-weight="600" fill="#C2410C">轻量实验投入</text>
+      <!-- Large output lifted (left) -->
+      <circle cx="88" cy="52" r="46" fill="url(#tealGrad)"/>
+      <text x="88" y="50" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">100%</text>
+      <text x="88" y="72" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="12" fill="#CCFBF1">可复制增长</text>
+
+      <!-- Four leverage badges on right -->
+      <g transform="translate(396, 6)">
+        <rect x="0" y="0" width="198" height="36" rx="10" fill="#FFFFFF" stroke="#5EEAD4"/>
+        <text x="99" y="23" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13.5" font-weight="600" fill="#0F766E">① 产品杠杆（零边际成本）</text>
+        <rect x="0" y="46" width="198" height="36" rx="10" fill="#FFFFFF" stroke="#5EEAD4"/>
+        <text x="99" y="69" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13.5" font-weight="600" fill="#0F766E">② 流量杠杆（内容复利）</text>
+        <rect x="0" y="92" width="198" height="36" rx="10" fill="#FFFFFF" stroke="#5EEAD4"/>
+        <text x="99" y="115" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13.5" font-weight="600" fill="#0F766E">③ 信任杠杆（口碑背书）</text>
+        <rect x="0" y="138" width="198" height="36" rx="10" fill="#FFFFFF" stroke="#5EEAD4"/>
+        <text x="99" y="161" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13.5" font-weight="600" fill="#0F766E">④ 资本杠杆（预售融资）</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right Card: 4 Levels & Validation Pyramid -->
+  <g transform="translate(816, 200)" filter="url(#cardShadow)">
+    <rect width="700" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">进化阶梯：轻资产创业的四个层次</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">验证金字塔：每层验证通过后，才进入下一层投入</text>
+
+    <!-- 4 ascending stepped cards -->
+    <g transform="translate(36, 106)">
+      <rect x="0" y="0" width="628" height="84" rx="14" fill="#EEF2FF" stroke="#C7D2FE"/>
+      <rect x="16" y="18" width="84" height="48" rx="10" fill="#4F46E5"/>
+      <text x="58" y="48" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Level 4</text>
+      <text x="120" y="38" font-family="PingFang SC, sans-serif" font-size="19" font-weight="700" fill="#1E1B4B">系统化复制 · 流程 SOP × 数据驱动 × 模块化</text>
+      <text x="120" y="64" font-family="PingFang SC, sans-serif" font-size="14" fill="#4338CA">不依赖单个能人，跑通的路径写成文档即可快速复制（如麦当劳标准体系）</text>
+
+      <rect x="0" y="98" width="628" height="84" rx="14" fill="#F0FDFA" stroke="#99F6E4"/>
+      <rect x="16" y="116" width="84" height="48" rx="10" fill="#0D9488"/>
+      <text x="58" y="146" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Level 3</text>
+      <text x="120" y="136" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#134E4A">杠杆思维 · 把「做一次」升级为「做一次用 N 次」</text>
+      <text x="120" y="162" font-family="PingFang SC, sans-serif" font-size="14" fill="#0F766E">代码、内容、SOP、渠道都是可复利资产，睡着时也在创造价值</text>
+
+      <rect x="0" y="196" width="628" height="84" rx="14" fill="#FFFBEB" stroke="#FDE68A"/>
+      <rect x="16" y="214" width="84" height="48" rx="10" fill="#D97706"/>
+      <text x="58" y="244" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Level 2</text>
+      <text x="120" y="234" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#78350F">验证优先 · 访谈 → 着陆页 → MVP → 完整产品</text>
+      <text x="120" y="260" font-family="PingFang SC, sans-serif" font-size="14" fill="#B45309">超过 1 万元或 1 周的投入前，必须先跑通一个轻量验证实验</text>
+
+      <rect x="0" y="294" width="628" height="84" rx="14" fill="#FFF7ED" stroke="#FED7AA"/>
+      <rect x="16" y="312" width="84" height="48" rx="10" fill="#EA580C"/>
+      <text x="58" y="342" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Level 1</text>
+      <text x="120" y="332" font-family="PingFang SC, sans-serif" font-size="19" font-weight="700" fill="#7C2D12">借用资源 · 借平台流量、云服务与第三方工具</text>
+      <text x="120" y="358" font-family="PingFang SC, sans-serif" font-size="14" fill="#C2410C">只自建核心竞争力，非核心环节全部外包或采用按需付费服务</text>
+    </g>
+
+    <!-- Formula bar -->
+    <rect x="36" y="504" width="628" height="54" rx="12" fill="#0F172A"/>
+    <text x="350" y="537" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">轻资产公式 ＝ 快速验证 × 杠杆思维 × 系统复制</text>
+  </g>
+
+
+  <!-- Subtle bottom footer -->
+  <text x="84" y="832" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" fill="#64748B">轻资产创业实战知识库 · 科普图解系列</text>
+  <text x="1516" y="832" text-anchor="end" font-family="SF Mono, Menlo, Monaco, monospace" font-size="14" fill="#94A3B8">ACTION &gt; PERFECTION · DATA &gt; OPINION</text>
+</svg>

@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.65"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- Ambient science glows -->
+  <circle cx="1320" cy="180" r="340" fill="url(#glowTeal)"/>
+  <circle cx="240" cy="740" r="320" fill="url(#glowOrange)"/>
+
+  <!-- Top editorial frame & header -->
+  <rect x="48" y="40" width="1504" height="820" rx="28" fill="none" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7"/>
+  <rect x="84" y="76" width="132" height="36" rx="18" fill="#0F172A"/>
+  <text x="150" y="100" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC" letter-spacing="1">核心方法论</text>
+
+  <text x="236" y="103" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="34" font-weight="700" fill="#0F172A">精益创业核心理念：用最短实验周期验证商业假设</text>
+  <text x="84" y="144" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" font-weight="400" fill="#475569">Build-Measure-Learn 飞轮：把「猜测」变成「可测量的科学实验」</text>
+
+  <line x1="84" y1="168" x2="1516" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+
+
+  <!-- Left: Build-Measure-Learn Scientific Flywheel -->
+  <g transform="translate(84, 200)" filter="url(#cardShadow)">
+    <rect width="740" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">精益科学飞轮：Build → Measure → Learn</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">核心转变：从「按商业计划书闭门执行」转向「快速验证一系列假设」</text>
+
+    <!-- Circular Flywheel -->
+    <g transform="translate(370, 345)">
+      <circle cx="0" cy="0" r="185" fill="none" stroke="#E2E8F0" stroke-width="26"/>
+      <!-- 3 colored arcs -->
+      <path d="M 0 -185 A 185 185 0 0 1 160 92" fill="none" stroke="#0D9488" stroke-width="26" stroke-linecap="round"/>
+      <path d="M 160 92 A 185 185 0 0 1 -160 92" fill="none" stroke="#F97316" stroke-width="26" stroke-linecap="round"/>
+      <path d="M -160 92 A 185 185 0 0 1 0 -185" fill="none" stroke="#4F46E5" stroke-width="26" stroke-linecap="round"/>
+
+      <!-- Center hub -->
+      <circle cx="0" cy="0" r="95" fill="#0F172A"/>
+      <text x="0" y="-12" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#5EEAD4">最小循环周期</text>
+      <text x="0" y="16" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" fill="#E2E8F0">越快转完一圈</text>
+      <text x="0" y="38" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" fill="#E2E8F0">越早避开风险</text>
+
+      <!-- Node 1: IDEA -> BUILD (Top) -->
+      <g transform="translate(-115, -238)">
+        <rect width="230" height="86" rx="16" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5" filter="url(#softShadow)"/>
+        <text x="115" y="30" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#0F766E">1. BUILD 构建 MVP</text>
+        <text x="115" y="54" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#475569">烟雾测试 / 单功能原型</text>
+        <text x="115" y="74" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="12" fill="#0D9488">1-2周见用户，只做核心价值</text>
+      </g>
+
+      <!-- Node 2: MEASURE (Bottom Right) -->
+      <g transform="translate(88, 72)">
+        <rect width="230" height="86" rx="16" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.5" filter="url(#softShadow)"/>
+        <text x="115" y="30" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#C2410C">2. MEASURE 测量数据</text>
+        <text x="115" y="54" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#475569">看「用户做不做」而非喜欢</text>
+        <text x="115" y="74" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="12" fill="#EA580C">留存率 / 转化率 / 付费意愿</text>
+      </g>
+
+      <!-- Node 3: LEARN (Bottom Left) -->
+      <g transform="translate(-318, 72)">
+        <rect width="230" height="86" rx="16" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5" filter="url(#softShadow)"/>
+        <text x="115" y="30" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#4338CA">3. LEARN 验证学习</text>
+        <text x="115" y="54" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#475569">对照阈值做客观决策</text>
+        <text x="115" y="74" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="12" fill="#4F46E5">转向 Pivot vs 坚持 Persevere</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right: Vanity vs Actionable + Decision Thresholds -->
+  <g transform="translate(856, 200)" filter="url(#cardShadow)">
+    <rect width="660" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">数据显微镜：别被「虚荣指标」欺骗</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">收集数据不是目的，做出「继续 / 调整 / 转向」决策才是</text>
+
+    <!-- Comparison cards -->
+    <g transform="translate(36, 104)">
+      <rect x="0" y="0" width="284" height="205" rx="16" fill="#FEF2F2" stroke="#FECACA"/>
+      <text x="20" y="36" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#B91C1C">✕ 虚荣指标（别只看这个）</text>
+      <line x1="20" y1="52" x2="264" y2="52" stroke="#FCA5A5" stroke-width="1"/>
+      <text x="20" y="84" font-family="PingFang SC, sans-serif" font-size="15" fill="#7F1D1D">• 累计总注册用户数</text>
+      <text x="20" y="114" font-family="PingFang SC, sans-serif" font-size="15" fill="#7F1D1D">• 总下载量 / 安装量</text>
+      <text x="20" y="144" font-family="PingFang SC, sans-serif" font-size="15" fill="#7F1D1D">• 页面浏览量（PV）</text>
+      <text x="20" y="174" font-family="PingFang SC, sans-serif" font-size="15" fill="#7F1D1D">• 表面粉丝数量</text>
+
+      <rect x="304" y="0" width="284" height="205" rx="16" fill="#F0FDFA" stroke="#99F6E4"/>
+      <text x="324" y="36" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#0F766E">✓ 可操作指标（真信号）</text>
+      <line x1="324" y1="52" x2="568" y2="52" stroke="#5EEAD4" stroke-width="1"/>
+      <text x="324" y="84" font-family="PingFang SC, sans-serif" font-size="15" fill="#134E4A">• 次日 / 次周 / 月留存率</text>
+      <text x="324" y="114" font-family="PingFang SC, sans-serif" font-size="15" fill="#134E4A">• DAU / MAU 活跃比值</text>
+      <text x="324" y="144" font-family="PingFang SC, sans-serif" font-size="15" fill="#134E4A">• 核心漏斗付费转化率</text>
+      <text x="324" y="174" font-family="PingFang SC, sans-serif" font-size="15" fill="#134E4A">• 净推荐值（NPS）</text>
+    </g>
+
+    <!-- Decision Thresholds -->
+    <g transform="translate(36, 336)">
+      <text x="0" y="20" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#0F172A">假设决策阈值示例（以次周留存率为例）</text>
+
+      <rect x="0" y="38" width="588" height="54" rx="12" fill="#ECFDF5" stroke="#6EE7B7"/>
+      <circle cx="28" cy="65" r="10" fill="#10B981"/>
+      <text x="52" y="71" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#065F46">&gt; 40% → 需求成立 → 加大投入，扩展功能与获客</text>
+
+      <rect x="0" y="104" width="588" height="54" rx="12" fill="#FFFBEB" stroke="#FCD34D"/>
+      <circle cx="28" cy="131" r="10" fill="#F59E0B"/>
+      <text x="52" y="137" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#78350F">20% ~ 40% → 有需求但体验差 → 优化核心流程</text>
+
+      <rect x="0" y="170" width="588" height="54" rx="12" fill="#FEF2F2" stroke="#FCA5A5"/>
+      <circle cx="28" cy="197" r="10" fill="#EF4444"/>
+      <text x="52" y="203" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#991B1B">&lt; 20% → 假设不成立 → 果断转向（Pivot）或放弃</text>
+    </g>
+  </g>
+
+
+  <!-- Subtle bottom footer -->
+  <text x="84" y="832" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" fill="#64748B">轻资产创业实战知识库 · 科普图解系列</text>
+  <text x="1516" y="832" text-anchor="end" font-family="SF Mono, Menlo, Monaco, monospace" font-size="14" fill="#94A3B8">ACTION &gt; PERFECTION · DATA &gt; OPINION</text>
+</svg>

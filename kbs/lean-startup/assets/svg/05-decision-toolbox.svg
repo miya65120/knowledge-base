@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.65"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- Ambient science glows -->
+  <circle cx="1320" cy="180" r="340" fill="url(#glowTeal)"/>
+  <circle cx="240" cy="740" r="320" fill="url(#glowOrange)"/>
+
+  <!-- Top editorial frame & header -->
+  <rect x="48" y="40" width="1504" height="820" rx="28" fill="none" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7"/>
+  <rect x="84" y="76" width="132" height="36" rx="18" fill="#0F172A"/>
+  <text x="150" y="100" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC" letter-spacing="1">实战工具箱</text>
+
+  <text x="236" y="103" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="34" font-weight="700" fill="#0F172A">核心决策模板：用量化检查清单告别拍脑袋</text>
+  <text x="84" y="144" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" font-weight="400" fill="#475569">内含 PMF 12 项体检、Sean Ellis 测试与 4 维转向决策矩阵，填空即用</text>
+
+  <line x1="84" y1="168" x2="1516" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+
+
+  <!-- Left: PMF 12-Point Gauge & Sean Ellis 40% Rule -->
+  <g transform="translate(84, 200)" filter="url(#cardShadow)">
+    <rect width="690" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">仪表盘 1：PMF 季度体检雷达（满分 12 项）</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">定量指标 + Sean Ellis 测试 + 定性用户信号，拒绝自我感觉良好</text>
+
+    <!-- Semicircle gauge visual -->
+    <g transform="translate(345, 275)">
+      <path d="M -160 0 A 160 160 0 0 1 -55 -150" fill="none" stroke="#EF4444" stroke-width="26" stroke-linecap="round"/>
+      <path d="M -42 -154 A 160 160 0 0 1 65 -146" fill="none" stroke="#F59E0B" stroke-width="26" stroke-linecap="round"/>
+      <path d="M 78 -140 A 160 160 0 0 1 160 0" fill="none" stroke="#10B981" stroke-width="26" stroke-linecap="round"/>
+      <!-- Needle pointing to green without crossing center text -->
+      <line x1="0" y1="0" x2="112" y2="-88" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="14" fill="#0F172A"/>
+      <rect x="-78" y="-114" width="156" height="62" rx="14" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.5"/>
+      <text x="0" y="-82" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="25" font-weight="800" fill="#0F766E">≥ 9 / 12</text>
+      <text x="0" y="-60" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#0D9488">找到 PMF 达标线</text>
+      <text x="-155" y="34" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#DC2626">&lt;6 项：未达标</text>
+      <text x="0" y="34" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#D97706">6-8 项：接近 PMF</text>
+      <text x="155" y="34" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#059669">≥9 项：可扩张</text>
+    </g>
+
+    <!-- Sean Ellis Test box -->
+    <rect x="36" y="348" width="618" height="202" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="60" y="384" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Sean Ellis 黄金一问：「如果明天产品关闭，你会怎样？」</text>
+    <g transform="translate(60, 408)">
+      <text x="0" y="20" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#0F766E">非常失望</text>
+      <rect x="92" y="4" width="330" height="24" rx="8" fill="#E2E8F0"/>
+      <rect x="92" y="4" width="180" height="24" rx="8" fill="url(#tealGrad)"/>
+      <text x="436" y="21" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#0D9488">≥ 40% 即过关</text>
+
+      <text x="0" y="62" font-family="PingFang SC, sans-serif" font-size="15" fill="#475569">有点失望</text>
+      <rect x="92" y="46" width="330" height="22" rx="8" fill="#E2E8F0"/>
+      <rect x="92" y="46" width="115" height="22" rx="8" fill="#94A3B8"/>
+
+      <text x="0" y="102" font-family="PingFang SC, sans-serif" font-size="15" fill="#475569">无所谓</text>
+      <rect x="92" y="86" width="330" height="22" rx="8" fill="#E2E8F0"/>
+      <rect x="92" y="86" width="65" height="22" rx="8" fill="#CBD5E1"/>
+    </g>
+  </g>
+
+  <!-- Right: Pivot Decision Radar (4 Signals) -->
+  <g transform="translate(806, 200)" filter="url(#cardShadow)">
+    <rect width="710" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">仪表盘 2：转向决策信号灯（4 维扫描）</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">当核心指标连续 3 个月不达标，立即用 4 个客观信号决定是否转向（Pivot）</text>
+
+    <g transform="translate(36, 108)">
+      <rect x="0" y="0" width="308" height="156" rx="16" fill="#FFF7ED" stroke="#FDBA74"/>
+      <text x="22" y="36" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#C2410C">信号 1 · 用户真实反馈</text>
+      <text x="22" y="68" font-family="PingFang SC, sans-serif" font-size="14" fill="#7C2D12">• 嘴上说不错但实际不用</text>
+      <text x="22" y="96" font-family="PingFang SC, sans-serif" font-size="14" fill="#7C2D12">• 实际用法和设想完全不同</text>
+      <text x="22" y="124" font-family="PingFang SC, sans-serif" font-size="14" fill="#7C2D12">• 说需要但坚决不肯付费</text>
+
+      <rect x="330" y="0" width="308" height="156" rx="16" fill="#FEF2F2" stroke="#FCA5A5"/>
+      <text x="352" y="36" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#B91C1C">信号 2 · 数据趋势预警</text>
+      <text x="352" y="68" font-family="PingFang SC, sans-serif" font-size="14" fill="#7F1D1D">• 连续 3 个月指标停滞或下滑</text>
+      <text x="352" y="96" font-family="PingFang SC, sans-serif" font-size="14" fill="#7F1D1D">• 多次优化仍无显著改善</text>
+      <text x="352" y="124" font-family="PingFang SC, sans-serif" font-size="14" fill="#7F1D1D">• CAC 上升且 LTV / CAC &lt; 2</text>
+
+      <rect x="0" y="176" width="308" height="156" rx="16" fill="#EEF2FF" stroke="#A5B4FC"/>
+      <text x="22" y="212" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#4338CA">信号 3 · 外部市场变化</text>
+      <text x="22" y="244" font-family="PingFang SC, sans-serif" font-size="14" fill="#312E81">• 竞品推出压倒性更好方案</text>
+      <text x="22" y="272" font-family="PingFang SC, sans-serif" font-size="14" fill="#312E81">• 目标市场需求明显萎缩</text>
+      <text x="22" y="300" font-family="PingFang SC, sans-serif" font-size="14" fill="#312E81">• 底层技术或政策窗口切换</text>
+
+      <rect x="330" y="176" width="308" height="156" rx="16" fill="#FFFBEB" stroke="#FCD34D"/>
+      <text x="352" y="212" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#B45309">信号 4 · 团队与跑道</text>
+      <text x="352" y="244" font-family="PingFang SC, sans-serif" font-size="14" fill="#78350F">• 团队长期陷入消耗看不到希望</text>
+      <text x="352" y="272" font-family="PingFang SC, sans-serif" font-size="14" fill="#78350F">• 现金流跑道不足 6 个月</text>
+      <text x="352" y="300" font-family="PingFang SC, sans-serif" font-size="14" fill="#78350F">• 需要果断止损保留火种</text>
+    </g>
+
+    <!-- Final Decision Matrix -->
+    <g transform="translate(36, 462)">
+      <rect width="638" height="90" rx="14" fill="#0F172A"/>
+      <text x="28" y="32" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#5EEAD4">转向裁决标准（达标信号数）：</text>
+      <text x="28" y="58" font-family="PingFang SC, sans-serif" font-size="14" fill="#F8FAFC">≥ 3 个 → 强烈建议转向（从 10 种类型中选 1-2 个）</text>
+      <text x="28" y="79" font-family="PingFang SC, sans-serif" font-size="14" fill="#CBD5E1">2 个 → 预警评估   |   &lt; 2 个 → 继续优化核心体验，暂不转向</text>
+    </g>
+  </g>
+
+
+  <!-- Subtle bottom footer -->
+  <text x="84" y="832" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" fill="#64748B">轻资产创业实战知识库 · 科普图解系列</text>
+  <text x="1516" y="832" text-anchor="end" font-family="SF Mono, Menlo, Monaco, monospace" font-size="14" fill="#94A3B8">ACTION &gt; PERFECTION · DATA &gt; OPINION</text>
+</svg>

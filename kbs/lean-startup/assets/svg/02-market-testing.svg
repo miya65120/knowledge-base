@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.65"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- Ambient science glows -->
+  <circle cx="1320" cy="180" r="340" fill="url(#glowTeal)"/>
+  <circle cx="240" cy="740" r="320" fill="url(#glowOrange)"/>
+
+  <!-- Top editorial frame & header -->
+  <rect x="48" y="40" width="1504" height="820" rx="28" fill="none" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7"/>
+  <rect x="84" y="76" width="132" height="36" rx="18" fill="#0F172A"/>
+  <text x="150" y="100" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC" letter-spacing="1">Stage 02</text>
+
+  <text x="236" y="103" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="34" font-weight="700" fill="#0F172A">市场测试理论框架：大规模投入前先用最小成本测出真相</text>
+  <text x="84" y="144" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" font-weight="400" fill="#475569">通过 TAM/SAM/SOM 评估盘子大小，用价值定价与 Landing Page 实测最优商业参数</text>
+
+  <line x1="84" y1="168" x2="1516" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+
+
+  <!-- Left: TAM / SAM / SOM Concentric Target Model -->
+  <g transform="translate(84, 200)" filter="url(#cardShadow)">
+    <rect width="680" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">三层市场靶心模型：市场到底够不够大？</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">需求验证确认「有人要」，市场测试确认「市场够大、能赚钱、可持续」</text>
+
+    <!-- Concentric circles -->
+    <g transform="translate(230, 340)">
+      <circle cx="0" cy="0" r="185" fill="#EEF2FF" stroke="#818CF8" stroke-width="2.5"/>
+      <text x="0" y="-145" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#3730A3">TAM 总潜在市场</text>
+      <text x="0" y="-122" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#4F46E5">全球/全行业总规模</text>
+
+      <circle cx="0" cy="36" r="130" fill="#CCFBF1" stroke="#14B8A6" stroke-width="2.5"/>
+      <text x="0" y="-58" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#115E59">SAM 可服务市场</text>
+      <text x="0" y="-36" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#0F766E">当前产品与区域能覆盖</text>
+
+      <circle cx="0" cy="74" r="76" fill="url(#orangeGrad)"/>
+      <text x="0" y="68" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">SOM</text>
+      <text x="0" y="92" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" font-weight="600" fill="#FFEDD5">3年实际可拿下</text>
+    </g>
+
+    <!-- Threshold criteria on right -->
+    <g transform="translate(445, 165)">
+      <rect x="0" y="0" width="200" height="106" rx="14" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="16" y="30" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#3730A3">TAM 判断基准</text>
+      <text x="16" y="56" font-family="PingFang SC, sans-serif" font-size="14" fill="#334155">&lt; 10 亿 → 天花板过低</text>
+      <text x="16" y="80" font-family="PingFang SC, sans-serif" font-size="13" fill="#64748B">桌面研究 + 行业报告</text>
+
+      <rect x="0" y="128" width="200" height="106" rx="14" fill="#F0FDFA" stroke="#99F6E4"/>
+      <text x="16" y="158" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#0F766E">SAM 判断基准</text>
+      <text x="16" y="184" font-family="PingFang SC, sans-serif" font-size="14" fill="#134E4A">&lt; 1 亿 → 可做但上限小</text>
+      <text x="16" y="208" font-family="PingFang SC, sans-serif" font-size="13" fill="#0D9488">竞品营收与搜索指数</text>
+
+      <rect x="0" y="256" width="200" height="106" rx="14" fill="#FFF7ED" stroke="#FDBA74"/>
+      <text x="16" y="286" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#C2410C">SOM 判断基准</text>
+      <text x="16" y="312" font-family="PingFang SC, sans-serif" font-size="14" fill="#7C2D12">&lt; 1000 万 → 难规模化</text>
+      <text x="16" y="336" font-family="PingFang SC, sans-serif" font-size="13" fill="#EA580C">细分人群落地验证</text>
+    </g>
+  </g>
+
+  <!-- Right: Value-Based Pricing Scale & A/B Lab Flasks -->
+  <g transform="translate(796, 200)" filter="url(#cardShadow)">
+    <rect width="720" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">定价实验室：价值定价与低成本 A/B 测试</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">定价太低无法覆盖获客成本（LTV &lt; CAC）；定价太高导致转化骤降</text>
+
+    <!-- Value Pricing Box -->
+    <rect x="36" y="102" width="648" height="205" rx="18" fill="#0F172A"/>
+    <text x="64" y="140" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#5EEAD4">推荐策略：价值定价法（Value-Based Pricing）</text>
+    <rect x="64" y="158" width="592" height="56" rx="12" fill="#1E293B" stroke="#334155"/>
+    <text x="360" y="193" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#FBBF24">合理价格 ＝ 用户感知价值 × 30% ~ 40%</text>
+    <text x="64" y="246" font-family="PingFang SC, sans-serif" font-size="15" fill="#CBD5E1">示例：自动整理会议纪要每月帮用户省下 900 元时间成本</text>
+    <text x="64" y="274" font-family="PingFang SC, sans-serif" font-size="15" fill="#94A3B8">→ 合理定价区间 = 900 × 40% ≈ 360 元/月（覆盖 CAC 且留足利润空间）</text>
+
+    <!-- 3 Landing Page A/B Test Flasks -->
+    <text x="36" y="346" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Landing Page 价格实验：同一页面仅改价格，实测「价格 × 转化率 = 总收益」</text>
+
+    <g transform="translate(36, 368)">
+      <!-- Flask A -->
+      <rect x="0" y="0" width="202" height="184" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="101" y="36" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#475569">实验组 A · ¥99</text>
+      <circle cx="101" cy="86" r="30" fill="#E2E8F0"/>
+      <text x="101" y="92" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#334155">4.0%</text>
+      <text x="101" y="138" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" fill="#64748B">百人收益：¥396</text>
+      <text x="101" y="164" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#94A3B8">薄利但 LTV 偏低</text>
+
+      <!-- Flask B (Winner) -->
+      <rect x="223" y="0" width="202" height="184" rx="16" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.5"/>
+      <rect x="275" y="-12" width="98" height="24" rx="12" fill="#0D9488"/>
+      <text x="324" y="4" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">最优收益</text>
+      <text x="324" y="36" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#0F766E">实验组 B · ¥199</text>
+      <circle cx="324" cy="86" r="30" fill="#14B8A6"/>
+      <text x="324" y="92" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">3.2%</text>
+      <text x="324" y="138" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#0F766E">百人收益：¥637</text>
+      <text x="324" y="164" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#0D9488">中间档锚定效应最佳</text>
+
+      <!-- Flask C -->
+      <rect x="446" y="0" width="202" height="184" rx="16" fill="#FFF7ED" stroke="#FDBA74"/>
+      <text x="547" y="36" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#C2410C">实验组 C · ¥299</text>
+      <circle cx="547" cy="86" r="30" fill="#FED7AA"/>
+      <text x="547" y="92" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#9A3412">1.5%</text>
+      <text x="547" y="138" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" fill="#9A3412">百人收益：¥448</text>
+      <text x="547" y="164" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#EA580C">转化率明显下降</text>
+    </g>
+  </g>
+
+
+  <!-- Subtle bottom footer -->
+  <text x="84" y="832" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" fill="#64748B">轻资产创业实战知识库 · 科普图解系列</text>
+  <text x="1516" y="832" text-anchor="end" font-family="SF Mono, Menlo, Monaco, monospace" font-size="14" fill="#94A3B8">ACTION &gt; PERFECTION · DATA &gt; OPINION</text>
+</svg>

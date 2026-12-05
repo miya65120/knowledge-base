@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.65"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- Ambient science glows -->
+  <circle cx="1320" cy="180" r="340" fill="url(#glowTeal)"/>
+  <circle cx="240" cy="740" r="320" fill="url(#glowOrange)"/>
+
+  <!-- Top editorial frame & header -->
+  <rect x="48" y="40" width="1504" height="820" rx="28" fill="none" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7"/>
+  <rect x="84" y="76" width="132" height="36" rx="18" fill="#0F172A"/>
+  <text x="150" y="100" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC" letter-spacing="1">Stage 04</text>
+
+  <text x="236" y="103" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="34" font-weight="700" fill="#0F172A">运营体系理论框架：2 人团队如何搭出可扩展的增长机器</text>
+  <text x="84" y="144" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" font-weight="400" fill="#475569">用自动化、SOP 流程化与数据驱动，把一次性的劳动变成全天候复利系统</text>
+
+  <line x1="84" y1="168" x2="1516" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+
+
+  <!-- Top: AARRR Multiplicative Funnel Machine -->
+  <g transform="translate(84, 198)" filter="url(#cardShadow)">
+    <rect width="1432" height="290" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="46" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">运营增长的乘法效应：AARRR 全链路系统</text>
+    <text x="36" y="74" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">运营 ≠ 打杂或只管拉新，而是连接产品与用户，系统性撬动 5 个乘数环节</text>
+
+    <!-- 5 connected funnel stages -->
+    <g transform="translate(36, 100)">
+      <rect x="0" y="0" width="236" height="104" rx="16" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2"/>
+      <text x="118" y="34" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">A · Acquisition</text>
+      <text x="118" y="64" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">获客</text>
+      <text x="118" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#475569">让更多精准人知道</text>
+
+      <text x="257" y="60" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="24" font-weight="800" fill="#0D9488">×</text>
+
+      <rect x="278" y="0" width="236" height="104" rx="16" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="2"/>
+      <text x="396" y="34" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#0F766E">A · Activation</text>
+      <text x="396" y="64" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">激活率</text>
+      <text x="396" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#475569">引导体验 Aha 时刻</text>
+
+      <text x="535" y="60" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="24" font-weight="800" fill="#0D9488">×</text>
+
+      <rect x="556" y="0" width="236" height="104" rx="16" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="2"/>
+      <text x="674" y="34" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#4338CA">R · Retention</text>
+      <text x="674" y="64" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">留存率</text>
+      <text x="674" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#475569">养成习惯持续使用</text>
+
+      <text x="813" y="60" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="24" font-weight="800" fill="#0D9488">×</text>
+
+      <rect x="834" y="0" width="236" height="104" rx="16" fill="#FFFBEB" stroke="#FCD34D" stroke-width="2"/>
+      <text x="952" y="34" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#B45309">R · Revenue</text>
+      <text x="952" y="64" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">变现率</text>
+      <text x="952" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#475569">提升 LTV 与复购</text>
+
+      <text x="1091" y="60" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="24" font-weight="800" fill="#0D9488">×</text>
+
+      <rect x="1112" y="0" width="248" height="104" rx="16" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2"/>
+      <text x="1236" y="34" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#C2410C">R · Referral</text>
+      <text x="1236" y="64" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">推荐率</text>
+      <text x="1236" y="88" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#475569">老用户带来新用户</text>
+    </g>
+
+    <!-- Compound math bar -->
+    <rect x="36" y="220" width="1360" height="48" rx="12" fill="#0F172A"/>
+    <text x="716" y="250" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">复利效应：每个环节只需优化 +10% → 整体增长 = 1.1⁵ = 1.61（总产出提升 +61%！）</text>
+  </g>
+
+  <!-- Bottom 3 Principles -->
+  <g transform="translate(84, 512)">
+    <g filter="url(#cardShadow)">
+      <rect x="0" y="0" width="458" height="275" rx="20" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="0" y="0" width="458" height="8" rx="4" fill="url(#tealGrad)"/>
+      <text x="30" y="48" font-family="PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#0F766E">原则 1：自动化 &gt; 人工重复</text>
+      <text x="30" y="82" font-family="PingFang SC, sans-serif" font-size="15" fill="#334155">• 高频重复工作优先自动化（欢迎流、日报）</text>
+      <text x="30" y="114" font-family="PingFang SC, sans-serif" font-size="15" fill="#334155">• 中频重要工作半自动（工具 + 人工介入）</text>
+      <text x="30" y="146" font-family="PingFang SC, sans-serif" font-size="15" fill="#334155">• 低频需要创意的活动才保持纯人工</text>
+      <rect x="30" y="180" width="398" height="66" rx="12" fill="#F0FDFA"/>
+      <text x="229" y="210" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#0F766E">24 小时稳定运行，服务 1000 人与 1 万人成本趋同</text>
+      <text x="229" y="232" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#0D9488">做一次自动化配置，长期复用 N 次</text>
+    </g>
+
+    <g transform="translate(487, 0)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="458" height="275" rx="20" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="0" y="0" width="458" height="8" rx="4" fill="url(#indigoGrad)"/>
+      <text x="30" y="48" font-family="PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#4338CA">原则 2：流程化 &gt; 随机应变</text>
+      <text x="30" y="82" font-family="PingFang SC, sans-serif" font-size="15" fill="#334155">• Level 1：把步骤写成 SOP 文档</text>
+      <text x="30" y="114" font-family="PingFang SC, sans-serif" font-size="15" fill="#334155">• Level 2：把流程固化进协同工具</text>
+      <text x="30" y="146" font-family="PingFang SC, sans-serif" font-size="15" fill="#334155">• Level 3：机器按触发条件自动流转</text>
+      <rect x="30" y="180" width="398" height="66" rx="12" fill="#EEF2FF"/>
+      <text x="229" y="210" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#4338CA">新人看文档即可上手，质量不依赖个人状态</text>
+      <text x="229" y="232" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#4F46E5">Day 0 → Day 1 → Day 3 → Day 7 自动化激活链</text>
+    </g>
+
+    <g transform="translate(974, 0)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="458" height="275" rx="20" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="0" y="0" width="458" height="8" rx="4" fill="url(#orangeGrad)"/>
+      <text x="30" y="48" font-family="PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#C2410C">原则 3：数据驱动 &gt; 拍脑袋</text>
+      <text x="30" y="82" font-family="PingFang SC, sans-serif" font-size="15" fill="#334155">• 每天/每周追踪核心转化漏斗</text>
+      <text x="30" y="114" font-family="PingFang SC, sans-serif" font-size="15" fill="#334155">• 精确定位是哪个环节掉队（瓶颈）</text>
+      <text x="30" y="146" font-family="PingFang SC, sans-serif" font-size="15" fill="#334155">• 用 A/B 实验代替争论，持续调优</text>
+      <rect x="30" y="180" width="398" height="66" rx="12" fill="#FFF7ED"/>
+      <text x="229" y="210" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#C2410C">只有可测量，才能被稳定优化与复制</text>
+      <text x="229" y="232" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#EA580C">先找到漏斗最窄的一环，集中火力突破</text>
+    </g>
+  </g>
+
+
+  <!-- Subtle bottom footer -->
+  <text x="84" y="832" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" fill="#64748B">轻资产创业实战知识库 · 科普图解系列</text>
+  <text x="1516" y="832" text-anchor="end" font-family="SF Mono, Menlo, Monaco, monospace" font-size="14" fill="#94A3B8">ACTION &gt; PERFECTION · DATA &gt; OPINION</text>
+</svg>
