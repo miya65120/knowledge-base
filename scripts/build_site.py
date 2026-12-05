@@ -711,15 +711,6 @@ a:hover { text-decoration: underline; }
 }
 .kb-enter { color: var(--accent-strong); font-weight: 600; }
 
-.hub-guide {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 26px 30px;
-}
-.hub-guide h2 { margin: 0 0 12px; font-size: 1.25rem; }
-.hub-guide p { margin: 0 0 12px; color: var(--text-secondary); font-size: var(--text-sm); }
-
 /* 3-Column KB Layout */
 .layout {
   max-width: 1460px;
@@ -1532,11 +1523,6 @@ def build_global_hub_html(kbs: List[KnowledgeBase]) -> str:
 
       <section class="kb-grid" aria-label="全部知识库">
         {"".join(cards)}
-      </section>
-
-      <section class="hub-guide">
-        <h2>继续添加新知识库</h2>
-        <p>在仓库的 <code>kbs/</code> 目录下新建一个子目录（例如 <code>kbs/ai-product/</code>），放入你的 Markdown 文档和图片即可；推送到 <code>main</code> 分支后，GitHub Actions 会自动为你生成新的独立入口并收录到本页。</p>
       </section>
     </main>
     """
