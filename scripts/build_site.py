@@ -751,6 +751,7 @@ a:hover { text-decoration: underline; }
   padding: 6px 10px;
   border-radius: 8px;
   font-size: var(--text-sm);
+  line-height: 1.45;
   color: var(--text-secondary);
   border-left: 2px solid transparent;
   transition: background-color 150ms ease, color 150ms ease;
@@ -1338,7 +1339,12 @@ def build_sidebar(kb: KnowledgeBase, current_url: str, kb_prefix: str, hub_prefi
         for d in entries:
             url = d.rel_html.as_posix()
             active = " active" if url == current_url else ""
-            label = "总览说明 (README)" if d.rel_md.name == "README.md" else d.rel_md.stem
+            if d.rel_md.name == "README.md":
+                label = "总览说明 (README)"
+            elif re.search(r"[\u4e00-\u9fff]", d.rel_md.stem):
+                label = d.rel_md.stem
+            else:
+                label = d.title
             parts.append(
                 f'<li><a class="nav-link{active}" href="{kb_prefix}{html.escape(url)}">{html.escape(label)}</a></li>'
             )

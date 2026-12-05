@@ -1,0 +1,43 @@
+{
+  "title": "50+ 人生下半场生活指南",
+  "subtitle": "把年龄变成经验，把生活过成自己喜欢的样子 —— 涵盖健康管理、财务法律、心理关系、居住照护与 30 天落地行动计划。",
+  "order": 2,
+  "cover": "assets/ch00-second-half-mindset.jpg",
+  "stages": [
+    {
+      "href": "00-preface/00-why-second-half.html",
+      "meta": "序章 · 重新定义 50+",
+      "title": "自主生活重启",
+      "desc": "破除「准备变老」心态，把生活的主动权拿回自己手里"
+    },
+    {
+      "href": "01-health-management/01-regular-checkups.html",
+      "meta": "第一章 · 健康管理",
+      "title": "守住体力与健康基线",
+      "desc": "看懂核心体检指标、有氧力量平衡三件套、睡眠饮食与肌少症防治"
+    },
+    {
+      "href": "02-finance-and-law/01-cashflow-inventory.html",
+      "meta": "第二章 · 财务与法律",
+      "title": "让资产支持理想生活",
+      "desc": "现金流盘点、专属医疗备用金、遗嘱授权与防养老诈骗指南"
+    },
+    {
+      "href": "06-30-day-action-plan/week-1-health-finance-docs.html",
+      "meta": "行动篇 · 4 周落地",
+      "title": "30 天行动计划",
+      "desc": "从整理资料、调整作息运动到检查居家安全的每周实操清单"
+    }
+  ],
+  "section_meta": {
+    "00-preface": { "label": "序章 · 重新定义 50+", "desc": "破除被动变老心态，建立自主规划原则" },
+    "01-health-management": { "label": "01 · 健康管理", "desc": "把健康当作长期项目：体检、运动、饮食睡眠与慢病信号" },
+    "02-finance-and-law": { "label": "02 · 财务与法律", "desc": "现金流盘点、医疗备用金、继承授权与防诈骗指南" },
+    "03-mind-and-relationships": { "label": "03 · 心理与关系", "desc": "适应退休与空巢，建立舒服的亲友伴侣与社群边界" },
+    "04-living-and-care": { "label": "04 · 居住与照护", "desc": "居家防跌倒、适老改造、社区长照与高龄父母照护实战" },
+    "05-learning-and-engagement": { "label": "05 · 学习与参与", "desc": "认知活力、志愿分享、每周微目标与 AI / 慢旅居" },
+    "06-30-day-action-plan": { "label": "06 · 30 天行动计划", "desc": "每周一步，本月即可落地的实操清单" },
+    "07-faq-golden-questions": { "label": "07 · 高频黄金问题", "desc": "50+ 最常被问及的 10 个核心问题速查" },
+    "templates": { "label": "配套实用模板", "desc": "可直接填写使用的体检、居家安全、文档盘点与紧急联络卡" }
+  }
+}

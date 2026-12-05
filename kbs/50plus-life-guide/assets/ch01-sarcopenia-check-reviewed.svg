@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1365" height="768" viewBox="0 0 1365 768" role="img" aria-labelledby="title desc">
+  <title id="title">围绝经期、男性性腺功能与肌力变化的评估提示</title>
+  <desc id="desc">女性围绝经期症状可咨询医疗人员；男性不能凭疲乏判断睾酮低；起立、走路、提物能力下降时可请专业人员评估。筛查不等于诊断。</desc>
+  <rect width="1365" height="768" fill="#f5efdf"/>
+  <text x="682" y="88" text-anchor="middle" font-family="sans-serif" font-size="48" font-weight="700" fill="#264c3d">身体变化：记录线索，专业评估</text>
+  <text x="682" y="136" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#5f6f60">不要仅凭年龄、症状或一次自测自行诊断</text>
+  <g font-family="sans-serif">
+    <g transform="translate(46 184)">
+      <rect width="402" height="438" rx="26" fill="#fffdf7" stroke="#d8dfcf" stroke-width="3"/>
+      <circle cx="201" cy="70" r="42" fill="#f0dfd2"/>
+      <path d="M201 45c-20 0-30 18-30 35 0 11 5 18 9 24h42c5-7 9-13 9-24 0-18-10-35-30-35zm-18 68h36m-31 12h26" fill="none" stroke="#976c51" stroke-width="6" stroke-linecap="round"/>
+      <text x="201" y="164" text-anchor="middle" font-size="31" font-weight="700" fill="#264c3d">女性围绝经期</text>
+      <text x="201" y="216" text-anchor="middle" font-size="23" fill="#4e5d52">潮热、夜汗或月经变化</text>
+      <text x="201" y="253" text-anchor="middle" font-size="23" fill="#4e5d52">影响生活时可讨论治疗选择</text>
+      <text x="201" y="290" text-anchor="middle" font-size="21" fill="#4e5d52">激素与非激素方案因人而异</text>
+      <path d="M65 326h272" stroke="#e6dfcf" stroke-width="2"/>
+      <text x="201" y="366" text-anchor="middle" font-size="21" font-weight="700" fill="#8a5a38">绝经后出血：及时就医</text>
+    </g>
+    <g transform="translate(482 184)">
+      <rect width="402" height="438" rx="26" fill="#fffdf7" stroke="#d8dfcf" stroke-width="3"/>
+      <circle cx="201" cy="70" r="42" fill="#e8e4cf"/>
+      <path d="M201 42v58m-23-36h46m-41 43h36" stroke="#7c7549" stroke-width="7" stroke-linecap="round"/>
+      <text x="201" y="164" text-anchor="middle" font-size="31" font-weight="700" fill="#264c3d">男性性腺功能</text>
+      <text x="201" y="216" text-anchor="middle" font-size="23" fill="#4e5d52">疲乏、情绪或体重变化</text>
+      <text x="201" y="253" text-anchor="middle" font-size="23" fill="#4e5d52">不能单独说明睾酮偏低</text>
+      <text x="201" y="290" text-anchor="middle" font-size="21" fill="#4e5d52">评估需症状与重复检测结合</text>
+      <path d="M65 326h272" stroke="#e6dfcf" stroke-width="2"/>
+      <text x="201" y="366" text-anchor="middle" font-size="21" font-weight="700" fill="#8a5a38">勿自行使用“增睾”产品</text>
+    </g>
+    <g transform="translate(918 184)">
+      <rect width="402" height="438" rx="26" fill="#fffdf7" stroke="#d8dfcf" stroke-width="3"/>
+      <circle cx="201" cy="70" r="42" fill="#dcebd9"/>
+      <path d="M183 93l18-47 18 47m-29-17h22m-57 34h92" fill="none" stroke="#4b795c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="201" y="164" text-anchor="middle" font-size="31" font-weight="700" fill="#264c3d">肌力与日常功能</text>
+      <text x="201" y="216" text-anchor="middle" font-size="23" fill="#4e5d52">起立、步行或提物明显变难</text>
+      <text x="201" y="253" text-anchor="middle" font-size="23" fill="#4e5d52">记录变化，咨询专业人员</text>
+      <text x="201" y="290" text-anchor="middle" font-size="21" fill="#4e5d52">小腿围等只是筛查线索</text>
+      <path d="M65 326h272" stroke="#e6dfcf" stroke-width="2"/>
+      <text x="201" y="366" text-anchor="middle" font-size="21" font-weight="700" fill="#8a5a38">评估不等于自行确诊</text>
+    </g>
+  </g>
+  <text x="682" y="696" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#7a6d59">肌少症评估需结合肌力、肌肉量与身体功能；50+ 人群的适用标准并非一概相同</text>
+</svg>
