@@ -6,9 +6,9 @@
     "enabled": true
   },
   "pvuv": {
-    "enabled": false,
-    "site_id": "",
-    "script_src": "https://pvuv.ai/f.js",
+    "enabled": true,
+    "site_id": "EcZcrYtg",
+    "script_src": "https://www.pvuv.ai/f.js",
     "api_host": "https://in.pvuv.ai"
   },
   "ga4": {
