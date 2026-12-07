@@ -1,0 +1,31 @@
+{
+  "allowed_hosts": [
+    "miya65120.github.io"
+  ],
+  "local_dashboard": {
+    "enabled": true
+  },
+  "pvuv": {
+    "enabled": false,
+    "site_id": "",
+    "script_src": "https://pvuv.ai/f.js",
+    "api_host": "https://in.pvuv.ai"
+  },
+  "ga4": {
+    "enabled": false,
+    "measurement_id": ""
+  },
+  "cloudflare_web_analytics": {
+    "enabled": false,
+    "token": ""
+  },
+  "umami": {
+    "enabled": false,
+    "website_id": "",
+    "script_src": "https://cloud.umami.is/script.js"
+  },
+  "clarity": {
+    "enabled": false,
+    "project_id": ""
+  }
+}

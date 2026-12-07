@@ -23,6 +23,7 @@ from typing import Any, Dict, List, Optional, Tuple
 ROOT = Path(__file__).resolve().parent.parent
 KBS_DIR = ROOT / "kbs"
 PUBLISH_DIR = ROOT / "publish"
+ANALYTICS_FILE = ROOT / "analytics.json"
 
 EXCLUDED_DIRS = {".git", "assets", "node_modules", "__pycache__"}
 DOC_ORDER = ["理论框架", "执行清单", "实验模板", "案例库"]
@@ -1079,6 +1080,105 @@ tbody tr:hover { background: color-mix(in srgb, var(--surface-muted) 45%, transp
 .search-item-snippet { font-size: 0.82rem; color: var(--text-muted); margin-top: 3px; }
 .search-empty { padding: 24px; text-align: center; color: var(--text-muted); font-size: var(--text-sm); }
 
+/* Analytics Modal */
+.stats-modal {
+  width: min(720px, 94vw);
+  max-height: 82vh;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.stats-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 22px;
+  border-bottom: 1px solid var(--border);
+}
+.stats-header h2 { margin: 0; font-size: 1.1rem; }
+.stats-close {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+.stats-body {
+  padding: 20px 22px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.stats-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.stats-kpi {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+}
+.stats-kpi-val {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+.stats-kpi-label { font-size: 0.8125rem; color: var(--text-muted); margin-top: 4px; }
+.stats-section h3 { margin: 0 0 10px; font-size: 0.95rem; color: var(--text); }
+.stats-progress-list { display: flex; flex-direction: column; gap: 10px; }
+.stats-bar-row { display: flex; flex-direction: column; gap: 4px; font-size: var(--text-sm); }
+.stats-bar-top { display: flex; justify-content: space-between; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+.stats-bar-track { height: 8px; border-radius: 999px; background: var(--surface-muted); overflow: hidden; }
+.stats-bar-fill { height: 100%; background: var(--accent); border-radius: 999px; transition: width 220ms ease; }
+.stats-recent-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.stats-recent-list a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+.stats-recent-list a:hover { border-color: var(--accent); color: var(--text); text-decoration: none; }
+.stats-recent-meta { color: var(--text-muted); font-size: 0.8125rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.stats-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-top: 1px solid var(--border);
+  background: var(--bg);
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+.stats-actions { display: flex; gap: 8px; }
+.stats-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  border-radius: 8px;
+  padding: 5px 12px;
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+.stats-btn:hover { border-color: var(--accent); color: var(--accent-strong); }
+
 .lightbox {
   position: fixed;
   inset: 0;
@@ -1115,6 +1215,7 @@ tbody tr:hover { background: color-mix(in srgb, var(--surface-muted) 45%, transp
   .sidebar.open { transform: translateX(0); }
   .article-sheet { padding: 22px 18px 32px; }
   .stage-grid, .dir-grid, .doc-pager, .kb-grid { grid-template-columns: 1fr; }
+  .stats-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .kbd { display: none; }
 }
 @media print {
@@ -1144,6 +1245,7 @@ def render_js() -> str:
       root.setAttribute('data-theme', next);
       localStorage.setItem('kb-theme', next);
       syncThemeButtons(next);
+      if (typeof trackEvent === 'function') trackEvent('kb_theme_changed', { theme: next });
     });
   });
 
@@ -1158,13 +1260,17 @@ def render_js() -> str:
 
   document.querySelectorAll('[data-copy]').forEach((btn) => {
     btn.addEventListener('click', async () => {
-      const pre = btn.closest('.code-block')?.querySelector('pre');
+      const block = btn.closest('.code-block');
+      const pre = block?.querySelector('pre');
       if (!pre) return;
       try {
         await navigator.clipboard.writeText(pre.innerText);
         const old = btn.textContent;
         btn.textContent = '已复制';
         setTimeout(() => { btn.textContent = old; }, 1600);
+        const lang = block.querySelector('.code-lang')?.textContent || 'code';
+        if (typeof trackEvent === 'function') trackEvent('kb_template_copied', { block_label: lang });
+        if (typeof bumpLocalStat === 'function') bumpLocalStat('copies');
       } catch {
         btn.textContent = '请手动复制';
       }
@@ -1185,6 +1291,10 @@ def render_js() -> str:
     chk.addEventListener('change', () => {
       localStorage.setItem(key, chk.checked ? '1' : '0');
       updateProgress();
+      const done = checks.filter((c) => c.checked).length;
+      if (typeof trackEvent === 'function') {
+        trackEvent('kb_checklist_toggled', { done_count: done, total_count: checks.length });
+      }
     });
   });
   updateProgress();
@@ -1235,6 +1345,8 @@ def render_js() -> str:
   const resultsEl = document.getElementById('searchResults');
   const hubPrefix = document.body.dataset.hubPrefix || '';
   const currentKb = document.body.dataset.kbSlug || '';
+  const docUrl = document.body.dataset.docUrl || '';
+  const docTitle = document.body.dataset.docTitle || document.title;
 
   function openSearch() {
     if (!modal) return;
@@ -1246,6 +1358,7 @@ def render_js() -> str:
     modal && modal.classList.remove('open');
   }
 
+  let searchTimer = null;
   function renderResults(q) {
     if (!resultsEl || !window.KB_SEARCH_INDEX) return;
     const query = q.trim().toLowerCase();
@@ -1266,6 +1379,14 @@ def render_js() -> str:
           const bCur = b.kbSlug === currentKb ? 0 : 1;
           return aCur - bCur;
         }).slice(0, 16);
+
+    if (query) {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => {
+        trackEvent('kb_search_used', { query_len: query.length, result_count: matched.length });
+        recordLocalSearch(q.trim());
+      }, 650);
+    }
 
     if (matched.length === 0) {
       resultsEl.innerHTML = '<div class="search-empty">未找到匹配文档，试试更换关键词（如 PMF、用户访谈、定价、留存）</div>';
@@ -1297,12 +1418,289 @@ def render_js() -> str:
   if (input) {
     input.addEventListener('input', () => renderResults(input.value));
   }
+
+  // -------------------------------------------------------------------------
+  // Unified Analytics Engine (External Providers + Local Reading Dashboard)
+  // -------------------------------------------------------------------------
+  const cfg = window.KB_ANALYTICS_CONFIG || {};
+  const isHttp = location.protocol === 'http:' || location.protocol === 'https:';
+  const allowedHosts = Array.isArray(cfg.allowed_hosts) ? cfg.allowed_hosts : [];
+  const isLocalHost = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+  const allowExternal = isHttp && !isLocalHost && (allowedHosts.length === 0 || allowedHosts.includes(location.hostname));
+  const activeProviders = [];
+
+  if (allowExternal) {
+    // 1. pvuv.ai (https://github.com/qiayue/pvuv.ai)
+    if (cfg.pvuv && cfg.pvuv.enabled && cfg.pvuv.site_id) {
+      window.pvuv = window.pvuv || function () { (window.pvuv.q = window.pvuv.q || []).push(arguments); };
+      const s = document.createElement('script');
+      s.defer = true;
+      s.src = cfg.pvuv.script_src || 'https://pvuv.ai/f.js';
+      s.setAttribute('data-site', cfg.pvuv.site_id);
+      if (cfg.pvuv.api_host) s.setAttribute('data-api', cfg.pvuv.api_host);
+      document.head.appendChild(s);
+      activeProviders.push('pvuv.ai');
+    }
+    // 2. Google Analytics 4
+    if (cfg.ga4 && cfg.ga4.enabled && cfg.ga4.measurement_id) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', cfg.ga4.measurement_id);
+      const s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(cfg.ga4.measurement_id);
+      document.head.appendChild(s);
+      activeProviders.push('GA4');
+    }
+    // 3. Cloudflare Web Analytics
+    if (cfg.cloudflare_web_analytics && cfg.cloudflare_web_analytics.enabled && cfg.cloudflare_web_analytics.token) {
+      const s = document.createElement('script');
+      s.defer = true;
+      s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+      s.setAttribute('data-cf-beacon', JSON.stringify({ token: cfg.cloudflare_web_analytics.token }));
+      document.head.appendChild(s);
+      activeProviders.push('Cloudflare');
+    }
+    // 4. Umami
+    if (cfg.umami && cfg.umami.enabled && cfg.umami.website_id) {
+      const s = document.createElement('script');
+      s.defer = true;
+      s.src = cfg.umami.script_src || 'https://cloud.umami.is/script.js';
+      s.setAttribute('data-website-id', cfg.umami.website_id);
+      document.head.appendChild(s);
+      activeProviders.push('Umami');
+    }
+    // 5. Microsoft Clarity
+    if (cfg.clarity && cfg.clarity.enabled && cfg.clarity.project_id) {
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, 'clarity', 'script', cfg.clarity.project_id);
+      activeProviders.push('Clarity');
+    }
+  }
+
+  function trackEvent(name, props) {
+    if (!allowExternal) return;
+    const payload = Object.assign({ kb_slug: currentKb || 'hub', doc_path: docUrl || 'index.html' }, props || {});
+    try {
+      if (typeof window.pvuv === 'function') window.pvuv('event', name, payload);
+      if (typeof window.gtag === 'function') window.gtag('event', name, payload);
+      if (window.umami && typeof window.umami.track === 'function') window.umami.track(name, payload);
+      if (typeof window.clarity === 'function') window.clarity('event', name);
+    } catch { /* no-op */ }
+  }
+
+  // Local Reading Analytics Store
+  const STORE_KEY = 'kb-analytics:v1';
+  function loadStore() {
+    try {
+      const raw = localStorage.getItem(STORE_KEY);
+      if (raw) return JSON.parse(raw);
+    } catch { /* ignore */ }
+    return { docs: {}, searches: [], copies: 0, totalSeconds: 0 };
+  }
+  function saveStore(data) {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(data)); } catch { /* ignore */ }
+  }
+  function bumpLocalStat(field) {
+    const s = loadStore();
+    s[field] = (s[field] || 0) + 1;
+    saveStore(s);
+  }
+  function recordLocalSearch(term) {
+    if (!term) return;
+    const s = loadStore();
+    s.searches = [{ term: term.slice(0, 40), ts: Date.now() }, ...(s.searches || []).filter((x) => x.term !== term)].slice(0, 20);
+    saveStore(s);
+  }
+
+  const isDocPage = Boolean(docUrl && currentKb && !docUrl.endsWith('/index.html') && docUrl !== 'index.html');
+  if (isDocPage) {
+    const s = loadStore();
+    const rec = s.docs[docUrl] || { title: docTitle, kbSlug: currentKb, views: 0, seconds: 0, maxDepth: 0, completed: false, lastAt: 0 };
+    rec.title = docTitle;
+    rec.kbSlug = currentKb;
+    rec.views += 1;
+    rec.lastAt = Date.now();
+    s.docs[docUrl] = rec;
+    saveStore(s);
+    trackEvent('kb_doc_view', { doc_title: docTitle });
+  }
+
+  // Active dwell time & scroll depth tracking
+  let activeSec = 0;
+  let maxDepth = 0;
+  const firedDepths = new Set();
+  let completedFired = false;
+
+  function flushDwell(deltaSec) {
+    if (!isDocPage && !docUrl) return;
+    const s = loadStore();
+    s.totalSeconds = (s.totalSeconds || 0) + deltaSec;
+    if (isDocPage) {
+      const rec = s.docs[docUrl] || { title: docTitle, kbSlug: currentKb, views: 1, seconds: 0, maxDepth: 0, completed: false, lastAt: Date.now() };
+      rec.seconds += deltaSec;
+      rec.maxDepth = Math.max(rec.maxDepth || 0, maxDepth);
+      if (rec.maxDepth >= 80 && rec.seconds >= 20) rec.completed = true;
+      rec.lastAt = Date.now();
+      s.docs[docUrl] = rec;
+    }
+    saveStore(s);
+  }
+
+  setInterval(() => {
+    if (document.visibilityState === 'visible') {
+      activeSec += 5;
+      flushDwell(5);
+      if (isDocPage && !completedFired && maxDepth >= 80 && activeSec >= 20) {
+        completedFired = true;
+        trackEvent('kb_read_complete', { active_seconds: activeSec });
+      }
+    }
+  }, 5000);
+
+  window.addEventListener('scroll', () => {
+    const docEl = document.documentElement;
+    const scrollable = docEl.scrollHeight - window.innerHeight;
+    const pct = scrollable <= 0 ? 100 : Math.min(100, Math.round((window.scrollY / scrollable) * 100));
+    if (pct > maxDepth) maxDepth = pct;
+    [25, 50, 75, 100].forEach((m) => {
+      if (pct >= m && !firedDepths.has(m)) {
+        firedDepths.add(m);
+        if (isDocPage) trackEvent('kb_scroll_depth', { depth: m });
+      }
+    });
+  }, { passive: true });
+
+  // Reading Analytics Modal UI
+  const statsModal = document.getElementById('statsModal');
+  const statsTrigger = document.getElementById('statsTrigger');
+  const statsClose = document.getElementById('statsClose');
+  const statsBody = document.getElementById('statsBody');
+  const statsProviderStatus = document.getElementById('statsProviderStatus');
+  const statsExportBtn = document.getElementById('statsExportBtn');
+  const statsClearBtn = document.getElementById('statsClearBtn');
+
+  function fmtDuration(sec) {
+    if (sec < 60) return sec + ' 秒';
+    const m = Math.floor(sec / 60);
+    if (m < 60) return m + ' 分钟';
+    const h = Math.floor(m / 60);
+    return h + ' 小时 ' + (m % 60) + ' 分';
+  }
+
+  function renderStatsModal() {
+    if (!statsBody) return;
+    const s = loadStore();
+    const index = Array.isArray(window.KB_SEARCH_INDEX) ? window.KB_SEARCH_INDEX : [];
+    const totalDocs = index.length || 1;
+    const readCount = Object.keys(s.docs || {}).length;
+    const pct = Math.min(100, Math.round((readCount / totalDocs) * 100));
+
+    let taskDone = 0;
+    let taskTotal = checks.length;
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith('kb-task:') && localStorage.getItem(k) === '1') taskDone += 1;
+    }
+
+    // Group index by KB
+    const kbMap = {};
+    index.forEach((item) => {
+      if (!kbMap[item.kbSlug]) kbMap[item.kbSlug] = { title: item.kbTitle, total: 0, read: 0 };
+      kbMap[item.kbSlug].total += 1;
+      if (s.docs && s.docs[item.url]) kbMap[item.kbSlug].read += 1;
+    });
+
+    const kbBars = Object.keys(kbMap).map((slug) => {
+      const kb = kbMap[slug];
+      const kbPct = kb.total ? Math.round((kb.read / kb.total) * 100) : 0;
+      return `<div class="stats-bar-row">
+        <div class="stats-bar-top"><span>${kb.title}</span><span>${kb.read} / ${kb.total} 篇 (${kbPct}%)</span></div>
+        <div class="stats-bar-track"><div class="stats-bar-fill" style="width:${kbPct}%"></div></div>
+      </div>`;
+    }).join('');
+
+    const recentDocs = Object.entries(s.docs || {})
+      .sort((a, b) => (b[1].lastAt || 0) - (a[1].lastAt || 0))
+      .slice(0, 6);
+
+    const recentHtml = recentDocs.length === 0
+      ? '<p style="color:var(--text-muted);font-size:var(--text-sm);margin:0;">暂无文档阅读记录，点开任意知识库文章即可开始记录。</p>'
+      : '<ul class="stats-recent-list">' + recentDocs.map(([url, info]) => {
+          const badge = info.completed ? '已读完' : ('进度 ' + (info.maxDepth || 0) + '%');
+          return `<li><a href="${hubPrefix}${url}"><span>${info.title}</span><span class="stats-recent-meta">${fmtDuration(info.seconds || 0)} · ${badge}</span></a></li>`;
+        }).join('') + '</ul>';
+
+    const searchesHtml = (s.searches && s.searches.length)
+      ? '<p style="color:var(--text-secondary);font-size:var(--text-sm);margin:0;">最近检索：' + s.searches.slice(0, 8).map((x) => `<code>${x.term}</code>`).join(' ') + '</p>'
+      : '';
+
+    statsBody.innerHTML = `
+      <div class="stats-kpi-grid">
+        <div class="stats-kpi"><div class="stats-kpi-val">${readCount} / ${totalDocs}</div><div class="stats-kpi-label">已读文档数 (${pct}%)</div></div>
+        <div class="stats-kpi"><div class="stats-kpi-val">${fmtDuration(s.totalSeconds || 0)}</div><div class="stats-kpi-label">有效阅读时长</div></div>
+        <div class="stats-kpi"><div class="stats-kpi-val">${s.copies || 0}</div><div class="stats-kpi-label">模板复制次数</div></div>
+        <div class="stats-kpi"><div class="stats-kpi-val">${taskDone}${taskTotal ? ' / ' + taskTotal : ''}</div><div class="stats-kpi-label">清单已勾选项</div></div>
+      </div>
+      <div class="stats-section"><h3>各知识库阅读进度</h3><div class="stats-progress-list">${kbBars}</div></div>
+      <div class="stats-section"><h3>最近阅读记录</h3>${recentHtml}</div>
+      ${searchesHtml ? '<div class="stats-section"><h3>站内检索偏好</h3>' + searchesHtml + '</div>' : ''}
+    `;
+
+    if (statsProviderStatus) {
+      if (!allowExternal) {
+        statsProviderStatus.textContent = '当前为本地环境，已自动屏蔽外部统计上报';
+      } else if (activeProviders.length > 0) {
+        statsProviderStatus.textContent = '已启用全站统计：' + activeProviders.join(' · ');
+      } else {
+        statsProviderStatus.textContent = '外部统计未启用（可在仓库 analytics.json 填入 pvuv.ai / GA4 等 ID）';
+      }
+    }
+  }
+
+  function openStats() {
+    if (!statsModal) return;
+    renderStatsModal();
+    statsModal.classList.add('open');
+  }
+  function closeStats() {
+    statsModal && statsModal.classList.remove('open');
+  }
+
+  if (statsTrigger) statsTrigger.addEventListener('click', openStats);
+  if (statsClose) statsClose.addEventListener('click', closeStats);
+  if (statsModal) {
+    statsModal.addEventListener('click', (e) => {
+      if (e.target === statsModal) closeStats();
+    });
+  }
+  if (statsExportBtn) {
+    statsExportBtn.addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(loadStore(), null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'kb-reading-analytics.json';
+      a.click();
+    });
+  }
+  if (statsClearBtn) {
+    statsClearBtn.addEventListener('click', () => {
+      localStorage.removeItem(STORE_KEY);
+      renderStatsModal();
+    });
+  }
+
   document.addEventListener('keydown', (e) => {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
       e.preventDefault();
       openSearch();
     } else if (e.key === 'Escape') {
       closeSearch();
+      closeStats();
       lightbox && lightbox.classList.remove('open');
     }
   });
@@ -1352,6 +1750,8 @@ def render_shell(
     show_hub_back: bool,
     body_inner: str,
     is_hub: bool = False,
+    doc_url: str = "",
+    doc_title: str = "",
 ) -> str:
     back_btn = (
         f'<a class="hub-back-link" href="{hub_prefix}index.html">← 全部知识库</a>'
@@ -1367,7 +1767,7 @@ def render_shell(
   <title>{html.escape(page_title)}</title>
   <link rel="stylesheet" href="{hub_prefix}assets/style.css">
 </head>
-<body data-hub-prefix="{hub_prefix}" data-kb-slug="{html.escape(kb_slug)}">
+<body data-hub-prefix="{hub_prefix}" data-kb-slug="{html.escape(kb_slug)}" data-doc-url="{html.escape(doc_url)}" data-doc-title="{html.escape(doc_title or page_title)}">
   <header class="topbar">
     <div class="topbar-left">
       {menu_btn}
@@ -1381,6 +1781,9 @@ def render_shell(
       <button type="button" class="search-trigger" id="searchTrigger">
         <span>搜索全部文档</span>
         <span class="kbd">⌘K</span>
+      </button>
+      <button type="button" class="search-trigger" id="statsTrigger">
+        <span>阅读统计</span>
       </button>
       <div class="theme-segment" role="group" aria-label="阅读主题">
         <button type="button" class="theme-btn" data-theme-val="light">浅色</button>
@@ -1401,10 +1804,28 @@ def render_shell(
     </div>
   </div>
 
+  <div class="modal-backdrop" id="statsModal" role="dialog" aria-modal="true" aria-label="阅读与数据分析">
+    <div class="stats-modal">
+      <div class="stats-header">
+        <h2>阅读与学习数据分析</h2>
+        <button type="button" class="stats-close" id="statsClose">关闭</button>
+      </div>
+      <div class="stats-body" id="statsBody"></div>
+      <div class="stats-footer">
+        <span id="statsProviderStatus">统计状态加载中...</span>
+        <div class="stats-actions">
+          <button type="button" class="stats-btn" id="statsExportBtn">导出 JSON</button>
+          <button type="button" class="stats-btn" id="statsClearBtn">清空本地记录</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="lightbox" id="imgLightbox">
     <img id="lightboxTarget" src="" alt="">
   </div>
 
+  <script src="{hub_prefix}assets/analytics-config.js"></script>
   <script src="{hub_prefix}assets/search-index.js"></script>
   <script src="{hub_prefix}assets/app.js"></script>
 </body>
@@ -1639,6 +2060,14 @@ def main() -> None:
     (PUBLISH_DIR / "assets" / "style.css").write_text(render_css(), encoding="utf-8")
     (PUBLISH_DIR / "assets" / "app.js").write_text(render_js(), encoding="utf-8")
 
+    analytics_cfg: Dict[str, Any] = {"allowed_hosts": ["miya65120.github.io"], "local_dashboard": {"enabled": True}}
+    if ANALYTICS_FILE.exists():
+        analytics_cfg = json.loads(ANALYTICS_FILE.read_text(encoding="utf-8"))
+    (PUBLISH_DIR / "assets" / "analytics-config.js").write_text(
+        "window.KB_ANALYTICS_CONFIG = " + json.dumps(analytics_cfg, ensure_ascii=False) + ";\n",
+        encoding="utf-8",
+    )
+
     search_records: List[Dict[str, str]] = []
     for kb in kbs:
         out_kb_dir = PUBLISH_DIR / kb.slug
@@ -1725,6 +2154,8 @@ def main() -> None:
                     kb_slug=kb.slug,
                     show_hub_back=True,
                     body_inner=body_inner,
+                    doc_url=f"{kb.slug}/{doc.rel_html.as_posix()}",
+                    doc_title=doc.title,
                 ),
                 encoding="utf-8",
             )
