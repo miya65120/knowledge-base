@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.65"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <circle cx="1340" cy="170" r="340" fill="url(#glowTeal)"/>
+  <circle cx="230" cy="740" r="320" fill="url(#glowOrange)"/>
+
+  <rect x="48" y="40" width="1504" height="820" rx="28" fill="none" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7"/>
+  <rect x="84" y="76" width="144" height="36" rx="18" fill="#0F172A"/>
+  <text x="156" y="100" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" font-weight="600" fill="#F8FAFC" letter-spacing="1">站群与自动化</text>
+
+  <text x="246" y="103" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="33" font-weight="700" fill="#0F172A">站群管理与 AI 自动化：做大之前先跑通一个赚钱闭环</text>
+  <text x="84" y="144" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="19" font-weight="400" fill="#475569">把 80% 精力集中在赚钱主力站，只将「已验证的重复 SOP」交给 AI 执行</text>
+
+  <line x1="84" y1="168" x2="1516" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+
+
+  <!-- Left: 4-Role Site Matrix -->
+  <g transform="translate(84, 200)" filter="url(#cardShadow)">
+    <rect width="680" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">站群资源调度：别给所有站点平均分配精力</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">明确每个站在矩阵里的角色，预算只砸向「已出单、有人用、低维护」的站点</text>
+
+    <g transform="translate(36, 108)">
+      <rect x="0" y="0" width="294" height="178" rx="16" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+      <text x="22" y="38" font-family="PingFang SC, sans-serif" font-size="19" font-weight="700" fill="#0F766E">1. 主力站（最高优先级）</text>
+      <text x="22" y="72" font-family="PingFang SC, sans-serif" font-size="14" fill="#134E4A">• 已自然出单，主力站贡献 ~50% 收入</text>
+      <text x="22" y="100" font-family="PingFang SC, sans-serif" font-size="14" fill="#134E4A">• 优先分配内页、外链与付费推广预算</text>
+      <text x="22" y="128" font-family="PingFang SC, sans-serif" font-size="14" fill="#134E4A">• 重点保障线上稳定与支付/客服体验</text>
+
+      <rect x="314" y="0" width="294" height="178" rx="16" fill="#EEF2FF" stroke="#A5B4FC"/>
+      <text x="336" y="38" font-family="PingFang SC, sans-serif" font-size="19" font-weight="700" fill="#4338CA">2. 引流站（生态入口）</text>
+      <text x="336" y="72" font-family="PingFang SC, sans-serif" font-size="14" fill="#312E81">• 承接通用长期需求（如去背景等工具）</text>
+      <text x="336" y="100" font-family="PingFang SC, sans-serif" font-size="14" fill="#312E81">• 不强求早期直接盈利</text>
+      <text x="336" y="128" font-family="PingFang SC, sans-serif" font-size="14" fill="#312E81">• 负责积累流量池为新站导流冷启</text>
+
+      <rect x="0" y="198" width="294" height="178" rx="16" fill="#FFFBEB" stroke="#FCD34D"/>
+      <text x="22" y="236" font-family="PingFang SC, sans-serif" font-size="19" font-weight="700" fill="#B45309">3. 实验站（验证假设）</text>
+      <text x="22" y="270" font-family="PingFang SC, sans-serif" font-size="14" fill="#78350F">• 专门低成本测试找词方法是否成立</text>
+      <text x="22" y="298" font-family="PingFang SC, sans-serif" font-size="14" fill="#78350F">• 跑通一次方法后即沉淀为可复用 SOP</text>
+      <text x="22" y="326" font-family="PingFang SC, sans-serif" font-size="14" fill="#78350F">• 无固定维护成本可保留观察自然增长</text>
+
+      <rect x="314" y="198" width="294" height="178" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="336" y="236" font-family="PingFang SC, sans-serif" font-size="19" font-weight="700" fill="#334155">4. 止损边界（低耗观察）</text>
+      <text x="336" y="270" font-family="PingFang SC, sans-serif" font-size="14" fill="#475569">• 「停止新增预算」≠「立即关站」</text>
+      <text x="336" y="298" font-family="PingFang SC, sans-serif" font-size="14" fill="#475569">• 若无收入先停买外链，留着观察权重</text>
+      <text x="336" y="326" font-family="PingFang SC, sans-serif" font-size="14" fill="#475569">• 仅当域名/API 成本超价值时再裁撤</text>
+    </g>
+
+    <rect x="36" y="504" width="608" height="52" rx="12" fill="#0F172A"/>
+    <text x="340" y="536" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">终极长期站 4 条件：擅长 × 持续付费 × 可长期稳定 × 不绑死地理地点</text>
+  </g>
+
+  <!-- Right: AI Automation Boundary -->
+  <g transform="translate(796, 200)" filter="url(#cardShadow)">
+    <rect width="720" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">AI 自动化边界：别把「提高效率」误当成赚钱</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">还没赚到钱之前别沉迷写建站框架；自动化只用来放大已经手工跑通的流程</text>
+
+    <!-- Human zone -->
+    <rect x="36" y="106" width="648" height="184" rx="16" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.5"/>
+    <text x="58" y="140" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#C2410C">保留人工判断区（培养盘感与市场直觉）</text>
+    <text x="58" y="172" font-family="PingFang SC, sans-serif" font-size="14.5" fill="#7C2D12">• 手动看站与拆解同行：保持对行业变化、用户痛点和好产品的体感</text>
+    <text x="58" y="200" font-family="PingFang SC, sans-serif" font-size="14.5" fill="#7C2D12">• 手动找词与意图判断：确认搜索结果背后是不是真实工具需求</text>
+    <text x="58" y="228" font-family="PingFang SC, sans-serif" font-size="14.5" fill="#7C2D12">• 设定目标边界与验收标准：让 AI 写代码/文案前先把约束条件讲清</text>
+    <text x="58" y="262" font-family="PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#EA580C">进阶方向：手工跑通并积累判断标准后，再逐步沉淀成个人 Skill</text>
+
+    <!-- AI Automation zone -->
+    <rect x="36" y="308" width="648" height="172" rx="16" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.5"/>
+    <text x="58" y="342" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#0F766E">交给 AI 与脚本区（规则明确的高频重复动作）</text>
+    <text x="58" y="374" font-family="PingFang SC, sans-serif" font-size="14.5" fill="#134E4A">• 上内页与多语言落地：按已验证结构生成内页，人工抽查去除 AI 味与幻觉</text>
+    <text x="58" y="402" font-family="PingFang SC, sans-serif" font-size="14.5" fill="#134E4A">• 稳定节奏提交合规外链：先人工筛掉无关/禁自动化平台，再批量省力执行</text>
+    <text x="58" y="430" font-family="PingFang SC, sans-serif" font-size="14.5" fill="#134E4A">• 数据埋点与监控周报：Codex 实现 50/50 分流、收集 GSC/Sitemap 异常</text>
+    <text x="58" y="460" font-family="PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#0D9488">警醒：不要拿一张词表直接让 AI 批量生成几百个毫无价值的薄页面</text>
+
+    <!-- Warning footer -->
+    <rect x="36" y="498" width="648" height="58" rx="12" fill="#0F172A"/>
+    <text x="360" y="532" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15.5" font-weight="700" fill="#FBBF24">顺序铁律：先手工跑通「找词 → 上线 → 首单」闭环，再用自动化提效</text>
+  </g>
+
+
+  <text x="84" y="832" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" fill="#64748B">龙门客栈 S01E05 · 出海实战知识库（不晚篇）</text>
+  <text x="1516" y="832" text-anchor="end" font-family="SF Mono, Menlo, Monaco, monospace" font-size="14" fill="#94A3B8">OLD KEYWORDS · REAL DEMAND · LONG-TERM COMPOUNDING</text>
+</svg>

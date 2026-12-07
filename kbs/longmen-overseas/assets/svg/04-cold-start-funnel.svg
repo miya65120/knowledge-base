@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.65"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <circle cx="1340" cy="170" r="340" fill="url(#glowTeal)"/>
+  <circle cx="230" cy="740" r="320" fill="url(#glowOrange)"/>
+
+  <rect x="48" y="40" width="1504" height="820" rx="28" fill="none" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7"/>
+  <rect x="84" y="76" width="144" height="36" rx="18" fill="#0F172A"/>
+  <text x="156" y="100" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" font-weight="600" fill="#F8FAFC" letter-spacing="1">冷启动与转化</text>
+
+  <text x="246" y="103" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="33" font-weight="700" fill="#0F172A">转化漏斗与定价实验：把流量真正变成留得住的利润</text>
+  <text x="84" y="144" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="19" font-weight="400" fill="#475569">四维下钻定位真实卡点，用 11 个埋点事件与严谨 A/B 测试代替拍脑袋改版</text>
+
+  <line x1="84" y1="168" x2="1516" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+
+
+  <!-- Left: Full Conversion Funnel + 4-Dimension Drilldown -->
+  <g transform="translate(84, 200)" filter="url(#cardShadow)">
+    <rect width="730" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">转化漏斗显微镜：拆解每一步的真实流失</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">有流量却不赚钱？别瞎改支付弹窗，先按「渠道 × 国家 × 设备 × 内页」四维下钻</text>
+
+    <!-- Funnel steps -->
+    <g transform="translate(36, 108)">
+      <rect x="0" y="0" width="658" height="58" rx="12" fill="#EFF6FF" stroke="#93C5FD"/>
+      <text x="24" y="35" font-family="PingFang SC, sans-serif" font-size="15.5" font-weight="700" fill="#1E3A8A">1. 访客进站 (landing_view)</text>
+      <text x="634" y="35" text-anchor="end" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#3B82F6">检查不同入口页意图匹配</text>
+
+      <rect x="14" y="72" width="630" height="58" rx="12" fill="#F0FDFA" stroke="#5EEAD4"/>
+      <text x="38" y="107" font-family="PingFang SC, sans-serif" font-size="15.5" font-weight="700" fill="#134E4A">2. 触发与注册 (signup_success)</text>
+      <text x="620" y="107" text-anchor="end" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#0D9488">区分「没看到 / 没点 / 登录失败」</text>
+
+      <rect x="28" y="144" width="602" height="58" rx="12" fill="#EEF2FF" stroke="#A5B4FC"/>
+      <text x="52" y="179" font-family="PingFang SC, sans-serif" font-size="15.5" font-weight="700" fill="#312E81">3. 首次试用成功 (generation)</text>
+      <text x="606" y="179" text-anchor="end" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#4F46E5">排查弱网上传失败 / 移动端卡顿</text>
+
+      <rect x="42" y="216" width="574" height="58" rx="12" fill="#FFFBEB" stroke="#FCD34D"/>
+      <text x="66" y="251" font-family="PingFang SC, sans-serif" font-size="15.5" font-weight="700" fill="#78350F">4. 创建订单 (checkout_start)</text>
+      <text x="592" y="251" text-anchor="end" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#D97706">付费提示时机 · 积分与权益清晰度</text>
+
+      <rect x="56" y="288" width="546" height="58" rx="12" fill="#FFF7ED" stroke="#FDBA74"/>
+      <text x="80" y="323" font-family="PingFang SC, sans-serif" font-size="15.5" font-weight="700" fill="#7C2D12">5. 支付成功 (payment_ok)</text>
+      <text x="578" y="323" text-anchor="end" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#EA580C">本地支付方式 · 手机端跳回闭环</text>
+    </g>
+
+    <rect x="36" y="482" width="658" height="72" rx="14" fill="#0F172A"/>
+    <text x="58" y="514" font-family="PingFang SC, sans-serif" font-size="15.5" font-weight="700" fill="#5EEAD4">关键原则：先精确定义问题，再动手改版</text>
+    <text x="58" y="539" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#CBD5E1">把「不赚钱」改写为「某内页移动端用户注册后上传失败」→ 改法立刻显而易见</text>
+  </g>
+
+  <!-- Right: Pricing Experiments & A/B Rules -->
+  <g transform="translate(846, 200)" filter="url(#cardShadow)">
+    <rect width="670" height="585" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="48" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A">定价与 A/B 实验：别只看转化率，要算总收入</text>
+    <text x="36" y="76" font-family="PingFang SC, sans-serif" font-size="15" fill="#64748B">订阅并非唯一解，根据用户频次与使用场景设计方案，再用实验说话</text>
+
+    <!-- Case 1: Credits vs Subscription -->
+    <rect x="36" y="106" width="598" height="148" rx="16" fill="#F0FDFA" stroke="#5EEAD4"/>
+    <text x="58" y="140" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#0F766E">真实实验 1 · 工作日办公场景：订阅 → 一次性积分包</text>
+    <text x="58" y="170" font-family="PingFang SC, sans-serif" font-size="14.5" fill="#134E4A">• 洞察：GSC 周一至周五搜索明显高于周末 → 用户为办公报销场景</text>
+    <text x="58" y="198" font-family="PingFang SC, sans-serif" font-size="14.5" fill="#134E4A">• 动作：尽管竞品全用订阅，仍实验改默认积分包 → 转化率与订单量上升</text>
+    <text x="58" y="226" font-family="PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#0D9488">启示：低频或报销场景适合按次/积分包；高频重复任务再推订阅</text>
+
+    <!-- Case 2: Price Elasticity -->
+    <rect x="36" y="272" width="598" height="130" rx="16" fill="#FFFBEB" stroke="#FCD34D"/>
+    <text x="58" y="306" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#B45309">价格弹性示例：订单少了 40%，总收入反而高出 20.6%</text>
+    <g transform="translate(58, 324)">
+      <rect x="0" y="0" width="260" height="58" rx="10" fill="#FFFFFF" stroke="#FDE68A"/>
+      <text x="130" y="25" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" fill="#78350F">方案 A：$9.9 × 100 单</text>
+      <text x="130" y="48" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#92400E">收入 $990</text>
+
+      <rect x="294" y="0" width="260" height="58" rx="10" fill="#D97706"/>
+      <text x="424" y="25" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" fill="#FEF3C7">方案 B：$19.9 × 60 单</text>
+      <text x="424" y="48" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">收入 $1,194 (+20.6%)</text>
+    </g>
+
+    <!-- A/B Guardrails -->
+    <rect x="36" y="420" width="598" height="134" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="58" y="454" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#0F172A">A/B 实验防踩坑三原则</text>
+    <text x="58" y="484" font-family="PingFang SC, sans-serif" font-size="14" fill="#334155">1. 每次只改一个变量，按用户标识稳定分流（避免同一人看到不同价）</text>
+    <text x="58" y="510" font-family="PingFang SC, sans-serif" font-size="14" fill="#334155">2. 流量小勿凭一两天波动下结论，结合访谈、录屏、错误日志排查 Bug</text>
+    <text x="58" y="536" font-family="PingFang SC, sans-serif" font-size="14" fill="#334155">3. 主指标看「每访客净收入」，护栏指标盯紧退款率、失败率与 API 成本</text>
+  </g>
+
+
+  <text x="84" y="832" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" fill="#64748B">龙门客栈 S01E05 · 出海实战知识库（不晚篇）</text>
+  <text x="1516" y="832" text-anchor="end" font-family="SF Mono, Menlo, Monaco, monospace" font-size="14" fill="#94A3B8">OLD KEYWORDS · REAL DEMAND · LONG-TERM COMPOUNDING</text>
+</svg>

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.65"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <circle cx="1340" cy="170" r="340" fill="url(#glowTeal)"/>
+  <circle cx="230" cy="740" r="320" fill="url(#glowOrange)"/>
+
+  <rect x="48" y="40" width="1504" height="820" rx="28" fill="none" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7"/>
+  <rect x="84" y="76" width="144" height="36" rx="18" fill="#0F172A"/>
+  <text x="156" y="100" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" font-weight="600" fill="#F8FAFC" letter-spacing="1">竞品分析</text>
+
+  <text x="246" y="103" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="33" font-weight="700" fill="#0F172A">深度看站指南：不只是扒外链，而是还原一个人如何赚钱</text>
+  <text x="84" y="144" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="19" font-weight="400" fill="#475569">从流量渠道判断到 5 轮拆解 SOP，将「眼红他人流量」变成可验证的产品判断</text>
+
+  <line x1="84" y1="168" x2="1516" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+
+
+  <!-- Top: Step 1 Channel Diagnosis -->
+  <g transform="translate(84, 198)" filter="url(#cardShadow)">
+    <rect width="1432" height="190" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="44" font-family="PingFang SC, sans-serif" font-size="21" font-weight="700" fill="#0F172A">看站第一原则：先用 Similarweb / AITDK 确定获客引擎，再决定研究什么</text>
+    <text x="36" y="72" font-family="PingFang SC, sans-serif" font-size="14.5" fill="#64748B">如果对手靠 TikTok 爆款视频起量而你只会 SEO，就算把外链全部抄走也无法复刻结果</text>
+
+    <g transform="translate(36, 92)">
+      <rect x="0" y="0" width="322" height="76" rx="14" fill="#F0FDFA" stroke="#5EEAD4"/>
+      <text x="20" y="30" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#0F766E">1. 自然搜索（SEO）驱动</text>
+      <text x="20" y="56" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#134E4A">查外链锚文本 · 起量内页 · 站长其他站</text>
+
+      <rect x="345" y="0" width="322" height="76" rx="14" fill="#FFF7ED" stroke="#FDBA74"/>
+      <text x="365" y="30" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#C2410C">2. 社媒内容（TikTok/YT）驱动</text>
+      <text x="365" y="56" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#7C2D12">抽 20 条内容样本 · 爆款与非爆款对照</text>
+
+      <rect x="690" y="0" width="322" height="76" rx="14" fill="#EEF2FF" stroke="#A5B4FC"/>
+      <text x="710" y="30" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#4338CA">3. AI 搜索（GEO）驱动</text>
+      <text x="710" y="56" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#312E81">查 ChatGPT 引用来源与开头两段文本结构</text>
+
+      <rect x="1035" y="0" width="325" height="76" rx="14" fill="#FFFBEB" stroke="#FCD34D"/>
+      <text x="1055" y="30" font-family="PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#B45309">4. 付费广告（SEM/信息流）</text>
+      <text x="1055" y="56" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#78350F">重点拆着陆页转化率、套餐锚定与客单价</text>
+    </g>
+  </g>
+
+  <!-- Bottom: 5-Round Competitor Dissection SOP -->
+  <g transform="translate(84, 414)" filter="url(#cardShadow)">
+    <rect width="1432" height="370" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="36" y="46" font-family="PingFang SC, sans-serif" font-size="21" font-weight="700" fill="#0F172A">五轮竞品深度拆解 SOP：从表面流量还原到可执行的行动项</text>
+    <text x="36" y="74" font-family="PingFang SC, sans-serif" font-size="14.5" fill="#64748B">很多站长连自己的站都没完整用过，更别说像真实付费用户那样走一遍竞品</text>
+
+    <g transform="translate(36, 98)">
+      <rect x="0" y="0" width="256" height="236" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <rect x="18" y="18" width="84" height="26" rx="8" fill="#0F172A"/>
+      <text x="60" y="36" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Round 1</text>
+      <text x="18" y="72" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#0F172A">快速初筛</text>
+      <text x="18" y="96" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#0D9488">10~15 分钟</text>
+      <text x="18" y="128" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 记录域名与品类</text>
+      <text x="18" y="154" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 目标国家与语种</text>
+      <text x="18" y="180" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 主渠道与收费模式</text>
+      <text x="18" y="206" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 判断是否值得深挖</text>
+
+      <rect x="276" y="0" width="256" height="236" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <rect x="294" y="18" width="84" height="26" rx="8" fill="#0D9488"/>
+      <text x="336" y="36" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Round 2</text>
+      <text x="294" y="72" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#0F172A">拆词与外链</text>
+      <text x="294" y="96" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#0D9488">30~60 分钟</text>
+      <text x="294" y="128" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 区分品牌词/需求词</text>
+      <text x="294" y="154" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 追问内页为何起量</text>
+      <text x="294" y="180" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 首页 vs 内页外链节奏</text>
+      <text x="294" y="206" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 顺藤摸瓜看站长他站</text>
+
+      <rect x="552" y="0" width="256" height="236" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <rect x="570" y="18" width="84" height="26" rx="8" fill="#EA580C"/>
+      <text x="612" y="36" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Round 3</text>
+      <text x="570" y="72" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#0F172A">真实用户走通</text>
+      <text x="570" y="96" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#EA580C">桌面 + 手机端实测</text>
+      <text x="570" y="128" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 免登录能否立即用</text>
+      <text x="570" y="154" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 免费额度与生成效果</text>
+      <text x="570" y="180" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 默认选中哪档套餐</text>
+      <text x="570" y="206" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 差评/移动端卡点</text>
+
+      <rect x="828" y="0" width="256" height="236" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <rect x="846" y="18" width="84" height="26" rx="8" fill="#4F46E5"/>
+      <text x="888" y="36" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Round 4</text>
+      <text x="846" y="72" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#0F172A">还原起量前夜</text>
+      <text x="846" y="96" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#4F46E5">Wayback + 时间筛选</text>
+      <text x="846" y="128" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 找流量第一个拐点</text>
+      <text x="846" y="154" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 回看前 30~90 天变化</text>
+      <text x="846" y="180" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 定期快照 sitemap</text>
+      <text x="846" y="206" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#334155">• 对比初版与现版差异</text>
+
+      <rect x="1104" y="0" width="256" height="236" rx="16" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="2"/>
+      <rect x="1122" y="18" width="84" height="26" rx="8" fill="#0F766E"/>
+      <text x="1164" y="36" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Round 5</text>
+      <text x="1122" y="72" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#0F766E">输出 3 条验证动作</text>
+      <text x="1122" y="96" font-family="PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#0D9488">1~2 月定期回访</text>
+      <text x="1122" y="128" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#134E4A">• 哪个场景词有机会？</text>
+      <text x="1122" y="154" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#134E4A">• 哪项体验能做得更好？</text>
+      <text x="1122" y="180" font-family="PingFang SC, sans-serif" font-size="13.5" fill="#134E4A">• 哪个渠道小成本先测？</text>
+      <text x="1122" y="206" font-family="PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#0F766E">记录进看站表闭环</text>
+    </g>
+  </g>
+
+
+  <text x="84" y="832" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="15" fill="#64748B">龙门客栈 S01E05 · 出海实战知识库（不晚篇）</text>
+  <text x="1516" y="832" text-anchor="end" font-family="SF Mono, Menlo, Monaco, monospace" font-size="14" fill="#94A3B8">OLD KEYWORDS · REAL DEMAND · LONG-TERM COMPOUNDING</text>
+</svg>
