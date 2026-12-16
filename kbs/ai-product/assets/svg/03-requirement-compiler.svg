@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.6"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/><stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/><stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#818CF8"/><stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+<rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/><text x="80" y="92" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="26" fill="#0F766E" font-weight="600">需求编译器 · 四步编译</text><text x="80" y="156" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="50" fill="#0F172A" font-weight="700">模糊愿望不能直接开工，可执行需求要带用户、证据、验收与边界</text><rect x="80" y="240" width="360" height="220" rx="20" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1.5" filter="url(#shadow)"/><text x="110" y="296" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="22" fill="#B45309" font-weight="600" text-anchor="start">输入：模糊需求</text><text x="110" y="344" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" fill="#78350F" font-weight="400" text-anchor="start">「做个帮人写文案的 AI 工具」</text><text x="110" y="388" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" fill="#B45309" font-weight="400" text-anchor="start">是愿望，不是任务</text><line x1="450" y1="350" x2="510" y2="350" stroke="#0D9488" stroke-width="3" marker-end="url(#arrow)"/><rect x="520" y="225" width="560" height="250" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/><text x="550" y="280" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="24" fill="#0F172A" font-weight="600" text-anchor="start">编译器：四步</text><text x="550" y="328" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="21" fill="#334155" font-weight="400" text-anchor="start">1 收窄用户</text><text x="550" y="368" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="21" fill="#334155" font-weight="400" text-anchor="start">2 锁定任务：输入 → 处理 → 输出</text><text x="550" y="408" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="21" fill="#334155" font-weight="400" text-anchor="start">3 补证据：访谈 / 竞品 / 付费</text><text x="550" y="448" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="21" fill="#334155" font-weight="400" text-anchor="start">4 定验收与边界</text><line x1="1090" y1="350" x2="1150" y2="350" stroke="#0D9488" stroke-width="3" marker-end="url(#arrow)"/><rect x="1160" y="240" width="360" height="220" rx="20" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.5" filter="url(#shadow)"/><text x="1190" y="296" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="22" fill="#0F766E" font-weight="600" text-anchor="start">输出：可执行任务</text><text x="1190" y="344" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" fill="#134E4A" font-weight="400" text-anchor="start">用户可找到 · 任务可开工</text><text x="1190" y="388" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" fill="#134E4A" font-weight="400" text-anchor="start">验收可判断 · 边界写清楚</text><rect x="80" y="520" width="1440" height="190" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/><text x="110" y="574" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="24" fill="#0F172A" font-weight="600" text-anchor="start">交给 AI 或开发前的六项自检</text><text x="110" y="622" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" fill="#334155" font-weight="400" text-anchor="start">□ 用户具体到能在某渠道找到   □ 任务写成输入/处理/输出   □ 至少一条真实证据</text><text x="110" y="668" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" fill="#334155" font-weight="400" text-anchor="start">□ 验收可被判断   □ 写明第一版不做什么   □ 外部授权步骤单独列出并确认</text><text x="80" y="846" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" fill="#64748B">整理自 Goal Compiler（需求编译器）项目定位；该 Skill 标记为未实测，此处提取的是编译思路</text></svg>

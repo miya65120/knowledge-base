@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" opacity="0.6"/>
+      <circle cx="0" cy="0" r="1.2" fill="#CBD5E1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F9FC"/>
+      <stop offset="100%" stop-color="#EEF5F3"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/><stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/><stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#818CF8"/><stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+<rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/><text x="80" y="92" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="26" fill="#0F766E" font-weight="600">来源 · 版权边界</text><text x="80" y="156" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="50" fill="#0F172A" font-weight="700">可信度来自登记，不是来自说得多确定</text><rect x="80.0" y="240" width="342.0" height="210" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/><rect x="80.0" y="240" width="342.0" height="9" rx="4" fill="url(#teal)"/><text x="100.0" y="298" font-family="SF Mono, Menlo, Monaco, monospace" font-size="18" fill="#0D9488" font-weight="700" text-anchor="start">等级</text><text x="100.0" y="344" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="23" fill="#0F172A" font-weight="600" text-anchor="start">A/B/C/D</text><text x="100.0" y="390" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="18" fill="#64748B" font-weight="400" text-anchor="start">官方/报告/公开页/经验</text><rect x="446.0" y="240" width="342.0" height="210" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/><rect x="446.0" y="240" width="342.0" height="9" rx="4" fill="url(#indigo)"/><text x="466.0" y="298" font-family="SF Mono, Menlo, Monaco, monospace" font-size="18" fill="#0D9488" font-weight="700" text-anchor="start">三类</text><text x="466.0" y="344" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="23" fill="#0F172A" font-weight="600" text-anchor="start">经验/演示/事实</text><text x="466.0" y="390" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="18" fill="#64748B" font-weight="400" text-anchor="start">承诺/算例/需核查</text><rect x="812.0" y="240" width="342.0" height="210" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/><rect x="812.0" y="240" width="342.0" height="9" rx="4" fill="url(#orange)"/><text x="832.0" y="298" font-family="SF Mono, Menlo, Monaco, monospace" font-size="18" fill="#0D9488" font-weight="700" text-anchor="start">版权</text><text x="832.0" y="344" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="23" fill="#0F172A" font-weight="600" text-anchor="start">短摘录转述</text><text x="832.0" y="390" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="18" fill="#64748B" font-weight="400" text-anchor="start">不搬全文不贴逐字稿</text><rect x="1178.0" y="240" width="342.0" height="210" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)"/><rect x="1178.0" y="240" width="342.0" height="9" rx="4" fill="url(#amber)"/><text x="1198.0" y="298" font-family="SF Mono, Menlo, Monaco, monospace" font-size="18" fill="#0D9488" font-weight="700" text-anchor="start">引用</text><text x="1198.0" y="344" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="23" fill="#0F172A" font-weight="600" text-anchor="start">来源与边界</text><text x="1198.0" y="390" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="18" fill="#64748B" font-weight="400" text-anchor="start">回溯路径与时效</text><text x="80" y="846" font-family="PingFang SC, Hiragino Sans GB, RODE Noto Sans CJK SC R, sans-serif" font-size="20" fill="#64748B">整理自来源登记表/证据登记表/逐字稿处理流程</text></svg>
