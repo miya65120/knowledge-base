@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <rect width="1000" height="470" rx="16" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">图 06：独立产品短视频 UGC 矩阵与白名单放量飞轮（Q051–Q060）</text>
+
+  <!-- 4 Flywheel Nodes in 2x2 clockwise cycle -->
+  <!-- Top-Left: Node 1 -->
+  <rect x="40" y="68" width="420" height="155" rx="14" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+  <rect x="58" y="84" width="235" height="26" rx="6" fill="#EA580C"/>
+  <text x="175" y="102" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">① 设计 3 秒 Magic Moment 钩子</text>
+  <text x="58" y="134" font-size="12.5" fill="#7C2D12">• 砍掉寒暄和 Logo，0.5 秒直接抛前后视觉反差</text>
+  <text x="58" y="160" font-size="12.5" fill="#7C2D12">• 真机拍屏幕（Lo-fi 原生感）胜过精致官宣片</text>
+  <text x="58" y="186" font-size="12.5" fill="#7C2D12">• 故意留互动悬念，引导评论区追问 What app?</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="460" y1="145" x2="528" y2="145" stroke="#EA580C" stroke-width="2.6"/>
+  <polygon points="538,145 525,138 525,152" fill="#EA580C"/>
+
+  <!-- Top-Right: Node 2 -->
+  <rect x="540" y="68" width="420" height="155" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="558" y="84" width="255" height="26" rx="6" fill="#2563EB"/>
+  <text x="685" y="102" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">② 素人 Creator Farm 批量测方差</text>
+  <text x="558" y="134" font-size="12.5" fill="#1E3A8A">• 不赌贵价大网红，雇 10–30 个素人开专号日更</text>
+  <text x="558" y="160" font-size="12.5" fill="#1E3A8A">• 低保底 + CPM 阶梯 / 开放悬赏池（把风险给算法）</text>
+  <text x="558" y="186" font-size="12.5" fill="#1E3A8A">• 每周抓出 1 万+ 爆款 Hook，矩阵换场景翻拍 10 版</text>
+
+  <!-- Arrow 2 -> 3 (down) -->
+  <line x1="750" y1="223" x2="750" y2="262" stroke="#2563EB" stroke-width="2.6"/>
+  <polygon points="750,272 743,259 757,259" fill="#2563EB"/>
+
+  <!-- Bottom-Right: Node 3 -->
+  <rect x="540" y="274" width="420" height="155" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <rect x="558" y="290" width="265" height="26" rx="6" fill="#059669"/>
+  <text x="690" y="308" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">③ 爆款转白名单广告 + 四平台复用</text>
+  <text x="558" y="340" font-size="12.5" fill="#065F46">• 自然流跑出高互动爆款 → 拿 Spark / Partnership 授权</text>
+  <text x="558" y="366" font-size="12.5" fill="#065F46">• 放进 Meta / TikTok 付费加热放大 10 倍</text>
+  <text x="558" y="392" font-size="12.5" fill="#065F46">• 同脚本横铺 TikTok / Reels / Shorts / X 吃四端红利</text>
+
+  <!-- Arrow 3 -> 4 (left) -->
+  <line x1="540" y1="352" x2="472" y2="352" stroke="#10B981" stroke-width="2.6"/>
+  <polygon points="462,352 475,345 475,359" fill="#10B981"/>
+
+  <!-- Bottom-Left: Node 4 -->
+  <rect x="40" y="274" width="420" height="155" rx="14" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <rect x="58" y="290" width="275" height="26" rx="6" fill="#7C3AED"/>
+  <text x="195" y="308" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">④ 承接页 1:1 转化 + 成品水印二次裂变</text>
+  <text x="58" y="340" font-size="12.5" fill="#4C1D95">• 手机内置浏览器直达同款功能页（配队列防 502）</text>
+  <text x="58" y="366" font-size="12.5" fill="#4C1D95">• 优雅 Made with X 水印 + 一键 Remix 复刻按钮</text>
+  <text x="58" y="392" font-size="12.5" fill="#4C1D95">• 反向推高 Google 品牌词搜索与新玩法造词热度</text>
+
+  <!-- Arrow 4 -> 1 (up) -->
+  <line x1="250" y1="274" x2="250" y2="235" stroke="#7C3AED" stroke-width="2.6"/>
+  <polygon points="250,225 243,238 257,238" fill="#7C3AED"/>
+</svg>

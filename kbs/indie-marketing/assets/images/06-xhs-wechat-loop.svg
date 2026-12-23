@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <rect width="1000" height="470" rx="16" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">图 06：小红书 × 微信私域双向增长闭环（种草拉新 · 合规承接 · 反向加热）</text>
+
+  <!-- Left: Xiaohongshu Public Pool -->
+  <rect x="30" y="70" width="405" height="305" rx="16" fill="#FFF1F2" stroke="#E11D48" stroke-width="2.2"/>
+  <rect x="50" y="88" width="265" height="30" rx="8" fill="#E11D48"/>
+  <text x="182" y="108" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">小红书公域（种草与搜索获客池）</text>
+
+  <rect x="50" y="134" width="365" height="68" rx="10" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1.5"/>
+  <text x="66" y="158" font-size="13" font-weight="700" fill="#9F1239">1. 活人实测笔记（拒绝精修硬广）</text>
+  <text x="66" y="182" font-size="11.5" fill="#475569">手机拍屏前后对比 · 客观平替横评 · 独立开发迭代日志</text>
+
+  <rect x="50" y="214" width="365" height="68" rx="10" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1.5"/>
+  <text x="66" y="238" font-size="13" font-weight="700" fill="#9F1239">2. 小红书搜索 SEO（吃半年长尾咨询）</text>
+  <text x="66" y="262" font-size="11.5" fill="#475569">挖下拉词 → 埋进标题前 12 字 + 正文 + 图片 OCR + 标签</text>
+
+  <rect x="50" y="294" width="365" height="62" rx="10" fill="#FFE4E6"/>
+  <text x="66" y="318" font-size="12" font-weight="700" fill="#BE123C">⚠ 严禁正文/私信直发微信号、二维码或“绿泡泡”谐音</text>
+  <text x="66" y="340" font-size="11.5" fill="#9F1239">安全路径：企业专业号聚光组件 / 站内粉丝群 / 品牌名搜一搜</text>
+
+  <!-- Center Bidirectional Arrows -->
+  <!-- Top Arrow: XHS -> WeChat -->
+  <line x1="435" y1="168" x2="555" y2="168" stroke="#059669" stroke-width="3"/>
+  <polygon points="565,168 552,160 552,176" fill="#059669"/>
+  <rect x="444" y="116" width="112" height="42" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="500" y="134" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065F46">合规承接进私域</text>
+  <text x="500" y="151" text-anchor="middle" font-size="10.5" fill="#047857">搜品牌名/群/聚光</text>
+
+  <!-- Bottom Arrow: WeChat -> XHS -->
+  <line x1="565" y1="286" x2="445" y2="286" stroke="#E11D48" stroke-width="3"/>
+  <polygon points="435,286 448,278 448,294" fill="#E11D48"/>
+  <rect x="444" y="298" width="112" height="58" rx="8" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.5"/>
+  <text x="500" y="317" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9F1239">微信反推加热</text>
+  <text x="500" y="334" text-anchor="middle" font-size="10.5" fill="#BE123C">朋友圈/群真互动</text>
+  <text x="500" y="349" text-anchor="middle" font-size="10.5" fill="#BE123C">+ 老用户晒单反哺</text>
+
+  <!-- Right: WeChat Private Pool -->
+  <rect x="565" y="70" width="405" height="305" rx="16" fill="#ECFDF5" stroke="#059669" stroke-width="2.2"/>
+  <rect x="585" y="88" width="265" height="30" rx="8" fill="#059669"/>
+  <text x="717" y="108" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">微信私域（信任转化与复购收钱池）</text>
+
+  <rect x="585" y="134" width="365" height="68" rx="10" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.5"/>
+  <text x="601" y="158" font-size="13" font-weight="700" fill="#065F46">1. 3 分钟极简激活（企微活码/个人号）</text>
+  <text x="601" y="182" font-size="11.5" fill="#475569">通过即发免配置试用链接 + 问 1 句真实场景破冰</text>
+
+  <rect x="585" y="214" width="365" height="68" rx="10" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.5"/>
+  <text x="601" y="238" font-size="13" font-weight="700" fill="#065F46">2. 朋友圈“活人主理人”日更节奏</text>
+  <text x="601" y="262" font-size="11.5" fill="#475569">40% 真实迭代日志 · 30% 用户反馈截图 · 30% 干货解法</text>
+
+  <rect x="585" y="294" width="365" height="62" rx="10" fill="#D1FAE5"/>
+  <text x="601" y="318" font-size="12" font-weight="700" fill="#065F46">3. 种子共创群与二次裂变</text>
+  <text x="601" y="340" font-size="11.5" fill="#047857">秒级答疑 + 收集付费需求 + 鼓励满意老用户小红书晒单</text>
+
+  <rect x="60" y="396" width="880" height="48" rx="10" fill="#0F172A"/>
+  <text x="500" y="425" text-anchor="middle" font-size="13" font-weight="700" fill="#F8FAFC">核心心法：绝不靠互赞群刷量（秒限流）——用微信真实关系链托起小红书初始互动，再把公域搜索流量稳稳接回微信成交</text>
+</svg>

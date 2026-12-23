@@ -1,0 +1,40 @@
+{
+  "title": "独立产品营销实战知识库",
+  "subtitle": "公共底座 + 国内作战（微信/小红书/知乎/抖音/B站/闲鱼）+ 海外出海（Reddit/领英/TikTok/造词增长/GEO）+ 真实案例与证据边界。",
+  "order": 5,
+  "cover": "assets/images/00-indie-marketing-roadmap.svg",
+  "stages": [
+    {
+      "href": "01-公共底座/01-AI时代独立营销认知与定位.html",
+      "meta": "Part 01 · 公共底座（通用）",
+      "title": "情报、转化与 AI 流水线",
+      "desc": "先看穿同行流量、赚钱广告与差评痛点，守住 PMF 转化红线与证据边界"
+    },
+    {
+      "href": "02-国内作战篇/02-小红书与微信私域双向增长闭环（种草·搜索SEO·合规导流）.html",
+      "meta": "Part 02 · 国内作战篇",
+      "title": "小红书 × 微信全域闭环",
+      "desc": "小红书搜索 SEO + 微信私域双向联动、搜一搜、视频号直播、知乎 GEO 与闲鱼测付费"
+    },
+    {
+      "href": "03-海外出海篇/02-海外冷启动破零与前10个用户实战（领英·Reddit·X·Fiverr测付费）.html",
+      "meta": "Part 03 · 海外出海篇",
+      "title": "前 10 用户、UGC 与造词",
+      "desc": "领英私信/Fiverr 测付费、素人 Creator Farm、反向 SEO 造词增长与英文 GEO"
+    },
+    {
+      "href": "04-双市场案例库/01-海外案例-Higgsfield-AI造词增长与边界深度拆解.html",
+      "meta": "Part 04 · 双市场案例库",
+      "title": "Higgsfield · AFFiNE · HeyGen",
+      "desc": "严守「已证实路径 / 成立边界 / 证据缺口」三分离，拒绝成功学滤镜"
+    }
+  ],
+  "section_meta": {
+    "总览": { "label": "总览与 v2.0 大纲", "desc": "独立产品营销知识库导览与国内外分篇结构" },
+    "01-公共底座": { "label": "01 · 公共底座（国内外通用）", "desc": "AI 时代真实瓶颈、前置情报方法论、官网转化/定价/PMF 红线与一人公司节奏" },
+    "02-国内作战篇": { "label": "02 · 国内作战篇", "desc": "国内情报、小红书×微信双向闭环、微信全域/直播/小报童、知乎微博中文 GEO、抖音/B站/闲鱼与合规" },
+    "03-海外出海篇": { "label": "03 · 海外出海篇", "desc": "海外看站与广告库、领英/Reddit/Fiverr 前 10 用户、TikTok UGC、反向 SEO 造词、英文 GEO 与放量红线" },
+    "04-双市场案例库": { "label": "04 · 双市场案例库", "desc": "Higgsfield AI、AFFiNE/HeyGen/Gamma（生姜 Iris）、Cal AI/Cursor 等海外对照与国内四大原型复盘" },
+    "05-实战工具箱": { "label": "05 · 实战工具箱", "desc": "通用/国内/海外三栏工具矩阵、48 小时交互检查表、搜索语法模板包与高频问题速查索引" }
+  }
+}

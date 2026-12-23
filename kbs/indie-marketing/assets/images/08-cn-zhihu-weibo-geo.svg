@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" width="1000" height="450">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <rect width="1000" height="450" rx="16" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">图 08：知乎截流、微博借势与中文 AI 搜索（豆包 / 元宝 / DeepSeek / Kimi）GEO 布局</text>
+
+  <!-- Left: 5 Chinese Authoritative Sources -->
+  <rect x="25" y="68" width="445" height="300" rx="14" fill="#F8FAFC" stroke="#2563EB" stroke-width="2"/>
+  <rect x="45" y="84" width="280" height="28" rx="7" fill="#2563EB"/>
+  <text x="185" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">中文大模型最偏爱的 5 大高权重信源</text>
+
+  <rect x="45" y="124" width="405" height="42" rx="8" fill="#ECFDF5" stroke="#34D399"/>
+  <text x="60" y="150" font-size="12" font-weight="700" fill="#065F46">1. 微信公众号深度对比文 → 腾讯元宝原生直连 + DeepSeek/Kimi</text>
+
+  <rect x="45" y="174" width="405" height="42" rx="8" fill="#EFF6FF" stroke="#60A5FA"/>
+  <text x="60" y="200" font-size="12" font-weight="700" fill="#1E3A8A">2. 知乎客观横评高赞回答 → 全系大模型 + 百度高权重引用</text>
+
+  <rect x="45" y="224" width="405" height="42" rx="8" fill="#FFF7ED" stroke="#FDBA74"/>
+  <text x="60" y="250" font-size="12" font-weight="700" fill="#9A3412">3. 头条号 / 抖音图文同步 → 豆包（字节生态强关联抓取）</text>
+
+  <rect x="45" y="274" width="405" height="42" rx="8" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text x="60" y="300" font-size="12" font-weight="700" fill="#5B21B6">4. 少数派 / 小众软件 / 36氪投稿 → 高信任第三方权威背书</text>
+
+  <rect x="45" y="324" width="405" height="34" rx="8" fill="#F1F5F9" stroke="#94A3B8"/>
+  <text x="60" y="346" font-size="12" font-weight="700" fill="#334155">5. GitHub 中文 README + 独立官网结构化 FAQ / 对比表</text>
+
+  <!-- Arrow to AI Engines -->
+  <line x1="470" y1="218" x2="522" y2="218" stroke="#4F46E5" stroke-width="3"/>
+  <polygon points="532,218 518,210 518,226" fill="#4F46E5"/>
+  <text x="498" y="202" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4338CA">联网检索</text>
+
+  <!-- Right Top: Chinese AI Engines -->
+  <rect x="534" y="68" width="440" height="145" rx="14" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <rect x="554" y="84" width="265" height="28" rx="7" fill="#4F46E5"/>
+  <text x="686" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">中文 AI 推荐入口（GEO 占位）</text>
+  <text x="554" y="138" font-size="13" font-weight="700" fill="#312E81">豆包 · 腾讯元宝 · DeepSeek · Kimi · 通义</text>
+  <text x="554" y="164" font-size="12" fill="#4338CA">• 全网统一“品牌名 + 核心品类实体词”</text>
+  <text x="554" y="188" font-size="12" fill="#4338CA">• 每月盲测 5 个模型 → 反查底部引用链接逐个补位</text>
+
+  <!-- Right Bottom: Zhihu + Weibo Tactics -->
+  <rect x="534" y="228" width="440" height="140" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <rect x="554" y="244" width="265" height="28" rx="7" fill="#D97706"/>
+  <text x="686" y="263" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">知乎截流 × 微博实时借势打法</text>
+  <text x="554" y="296" font-size="12" fill="#78350F">• 知乎：挑浏览 ≥5万、回答 &lt;80 且老旧的选型题发客观横评</text>
+  <text x="554" y="320" font-size="12" fill="#78350F">• 微博：实时盯竞品涨价/宕机/吐槽窗口发救急平替方案</text>
+  <text x="554" y="344" font-size="12" fill="#78350F">• 给 5万–50万粉工具/数码博主投 15 秒动图 + 免费体验码</text>
+
+  <rect x="65" y="388" width="870" height="40" rx="10" fill="#0F172A"/>
+  <text x="500" y="413" text-anchor="middle" font-size="12.5" font-weight="700" fill="#F8FAFC">核心原则：知乎客观对比 3–5 个工具（坦诚写局限）+ 官网结构化对比表 ＝ 同时吃下自然搜索与中文 AI 推荐</text>
+</svg>

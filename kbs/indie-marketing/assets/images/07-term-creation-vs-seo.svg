@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <rect width="1000" height="520" rx="16" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">图 07：传统 SEO vs 反向 SEO“造词增长”完整链路与适用边界（Q063–Q064）</text>
+
+  <!-- Top Row: Traditional SEO -->
+  <rect x="25" y="62" width="950" height="92" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.8"/>
+  <rect x="42" y="76" width="175" height="24" rx="6" fill="#64748B"/>
+  <text x="129" y="93" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">传统 SEO（存量卷排名）</text>
+  <text x="235" y="93" font-size="12" fill="#475569">顺序：先有搜索需求 → 后建页面</text>
+
+  <rect x="42" y="110" width="190" height="32" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="137" y="131" text-anchor="middle" font-size="12" fill="#334155">1. 工具查已有热词</text>
+  <line x1="232" y1="126" x2="262" y2="126" stroke="#94A3B8" stroke-width="2"/>
+  <polygon points="268,126 260,121 260,131" fill="#94A3B8"/>
+
+  <rect x="270" y="110" width="190" height="32" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="365" y="131" text-anchor="middle" font-size="12" fill="#334155">2. 建站铺内容页</text>
+  <line x1="460" y1="126" x2="490" y2="126" stroke="#94A3B8" stroke-width="2"/>
+  <polygon points="496,126 488,121 488,131" fill="#94A3B8"/>
+
+  <rect x="498" y="110" width="215" height="32" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="605" y="131" text-anchor="middle" font-size="12" fill="#334155">3. 与老站/巨头死卷外链</text>
+  <line x1="713" y1="126" x2="743" y2="126" stroke="#94A3B8" stroke-width="2"/>
+  <polygon points="749,126 741,121 741,131" fill="#94A3B8"/>
+
+  <rect x="751" y="110" width="206" height="32" rx="7" fill="#FEE2E2"/>
+  <text x="854" y="131" text-anchor="middle" font-size="12" font-weight="700" fill="#991B1B">新站突围慢（宜打拦截词）</text>
+
+  <!-- Middle Row: Term-Creation Growth (Reverse SEO) -->
+  <rect x="25" y="174" width="950" height="176" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>
+  <rect x="42" y="188" width="250" height="26" rx="6" fill="#2563EB"/>
+  <text x="167" y="206" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">反向 SEO · 造词增长两阶段链路</text>
+  <text x="310" y="206" font-size="12.5" font-weight="700" fill="#1E40AF">核心顺序颠倒：页面先于需求存在 · 搜索是传播的副产品</text>
+
+  <rect x="42" y="228" width="168" height="104" rx="10" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.6"/>
+  <text x="126" y="252" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E3A8A">① 零搜索空位埋页</text>
+  <text x="126" y="276" text-anchor="middle" font-size="11.5" fill="#475569">期权思维低成本建页</text>
+  <text x="126" y="296" text-anchor="middle" font-size="11" fill="#2563EB">如 /motion/ 对应</text>
+  <text x="126" y="314" text-anchor="middle" font-size="11" font-weight="700" fill="#2563EB">Earth Zoom Out</text>
+
+  <line x1="210" y1="280" x2="228" y2="280" stroke="#2563EB" stroke-width="2.2"/>
+  <polygon points="234,280 226,275 226,285" fill="#2563EB"/>
+
+  <rect x="235" y="228" width="174" height="104" rx="10" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.6"/>
+  <text x="322" y="252" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E3A8A">② 社媒奇观引爆</text>
+  <text x="322" y="276" text-anchor="middle" font-size="11.5" fill="#475569">3 秒“哇”演示自发转发</text>
+  <text x="322" y="296" text-anchor="middle" font-size="11.5" fill="#475569">本质是“共识复制”</text>
+  <text x="322" y="316" text-anchor="middle" font-size="11" fill="#2563EB">起量点在社媒而非搜索</text>
+
+  <line x1="409" y1="280" x2="427" y2="280" stroke="#2563EB" stroke-width="2.2"/>
+  <polygon points="433,280 425,275 425,285" fill="#2563EB"/>
+
+  <rect x="434" y="228" width="168" height="104" rx="10" fill="#DCFCE7" stroke="#10B981" stroke-width="1.8"/>
+  <text x="518" y="252" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065F46">③ 最早页稳拿第 1</text>
+  <text x="518" y="276" text-anchor="middle" font-size="11.5" fill="#047857">全网开始搜这个新词</text>
+  <text x="518" y="296" text-anchor="middle" font-size="11.5" fill="#047857">最早网页先发占位</text>
+  <text x="518" y="316" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">吃满免费搜索第一名</text>
+
+  <line x1="602" y1="280" x2="620" y2="280" stroke="#059669" stroke-width="2.2"/>
+  <polygon points="626,280 618,275 618,285" fill="#059669"/>
+
+  <rect x="627" y="228" width="168" height="104" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+  <text x="711" y="252" text-anchor="middle" font-size="12.5" font-weight="700" fill="#312E81">④ 常态化造词产能</text>
+  <text x="711" y="276" text-anchor="middle" font-size="11.5" fill="#4338CA">持续推新玩法词</text>
+  <text x="711" y="296" text-anchor="middle" font-size="11" font-weight="700" fill="#4F46E5">higgsfield katana</text>
+  <text x="711" y="316" text-anchor="middle" font-size="11" fill="#4338CA">靠数量对冲单次失败</text>
+
+  <line x1="795" y1="280" x2="813" y2="280" stroke="#4F46E5" stroke-width="2.2"/>
+  <polygon points="819,280 811,275 811,285" fill="#4F46E5"/>
+
+  <rect x="820" y="228" width="140" height="104" rx="10" fill="#1E293B"/>
+  <text x="890" y="264" text-anchor="middle" font-size="12.5" font-weight="700" fill="#38BDF8">词流量叠加</text>
+  <text x="890" y="288" text-anchor="middle" font-size="11.5" fill="#E2E8F0">多新词持续累积</text>
+  <text x="890" y="308" text-anchor="middle" font-size="11.5" fill="#34D399">反哺品牌增长</text>
+
+  <!-- Bottom Row: Two Practical Decisions & Hard Boundary -->
+  <rect x="25" y="370" width="465" height="126" rx="12" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.8"/>
+  <text x="45" y="398" font-size="13.5" font-weight="700" fill="#9F1239">⚠ 绝不能硬套的 3 条边界（反成功学）</text>
+  <text x="45" y="424" font-size="12" fill="#BE123C">• 无“3 秒可转发视觉奇观”的后台/重 B 端产品切勿硬造词</text>
+  <text x="45" y="448" font-size="12" fill="#BE123C">• 警惕幸存者偏差：外人只看见 2 个爆词，看不见 N 个冷词</text>
+  <text x="45" y="472" font-size="12" fill="#BE123C">• 必须先算清连续试错 10 个词哑火时的研发与内容成本</text>
+
+  <rect x="510" y="370" width="465" height="126" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8"/>
+  <text x="530" y="398" font-size="13.5" font-weight="700" fill="#065F46">✓ 小团队务实替代路：敏捷“跟风追新词” + GEO</text>
+  <text x="530" y="424" font-size="12" fill="#047857">• 盯源头在 X/TikTok 而非 Google，第一时间捕捉刚冒头的新玩法词</text>
+  <text x="530" y="448" font-size="12" fill="#047857">• 验证 Google Trends 抬头且前 10 弱 → 48h 极速上承接页抢首单</text>
+  <text x="530" y="472" font-size="12" fill="#047857">• 追词赚现金流，长期仍须同步沉淀老词、对比页与 GEO 资产</text>
+</svg>

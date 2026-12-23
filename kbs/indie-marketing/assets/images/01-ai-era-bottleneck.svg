@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <rect width="1000" height="470" rx="16" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">图 01：ChatGPT for Marketing 之后，独立产品营销的真实瓶颈转移</text>
+
+  <!-- Left: Commoditized -->
+  <rect x="30" y="64" width="420" height="248" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="50" y="82" width="230" height="28" rx="7" fill="#64748B"/>
+  <text x="165" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">正在快速贬值（AI 已秒级量产）</text>
+  <text x="52" y="138" font-size="13.5" fill="#475569">• 凭空写 30 页营销方案与品牌口号</text>
+  <text x="52" y="168" font-size="13.5" fill="#475569">• 批量生成中规中矩的广告文案与冷邮件</text>
+  <text x="52" y="198" font-size="13.5" fill="#475569">• 堆砌通用行业科普 SEO 博客</text>
+  <text x="52" y="228" font-size="13.5" fill="#475569">• 拍脑袋做功能清单式官网首页</text>
+  <rect x="50" y="254" width="380" height="40" rx="8" fill="#FEE2E2"/>
+  <text x="240" y="279" text-anchor="middle" font-size="12.5" font-weight="700" fill="#991B1B">⚠ 输入拍脑袋假设 → AI 只会 10 倍速生产精致废话</text>
+
+  <!-- Center Arrow -->
+  <line x1="452" y1="188" x2="518" y2="188" stroke="#2563EB" stroke-width="3"/>
+  <polygon points="528,188 514,180 514,196" fill="#2563EB"/>
+  <text x="488" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">稀缺壁垒</text>
+  <text x="488" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">前移</text>
+
+  <!-- Right: Scarce Moat -->
+  <rect x="530" y="64" width="440" height="248" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>
+  <rect x="550" y="82" width="250" height="28" rx="7" fill="#2563EB"/>
+  <text x="675" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">真正稀缺的 4 大核心竞争力</text>
+  <text x="552" y="138" font-size="13.5" font-weight="700" fill="#1E3A8A">1. 前置情报力：看穿同行流量盘子与赚钱长跑广告</text>
+  <text x="552" y="168" font-size="13.5" font-weight="700" fill="#1E3A8A">2. 原话洞察力：从 Reddit 与 1–3 星差评抓真实买单词</text>
+  <text x="552" y="198" font-size="13.5" font-weight="700" fill="#1E3A8A">3. 分发嵌入力：3 秒奇观演示、微工具、水印与造词占位</text>
+  <text x="552" y="228" font-size="13.5" font-weight="700" fill="#1E3A8A">4. 信任与复利：真实人设、开源背书与 AI 搜索 GEO 权重</text>
+  <rect x="550" y="254" width="400" height="40" rx="8" fill="#DCFCE7"/>
+  <text x="750" y="279" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065F46">✓ 先喂一手真实情报，再让 AI 10 倍放大执行效率</text>
+
+  <!-- Bottom: Correct 4-step sequence -->
+  <rect x="30" y="334" width="940" height="110" rx="14" fill="#0F172A"/>
+  <text x="55" y="362" font-size="13.5" font-weight="700" fill="#38BDF8">独立产品营销正确先后顺序（Q004）：</text>
+  <rect x="55" y="378" width="205" height="48" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="157" y="400" text-anchor="middle" font-size="12.5" font-weight="700" fill="#F8FAFC">① 48h 前置情报卡</text>
+  <text x="157" y="418" text-anchor="middle" font-size="11" fill="#94A3B8">拆 3 同行 + 3 广告 + 30 差评</text>
+
+  <line x1="262" y1="402" x2="282" y2="402" stroke="#64748B" stroke-width="2"/>
+  <polygon points="288,402 280,397 280,407" fill="#64748B"/>
+
+  <rect x="290" y="378" width="205" height="48" rx="8" fill="#1E293B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="392" y="400" text-anchor="middle" font-size="12.5" font-weight="700" fill="#F8FAFC">② 手动破零 10–30 单</text>
+  <text x="392" y="418" text-anchor="middle" font-size="11" fill="#94A3B8">验证陌生人真肯掏钱</text>
+
+  <line x1="497" y1="402" x2="517" y2="402" stroke="#64748B" stroke-width="2"/>
+  <polygon points="523,402 515,397 515,407" fill="#64748B"/>
+
+  <rect x="525" y="378" width="205" height="48" rx="8" fill="#1E293B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="627" y="400" text-anchor="middle" font-size="12.5" font-weight="700" fill="#F8FAFC">③ 死磕 1 条主渠道</text>
+  <text x="627" y="418" text-anchor="middle" font-size="11" fill="#94A3B8">短视频 UGC 或拦截 SEO/微工具</text>
+
+  <line x1="732" y1="402" x2="752" y2="402" stroke="#64748B" stroke-width="2"/>
+  <polygon points="758,402 750,397 750,407" fill="#64748B"/>
+
+  <rect x="760" y="378" width="185" height="48" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="852" y="400" text-anchor="middle" font-size="12.5" font-weight="700" fill="#F8FAFC">④ 投流 / pSEO / 自动化</text>
+  <text x="852" y="418" text-anchor="middle" font-size="11" fill="#94A3B8">月入稳破 $3k 后放大复利</text>
+</svg>

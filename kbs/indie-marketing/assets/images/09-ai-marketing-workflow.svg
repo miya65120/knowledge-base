@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <rect width="1000" height="460" rx="16" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">图 09：一手情报驱动的 AI 营销流水线与一人公司每周 9 小时节奏（Q081–Q086）</text>
+
+  <!-- Top: 4-Stage AI Workflow -->
+  <rect x="25" y="66" width="218" height="162" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="42" y="80" width="145" height="24" rx="6" fill="#2563EB"/>
+  <text x="114" y="97" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">1. 真实情报落盘</text>
+  <text x="42" y="128" font-size="12" fill="#1E3A8A">• intel/competitors.md</text>
+  <text x="42" y="152" font-size="12" fill="#1E3A8A">• intel/ads.md（长跑广告）</text>
+  <text x="42" y="176" font-size="12" fill="#1E3A8A">• intel/voc-reddit.md</text>
+  <text x="42" y="210" font-size="11.5" font-weight="700" fill="#2563EB">绝不空手让 AI 瞎编</text>
+
+  <line x1="243" y1="147" x2="265" y2="147" stroke="#4F46E5" stroke-width="2.2"/>
+  <polygon points="271,147 263,142 263,152" fill="#4F46E5"/>
+
+  <rect x="272" y="66" width="218" height="162" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+  <rect x="289" y="80" width="150" height="24" rx="6" fill="#4F46E5"/>
+  <text x="364" y="97" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">2. AI 聚类提炼弹药</text>
+  <text x="289" y="128" font-size="12" fill="#312E81">• 归类 Top 3 高频抱怨</text>
+  <text x="289" y="152" font-size="12" fill="#312E81">• 找广告承诺 vs 差评落差</text>
+  <text x="289" y="176" font-size="12" fill="#312E81">• 派生 10 组 Hook 与首屏</text>
+  <text x="289" y="210" font-size="11.5" font-weight="700" fill="#4F46E5">强制每条引用真实原话</text>
+
+  <line x1="490" y1="147" x2="512" y2="147" stroke="#D97706" stroke-width="2.2"/>
+  <polygon points="518,147 510,142 510,152" fill="#D97706"/>
+
+  <rect x="519" y="66" width="218" height="162" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="536" y="80" width="150" height="24" rx="6" fill="#D97706"/>
+  <text x="611" y="97" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">3. 人工把关去 AI 味</text>
+  <text x="536" y="128" font-size="12" fill="#92400E">• 砍光套话与翻译腔</text>
+  <text x="536" y="152" font-size="12" fill="#92400E">• 注入真实细节与局限</text>
+  <text x="536" y="176" font-size="12" fill="#92400E">• 真人发帖与私信互动</text>
+  <text x="536" y="210" font-size="11.5" font-weight="700" fill="#B45309">严禁全自动机器人刷屏</text>
+
+  <line x1="737" y1="147" x2="759" y2="147" stroke="#059669" stroke-width="2.2"/>
+  <polygon points="765,147 757,142 757,152" fill="#059669"/>
+
+  <rect x="766" y="66" width="209" height="162" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8"/>
+  <rect x="781" y="80" width="155" height="24" rx="6" fill="#059669"/>
+  <text x="858" y="97" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">4. 极简归因与算账</text>
+  <text x="781" y="128" font-size="12" fill="#065F46">• UTM + 5 核心漏斗事件</text>
+  <text x="781" y="152" font-size="12" fill="#065F46">• Clarity 录屏 + 来源问卷</text>
+  <text x="781" y="176" font-size="12" fill="#065F46">• 核算 LTV ≥ 3×CAC</text>
+  <text x="781" y="210" font-size="11.5" font-weight="700" fill="#059669">数据喂回更新下周弹药</text>
+
+  <!-- Bottom: Solo Founder 9h/week MVM Schedule -->
+  <rect x="25" y="254" width="950" height="184" rx="14" fill="#0F172A"/>
+  <text x="48" y="284" font-size="14" font-weight="700" fill="#38BDF8">一人公司每周 9 小时最小可行营销节奏表（MVM Schedule · Q084）</text>
+
+  <rect x="48" y="302" width="212" height="114" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="64" y="328" font-size="13" font-weight="700" fill="#7DD3FC">周一 · 情报日（1.5h）</text>
+  <text x="64" y="354" font-size="11.5" fill="#CBD5E1">扫 3 竞品广告/官网变动</text>
+  <text x="64" y="376" font-size="11.5" fill="#CBD5E1">读 AI 推送的高分痛点帖</text>
+  <text x="64" y="400" font-size="11.5" font-weight="700" fill="#38BDF8">定本周 1 个主打角度</text>
+
+  <rect x="278" y="302" width="212" height="114" rx="10" fill="#1E293B" stroke="#818CF8" stroke-width="1.3"/>
+  <text x="294" y="328" font-size="13" font-weight="700" fill="#C7D2FE">周二/四 · 触达日（3h）</text>
+  <text x="294" y="354" font-size="11.5" fill="#CBD5E1">真人回 3–5 条高意向求助</text>
+  <text x="294" y="376" font-size="11.5" fill="#CBD5E1">发 5 封带上下文精准私信</text>
+  <text x="294" y="400" font-size="11.5" font-weight="700" fill="#A5B4FC">持续拿真人反馈与首单</text>
+
+  <rect x="508" y="302" width="212" height="114" rx="10" fill="#1E293B" stroke="#34D399" stroke-width="1.3"/>
+  <text x="524" y="328" font-size="13" font-weight="700" fill="#6EE7B7">周三 · 资产日（2.5h）</text>
+  <text x="524" y="354" font-size="11.5" fill="#CBD5E1">产出 1 份长效复利资产：</text>
+  <text x="524" y="376" font-size="11.5" fill="#CBD5E1">对比页/微工具/3 条演示片</text>
+  <text x="524" y="400" font-size="11.5" font-weight="700" fill="#34D399">每周累加长期流量池</text>
+
+  <rect x="738" y="302" width="214" height="114" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="754" y="328" font-size="13" font-weight="700" fill="#FDE68A">周五 · 复盘日（2h）</text>
+  <text x="754" y="354" font-size="11.5" fill="#CBD5E1">看 10 条 Clarity 真人录屏</text>
+  <text x="754" y="376" font-size="11.5" fill="#CBD5E1">查 UTM 来源与注册转化</text>
+  <text x="754" y="400" font-size="11.5" font-weight="700" fill="#FBBF24">修掉本周最大漏斗卡点</text>
+</svg>

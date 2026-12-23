@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" width="1000" height="450">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <rect width="1000" height="450" rx="16" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">图 02：前置情报三座大山与“证据三分离”反偏差护栏</text>
+
+  <!-- 3 Pillars -->
+  <rect x="30" y="66" width="295" height="215" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="48" y="82" width="185" height="26" rx="6" fill="#2563EB"/>
+  <text x="140" y="100" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">大山 1 · 流量盘子在哪</text>
+  <text x="48" y="132" font-size="12.5" fill="#1E3A8A">• 锁定 ≤3 个同商业模式竞品</text>
+  <text x="48" y="158" font-size="12.5" fill="#1E3A8A">• 拉长 6–12 月辨脉冲 vs 常青</text>
+  <text x="48" y="184" font-size="12.5" fill="#1E3A8A">• 扒 Top 引流页与暗流量源头</text>
+  <rect x="48" y="218" width="259" height="44" rx="8" fill="#DBEAFE"/>
+  <text x="177" y="238" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E40AF">海外看 Similarweb/Ahrefs</text>
+  <text x="177" y="255" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E40AF">国内看蝉妈妈/千瓜/微信指数/七麦</text>
+
+  <rect x="352" y="66" width="295" height="215" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <rect x="370" y="82" width="185" height="26" rx="6" fill="#D97706"/>
+  <text x="462" y="100" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">大山 2 · 投啥广告真赚钱</text>
+  <text x="370" y="132" font-size="12.5" fill="#92400E">• 筛连投 ≥30 天与多组复制赢家</text>
+  <text x="370" y="158" font-size="12.5" fill="#92400E">• 拆痛点/演示/Offer/落地页 5 维</text>
+  <text x="370" y="184" font-size="12.5" fill="#92400E">• 翻爆款广告下方真实评论顾虑</text>
+  <rect x="370" y="218" width="259" height="44" rx="8" fill="#FEF3C7"/>
+  <text x="499" y="238" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400E">海外看 Meta/Google/TikTok 广告库</text>
+  <text x="499" y="255" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400E">国内看巨量创意/腾讯广告/聚光赞助</text>
+
+  <rect x="674" y="66" width="296" height="215" rx="14" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <rect x="692" y="82" width="195" height="26" rx="6" fill="#059669"/>
+  <text x="789" y="100" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">大山 3 · 用户在评论区骂啥</text>
+  <text x="692" y="132" font-size="12.5" fill="#065F46">• 专扒 2–3 星真实付费中差评</text>
+  <text x="692" y="158" font-size="12.5" fill="#065F46">• 过“真付费 4 信号”过滤嘴嗨</text>
+  <text x="692" y="184" font-size="12.5" fill="#065F46">• VoC 原话直接改成首屏与 Hook</text>
+  <rect x="692" y="218" width="260" height="44" rx="8" fill="#D1FAE5"/>
+  <text x="822" y="238" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065F46">海外看 Reddit / G2 / App Store</text>
+  <text x="822" y="255" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065F46">国内看小红书避雷 / 知乎 / 闲鱼</text>
+
+  <!-- Bottom: Evidence 3-Separation Guardrail -->
+  <rect x="30" y="304" width="940" height="122" rx="14" fill="#0F172A"/>
+  <text x="55" y="334" font-size="14" font-weight="700" fill="#FDA4AF">拆解铁律：每份情报卡强制做到“证据三分离”（严防视角偏差与幸存者偏差）</text>
+
+  <rect x="55" y="350" width="285" height="58" rx="8" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="197" y="373" text-anchor="middle" font-size="13" font-weight="700" fill="#6EE7B7">① 已验证路径</text>
+  <text x="197" y="395" text-anchor="middle" font-size="11.5" fill="#D1FAE5">有直接页面/数据/一手截图佐证</text>
+
+  <rect x="358" y="350" width="285" height="58" rx="8" fill="#78350F" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="500" y="373" text-anchor="middle" font-size="13" font-weight="700" fill="#FDE68A">② 成立前提与边界</text>
+  <text x="500" y="395" text-anchor="middle" font-size="11.5" fill="#FEF3C7">缺哪条前提就不能抄（如 3 秒奇观）</text>
+
+  <rect x="661" y="350" width="285" height="58" rx="8" fill="#881337" stroke="#FB7185" stroke-width="1.2"/>
+  <text x="803" y="373" text-anchor="middle" font-size="13" font-weight="700" fill="#FECDD3">③ 证据缺口（拒绝脑补）</text>
+  <text x="803" y="395" text-anchor="middle" font-size="11.5" fill="#FFE4E6">未查到 ≠ 没在做，先留白待补证</text>
+</svg>

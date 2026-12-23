@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 530" width="1000" height="530">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <rect width="1000" height="530" rx="16" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">图 10-1：Higgsfield AI (higgsfield.ai) 增长解剖与“证据三分离”边界图（Q091）</text>
+
+  <!-- Layer 1: Verified Path (Green) -->
+  <rect x="25" y="60" width="950" height="156" rx="14" fill="#ECFDF5" stroke="#059669" stroke-width="2.2"/>
+  <rect x="45" y="74" width="320" height="26" rx="6" fill="#059669"/>
+  <text x="205" y="92" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">第一层 · 已证实核心主链路（一线实证底稿）</text>
+  <text x="385" y="92" font-size="12" font-weight="700" fill="#065F46">两阶段反向 SEO 造词增长</text>
+
+  <rect x="45" y="112" width="205" height="86" rx="10" fill="#FFFFFF" stroke="#34D399" stroke-width="1.6"/>
+  <text x="147" y="135" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065F46">阶段 1A · 空位埋点</text>
+  <text x="147" y="158" text-anchor="middle" font-size="11.5" fill="#334155">Earth Zoom Out 词火前</text>
+  <text x="147" y="178" text-anchor="middle" font-size="11" fill="#059669">/motion/... 页面已提前存在</text>
+
+  <line x1="250" y1="155" x2="274" y2="155" stroke="#059669" stroke-width="2.2"/>
+  <polygon points="280,155 272,150 272,160" fill="#059669"/>
+
+  <rect x="282" y="112" width="205" height="86" rx="10" fill="#FFFFFF" stroke="#34D399" stroke-width="1.6"/>
+  <text x="384" y="135" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065F46">阶段 1B · 社媒引爆共识</text>
+  <text x="384" y="158" text-anchor="middle" font-size="11.5" fill="#334155">3 秒电影级视觉奇观转发</text>
+  <text x="384" y="178" text-anchor="middle" font-size="11" fill="#059669">热度一度超 GPTs，跟风站出单</text>
+
+  <line x1="487" y1="155" x2="511" y2="155" stroke="#059669" stroke-width="2.2"/>
+  <polygon points="517,155 509,150 509,160" fill="#059669"/>
+
+  <rect x="519" y="112" width="200" height="86" rx="10" fill="#FFFFFF" stroke="#34D399" stroke-width="1.6"/>
+  <text x="619" y="135" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065F46">阶段 1C · 吃满搜索第 1</text>
+  <text x="619" y="158" text-anchor="middle" font-size="11.5" fill="#334155">搜索在传播之后长出来</text>
+  <text x="619" y="178" text-anchor="middle" font-size="11" fill="#059669">全网最早页稳拿第 1 与最大流量</text>
+
+  <line x1="719" y1="155" x2="743" y2="155" stroke="#059669" stroke-width="2.2"/>
+  <polygon points="749,155 741,150 741,160" fill="#059669"/>
+
+  <rect x="751" y="112" width="204" height="86" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="1.8"/>
+  <text x="853" y="135" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065F46">阶段 2 · 造词常态化产能</text>
+  <text x="853" y="158" text-anchor="middle" font-size="11.5" fill="#047857">持续推新词（higgsfield katana</text>
+  <text x="853" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#065F46">28 天暴涨 200 倍至 11.6K）</text>
+
+  <!-- Layer 2: Public Media Dimensions (Blue) -->
+  <rect x="25" y="232" width="950" height="114" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="45" y="246" width="335" height="24" rx="6" fill="#2563EB"/>
+  <text x="212" y="263" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">第二层 · 公开报道补充维度（交叉参考，非一手审计）</text>
+
+  <rect x="45" y="282" width="215" height="50" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="152" y="303" text-anchor="middle" font-size="12" font-weight="700" fill="#1E3A8A">从换脸 App 转型</text>
+  <text x="152" y="321" text-anchor="middle" font-size="11" fill="#475569">切入浏览器电影级创意工作流</text>
+
+  <rect x="276" y="282" width="215" height="50" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="383" y="303" text-anchor="middle" font-size="12" font-weight="700" fill="#1E3A8A">Higgsfield Earn 激励</text>
+  <text x="383" y="321" text-anchor="middle" font-size="11" fill="#475569">按播放表现激励创作者分发</text>
+
+  <rect x="507" y="282" width="215" height="50" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="614" y="303" text-anchor="middle" font-size="12" font-weight="700" fill="#1E3A8A">X 高频微发布</text>
+  <text x="614" y="321" text-anchor="middle" font-size="11" fill="#475569">Ship Weekly 制造 24h 刷屏</text>
+
+  <rect x="738" y="282" width="217" height="50" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="846" y="303" text-anchor="middle" font-size="12" font-weight="700" fill="#1E3A8A">多模型聚合 + B2B 跃迁</text>
+  <text x="846" y="321" text-anchor="middle" font-size="11" fill="#475569">向广告代理商与企业团队收高 NRR</text>
+
+  <!-- Layer 3: Hard Boundaries & Evidence Gaps (Red/Amber) -->
+  <rect x="25" y="362" width="950" height="146" rx="14" fill="#FFF1F2" stroke="#E11D48" stroke-width="2"/>
+  <rect x="45" y="376" width="320" height="26" rx="6" fill="#E11D48"/>
+  <text x="205" y="394" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">第三层 · 成立边界、偏差警示与证据缺口墙</text>
+
+  <rect x="45" y="414" width="440" height="78" rx="8" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1.5"/>
+  <text x="60" y="436" font-size="12" font-weight="700" fill="#9F1239">为什么不能盲目照搬？（3 条边界）</text>
+  <text x="60" y="458" font-size="11.5" fill="#BE123C">• 前提：必须具备 3 秒可转发视觉奇观（后台/B端工具不成立）</text>
+  <text x="60" y="478" font-size="11.5" fill="#BE123C">• 偏差：存在幸存者偏差（未见失败冷词）与 SEO 视角偏差</text>
+
+  <rect x="505" y="414" width="450" height="78" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="520" y="436" font-size="12" font-weight="700" fill="#92400E">当前证据缺口（拒绝脑补，待后续补证）：</text>
+  <text x="520" y="458" font-size="11.5" fill="#78350F">• 实际付费广告量级与 ROI · 联盟实际占比 · pSEO 批量页总数</text>
+  <text x="520" y="478" font-size="11.5" fill="#78350F">• 订阅转化漏斗细节 · 下一步优先补挖：失败词与跟风站复盘</text>
+</svg>

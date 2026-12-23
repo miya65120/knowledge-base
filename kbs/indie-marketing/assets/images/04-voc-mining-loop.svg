@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <rect width="1000" height="460" rx="16" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">图 04：Reddit 与差评区一手需求挖掘 → 过滤伪需求 → VoC 原话转化闭环</text>
+
+  <!-- Column 1: Sources -->
+  <rect x="25" y="66" width="280" height="310" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="45" y="82" width="240" height="28" rx="7" fill="#2563EB"/>
+  <text x="165" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">1. 四大高情绪真实信源</text>
+
+  <rect x="45" y="126" width="240" height="52" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="60" y="148" font-size="12.5" font-weight="700" fill="#1E3A8A">Reddit 垂直买家子版块</text>
+  <text x="60" y="168" font-size="11" fill="#475569">搜 alternative / frustrated / pay</text>
+
+  <rect x="45" y="188" width="240" height="52" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="60" y="210" font-size="12.5" font-weight="700" fill="#1E3A8A">G2 / App Store 2–3 星差评</text>
+  <text x="60" y="230" font-size="11" fill="#475569">认真付费用户的结构性吐槽金矿</text>
+
+  <rect x="45" y="250" width="240" height="52" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="60" y="272" font-size="12.5" font-weight="700" fill="#1E3A8A">YouTube / TikTok 测评评论区</text>
+  <text x="60" y="292" font-size="11" fill="#475569">抓带问号的高频未满足功能追问</text>
+
+  <rect x="45" y="312" width="240" height="48" rx="8" fill="#DBEAFE"/>
+  <text x="165" y="341" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E40AF">RSS + 轻量 LLM 每日自动去噪推送</text>
+
+  <line x1="305" y1="220" x2="340" y2="220" stroke="#4F46E5" stroke-width="2.5"/>
+  <polygon points="348,220 337,213 337,227" fill="#4F46E5"/>
+
+  <!-- Column 2: Filter Gate -->
+  <rect x="350" y="66" width="300" height="310" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/>
+  <rect x="370" y="82" width="260" height="28" rx="7" fill="#D97706"/>
+  <text x="500" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">2. 真/伪付费需求过滤闸（Q035）</text>
+
+  <rect x="370" y="126" width="260" height="114" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6"/>
+  <text x="386" y="150" font-size="12.5" font-weight="700" fill="#065F46">✓ 绿灯：真付费需求</text>
+  <text x="386" y="174" font-size="11.5" fill="#047857">• 正在花钱买竞品或每周耗时凑合</text>
+  <text x="386" y="196" font-size="11.5" fill="#047857">• 卡在赚钱/交差/客户交付关键路径</text>
+  <text x="386" y="218" font-size="11.5" fill="#047857">• 能说出具体卡点且愿留资/试早鸟</text>
+
+  <rect x="370" y="252" width="260" height="108" rx="10" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.6"/>
+  <text x="386" y="276" font-size="12.5" font-weight="700" fill="#9F1239">✗ 红灯：伪需求 / 嘴嗨过滤掉</text>
+  <text x="386" y="300" font-size="11.5" fill="#BE123C">• 只喊“太贵了想要免费版”</text>
+  <text x="386" y="322" font-size="11.5" fill="#BE123C">• 泛泛说“想要个更好用的 AI 助手”</text>
+  <text x="386" y="344" font-size="11.5" fill="#BE123C">• 留一句 Cool idea 后彻底失联</text>
+
+  <line x1="650" y1="220" x2="685" y2="220" stroke="#10B981" stroke-width="2.5"/>
+  <polygon points="693,220 682,213 682,227" fill="#10B981"/>
+
+  <!-- Column 3: VoC Outputs -->
+  <rect x="695" y="66" width="280" height="310" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <rect x="715" y="82" width="240" height="28" rx="7" fill="#059669"/>
+  <text x="835" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">3. VoC 原话直接变现</text>
+
+  <rect x="715" y="126" width="240" height="66" rx="8" fill="#FFFFFF" stroke="#34D399" stroke-width="1.5"/>
+  <text x="730" y="150" font-size="12.5" font-weight="700" fill="#065F46">→ 落地页首屏 H1 与副标题</text>
+  <text x="730" y="174" font-size="11.5" fill="#475569">把吐槽原话直接改成 3 秒承诺</text>
+
+  <rect x="715" y="206" width="240" height="66" rx="8" fill="#FFFFFF" stroke="#34D399" stroke-width="1.5"/>
+  <text x="730" y="230" font-size="12.5" font-weight="700" fill="#065F46">→ 短视频前 3 秒 Hook 与 FAQ</text>
+  <text x="730" y="254" font-size="11.5" fill="#475569">精准化解成交前最后顾虑</text>
+
+  <rect x="715" y="286" width="240" height="74" rx="8" fill="#FFFFFF" stroke="#34D399" stroke-width="1.5"/>
+  <text x="730" y="310" font-size="12.5" font-weight="700" fill="#065F46">→ 真诚救火回帖导流 + GEO</text>
+  <text x="730" y="332" font-size="11.5" fill="#475569">9:1 原则 + 客观列 3 工具含自己</text>
+  <text x="730" y="350" font-size="11" fill="#059669">既拿精准单，又被 ChatGPT 收录</text>
+
+  <rect x="70" y="398" width="860" height="40" rx="10" fill="#0F172A"/>
+  <text x="500" y="423" text-anchor="middle" font-size="12.5" font-weight="700" fill="#F8FAFC">避坑口诀：避开同行自嗨版块（r/SaaS）· 紧盯 2–3 星差评 · 永不自造营销黑话，用户怎么骂就怎么写标题</text>
+</svg>

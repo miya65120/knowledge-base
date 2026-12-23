@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" width="1000" height="450">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <rect width="1000" height="450" rx="16" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">图 05：国内“超级 App 围墙生态”四端前置情报交叉侦察地图</text>
+
+  <rect x="25" y="66" width="225" height="258" rx="14" fill="#FFF1F2" stroke="#E11D48" stroke-width="2"/>
+  <rect x="42" y="82" width="191" height="28" rx="7" fill="#E11D48"/>
+  <text x="137" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">① 小红书种草与搜词</text>
+  <text x="42" y="136" font-size="12" font-weight="700" fill="#9F1239">工具：下拉词 · 千瓜 · 灰豚</text>
+  <text x="42" y="164" font-size="12" fill="#475569">• 搜“[品类] 避雷 / 平替”</text>
+  <text x="42" y="190" font-size="12" fill="#475569">• 看官方号 vs 素人矩阵铺量</text>
+  <text x="42" y="216" font-size="12" fill="#475569">• 抓带“赞助”的聚光卡位词</text>
+  <text x="42" y="242" font-size="12" fill="#475569">• 扒高赞避雷帖评论区求工具</text>
+  <rect x="42" y="274" width="191" height="32" rx="7" fill="#FFE4E6"/>
+  <text x="137" y="295" text-anchor="middle" font-size="11.5" font-weight="700" fill="#BE123C">核心：看高意向长尾词与封面</text>
+
+  <rect x="267" y="66" width="225" height="258" rx="14" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <rect x="284" y="82" width="191" height="28" rx="7" fill="#059669"/>
+  <text x="379" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">② 微信生态与卧底私域</text>
+  <text x="284" y="136" font-size="12" font-weight="700" fill="#065F46">工具：微信指数 · 腾讯广告库</text>
+  <text x="284" y="164" font-size="12" fill="#475569">• 查品牌/痛点词微信指数趋势</text>
+  <text x="284" y="190" font-size="12" fill="#475569">• 搜一搜看排前 5 公众号长文</text>
+  <text x="284" y="216" font-size="12" fill="#475569">• 腾讯广告库看朋友圈/底栏卡片</text>
+  <text x="284" y="242" font-size="12" fill="#475569">• 小号加竞品微信蹲 7 天朋友圈</text>
+  <rect x="284" y="274" width="191" height="32" rx="7" fill="#D1FAE5"/>
+  <text x="379" y="295" text-anchor="middle" font-size="11.5" font-weight="700" fill="#047857">核心：抄完整私域成交漏斗</text>
+
+  <rect x="509" y="66" width="225" height="258" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="526" y="82" width="191" height="28" rx="7" fill="#2563EB"/>
+  <text x="621" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">③ 抖音 / B 站 / 知乎</text>
+  <text x="526" y="136" font-size="12" font-weight="700" fill="#1E3A8A">工具：巨量创意 · 蝉妈妈</text>
+  <text x="526" y="164" font-size="12" fill="#475569">• 巨量创意看长跑跑量视频脚本</text>
+  <text x="526" y="190" font-size="12" fill="#475569">• 看挂载小程序还是引导私域</text>
+  <text x="526" y="216" font-size="12" fill="#475569">• B 站搜教程看专业用户追问</text>
+  <text x="526" y="242" font-size="12" fill="#475569">• 知乎翻“如何评价/平替”老问题</text>
+  <rect x="526" y="274" width="191" height="32" rx="7" fill="#DBEAFE"/>
+  <text x="621" y="295" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1D4ED8">核心：拆视觉钩子与理性比价</text>
+
+  <rect x="751" y="66" width="224" height="258" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <rect x="768" y="82" width="190" height="28" rx="7" fill="#D97706"/>
+  <text x="863" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">④ 应用商店 + 闲鱼侦察</text>
+  <text x="768" y="136" font-size="12" font-weight="700" fill="#92400E">工具：七麦 · 点点 · 闲鱼搜索</text>
+  <text x="768" y="164" font-size="12" fill="#475569">• 七麦看 iOS 榜单与内购年卡价</text>
+  <text x="768" y="190" font-size="12" fill="#475569">• 翻近 30 天 1–3 星真实差评</text>
+  <text x="768" y="216" font-size="12" fill="#475569">• 闲鱼搜竞品看共享号/代做热度</text>
+  <text x="768" y="242" font-size="12" fill="#475569">• 有人卖代做/破解 = 刚需真痛点</text>
+  <rect x="768" y="274" width="190" height="32" rx="7" fill="#FEF3C7"/>
+  <text x="863" y="295" text-anchor="middle" font-size="11.5" font-weight="700" fill="#B45309">核心：验证真实付费与年卡锚点</text>
+
+  <rect x="45" y="348" width="910" height="74" rx="12" fill="#0F172A"/>
+  <text x="500" y="378" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FDE68A">国内本土定价心理提醒：用户警惕免密月订阅自动续费，偏爱 ¥9.9–¥29.9 体验包 / ¥68–¥198 买断年卡</text>
+  <text x="500" y="404" text-anchor="middle" font-size="12.5" fill="#CBD5E1">标配微信扫码一键登录 + 微信/支付宝付款；客单过百元时，先加主理人微信看朋友圈活人感再下单极为普遍</text>
+</svg>

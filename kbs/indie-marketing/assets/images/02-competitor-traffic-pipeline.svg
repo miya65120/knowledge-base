@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <rect width="1000" height="480" rx="16" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">图 02：竞品流量 5 步拆解流水线与破解 60% Direct“暗流量”</text>
+
+  <!-- Top: 5-step pipeline -->
+  <rect x="25" y="64" width="174" height="162" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="39" y="78" width="146" height="24" rx="6" fill="#2563EB"/>
+  <text x="112" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Step 1 · 定盘子</text>
+  <text x="112" y="124" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E3A8A">Similarweb 插件</text>
+  <text x="112" y="148" text-anchor="middle" font-size="11.5" fill="#475569">看月流量趋势与国家</text>
+  <text x="112" y="170" text-anchor="middle" font-size="11.5" fill="#475569">Wayback 查历史转型</text>
+  <text x="112" y="204" text-anchor="middle" font-size="11" fill="#2563EB">过滤脉冲 vs 常青曲线</text>
+
+  <line x1="199" y1="145" x2="216" y2="145" stroke="#64748B" stroke-width="2"/>
+  <polygon points="222,145 214,140 214,150" fill="#64748B"/>
+
+  <rect x="223" y="64" width="174" height="162" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+  <rect x="237" y="78" width="146" height="24" rx="6" fill="#4F46E5"/>
+  <text x="310" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Step 2 · 扒结构</text>
+  <text x="310" y="124" text-anchor="middle" font-size="12.5" font-weight="700" fill="#312E81">sitemap.xml + site:</text>
+  <text x="310" y="148" text-anchor="middle" font-size="11.5" fill="#475569">看清全站目录家底</text>
+  <text x="310" y="170" text-anchor="middle" font-size="11.5" fill="#475569">/tools /vs /motion</text>
+  <text x="310" y="204" text-anchor="middle" font-size="11" fill="#4F46E5">定位 Top 20 引流页</text>
+
+  <line x1="397" y1="145" x2="414" y2="145" stroke="#64748B" stroke-width="2"/>
+  <polygon points="420,145 412,140 412,150" fill="#64748B"/>
+
+  <rect x="421" y="64" width="174" height="162" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <rect x="435" y="78" width="146" height="24" rx="6" fill="#059669"/>
+  <text x="508" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Step 3 · 辨词源</text>
+  <text x="508" y="124" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065F46">Ahrefs / Semrush</text>
+  <text x="508" y="148" text-anchor="middle" font-size="11.5" fill="#475569">非品牌词高 = SEO 驱动</text>
+  <text x="508" y="170" text-anchor="middle" font-size="11.5" fill="#475569">纯品牌词高 = 社媒种草</text>
+  <text x="508" y="204" text-anchor="middle" font-size="11" fill="#059669">区分拉式 vs 推式流量</text>
+
+  <line x1="595" y1="145" x2="612" y2="145" stroke="#64748B" stroke-width="2"/>
+  <polygon points="618,145 610,140 610,150" fill="#64748B"/>
+
+  <rect x="619" y="64" width="174" height="162" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="633" y="78" width="146" height="24" rx="6" fill="#D97706"/>
+  <text x="706" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Step 4 · 抄渠道库</text>
+  <text x="706" y="124" text-anchor="middle" font-size="12.5" font-weight="700" fill="#92400E">外链与引荐域名</text>
+  <text x="706" y="148" text-anchor="middle" font-size="11.5" fill="#475569">导航站 / Best 盘点文</text>
+  <text x="706" y="170" text-anchor="middle" font-size="11.5" fill="#475569">YouTube 测评与 ?via=</text>
+  <text x="706" y="204" text-anchor="middle" font-size="11" fill="#B45309">复刻同行的合作通讯录</text>
+
+  <line x1="793" y1="145" x2="810" y2="145" stroke="#64748B" stroke-width="2"/>
+  <polygon points="816,145 808,140 808,150" fill="#64748B"/>
+
+  <rect x="817" y="64" width="158" height="162" rx="12" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.8"/>
+  <rect x="830" y="78" width="132" height="24" rx="6" fill="#E11D48"/>
+  <text x="896" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Step 5 · 划边界</text>
+  <text x="896" y="124" text-anchor="middle" font-size="12.5" font-weight="700" fill="#9F1239">反偏差核验</text>
+  <text x="896" y="148" text-anchor="middle" font-size="11.5" fill="#475569">警惕视角偏差</text>
+  <text x="896" y="170" text-anchor="middle" font-size="11.5" fill="#475569">追问失败冷词样本</text>
+  <text x="896" y="204" text-anchor="middle" font-size="11" font-weight="700" fill="#E11D48">单列“证据缺口”</text>
+
+  <!-- Bottom: Cracking Direct 60% Dark Traffic -->
+  <rect x="25" y="250" width="950" height="205" rx="14" fill="#F8FAFC" stroke="#334155" stroke-width="1.8"/>
+  <rect x="45" y="266" width="380" height="28" rx="7" fill="#1E293B"/>
+  <text x="235" y="285" text-anchor="middle" font-size="13" font-weight="700" fill="#F8FAFC">拆解黑箱：为什么爆款 AI 站 Direct 常高达 60%？（Q012）</text>
+
+  <rect x="45" y="310" width="215" height="126" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="152" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#1E40AF">1. 短视频视觉种草</text>
+  <text x="60" y="362" font-size="11.5" fill="#475569">TikTok/Reels 看完演示后</text>
+  <text x="60" y="382" font-size="11.5" fill="#475569">用户自己切浏览器搜域名</text>
+  <text x="60" y="416" font-size="11.5" font-weight="700" fill="#2563EB">查法：搜 TikTok/YT 品牌词</text>
+
+  <rect x="276" y="310" width="215" height="126" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.5"/>
+  <text x="383" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#5B21B6">2. 社群与通讯暗流</text>
+  <text x="291" y="362" font-size="11.5" fill="#475569">微信/Discord/Slack/邮件</text>
+  <text x="291" y="382" font-size="11.5" fill="#475569">转发链接丢失 Referrer</text>
+  <text x="291" y="416" font-size="11.5" font-weight="700" fill="#7C3AED">查法：搜 X 与 Substack 提及</text>
+
+  <rect x="507" y="310" width="215" height="126" rx="10" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.5"/>
+  <text x="614" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#065F46">3. 高复购老用户回访</text>
+  <text x="522" y="362" font-size="11.5" fill="#475569">老用户直接敲网址或书签</text>
+  <text x="522" y="382" font-size="11.5" fill="#475569">天天打开干活（好生意！）</text>
+  <text x="522" y="416" font-size="11.5" font-weight="700" fill="#059669">查法：看停留时长 &gt; 5 分钟</text>
+
+  <rect x="738" y="310" width="217" height="126" rx="10" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.5"/>
+  <text x="846" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#92400E">4. 客户端跳网页支付</text>
+  <text x="753" y="362" font-size="11.5" fill="#475569">桌面端/插件/App 计费与</text>
+  <text x="753" y="382" font-size="11.5" fill="#475569">登录跳回浏览器也会算直访</text>
+  <text x="753" y="416" font-size="11.5" font-weight="700" fill="#D97706">查法：小号实测完整路径</text>
+</svg>

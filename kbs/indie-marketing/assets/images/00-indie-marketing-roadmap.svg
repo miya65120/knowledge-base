@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 630" width="1120" height="630">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="35%" stop-color="#F43F5E"/>
+      <stop offset="70%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1120" height="630" fill="url(#heroBg)"/>
+  <circle cx="1020" cy="95" r="150" fill="#38BDF8" fill-opacity="0.06"/>
+  <circle cx="110" cy="560" r="170" fill="#F43F5E" fill-opacity="0.06"/>
+  <rect x="0" y="0" width="1120" height="6" fill="url(#accentBar)"/>
+
+  <rect x="56" y="42" width="420" height="32" rx="16" fill="#1E3A8A" stroke="#38BDF8" stroke-width="1"/>
+  <text x="266" y="63" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7DD3FC">INDIE PRODUCT MARKETING v2.0 · 公共底座 × 国内 × 海外</text>
+
+  <text x="56" y="122" font-size="36" font-weight="800" fill="#F8FAFC">独立产品营销实战知识库</text>
+  <text x="56" y="156" font-size="15.5" fill="#CBD5E1">绕过 AI 写文案的同质化陷阱：先用 48h 拆透同行流量、赚钱广告与评论区痛点，再按国内与海外两套生态精准获客</text>
+
+  <!-- Pillar 1: Common Base -->
+  <rect x="56" y="192" width="236" height="315" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="74" y="210" width="150" height="26" rx="6" fill="#0284C7"/>
+  <text x="149" y="228" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">第一篇 · 公共底座</text>
+  <text x="74" y="264" font-size="18" font-weight="700" fill="#F8FAFC">通用情报与转化</text>
+  <text x="74" y="292" font-size="12" fill="#94A3B8">国内外通用 · 4 篇核心方法</text>
+  <line x1="74" y1="308" x2="274" y2="308" stroke="#334155" stroke-width="1"/>
+  <text x="74" y="336" font-size="13" fill="#E2E8F0">• AI 时代真实卡点与先后顺序</text>
+  <text x="74" y="366" font-size="13" fill="#E2E8F0">• 前置情报三座大山与反偏差</text>
+  <text x="74" y="396" font-size="13" fill="#E2E8F0">• 官网不炫技术与 PMF 红线</text>
+  <text x="74" y="426" font-size="13" fill="#E2E8F0">• 一手情报 AI 流与 9h 节奏</text>
+  <rect x="74" y="454" width="200" height="34" rx="8" fill="#0C4A6E"/>
+  <text x="174" y="476" text-anchor="middle" font-size="12" font-weight="700" fill="#7DD3FC">80% 底层商业与转化逻辑</text>
+
+  <line x1="294" y1="350" x2="316" y2="350" stroke="#38BDF8" stroke-width="2.5"/>
+  <polygon points="322,350 313,344 313,356" fill="#38BDF8"/>
+
+  <!-- Pillar 2: China Domestic -->
+  <rect x="324" y="192" width="236" height="315" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FB7185" stroke-width="1.8"/>
+  <rect x="342" y="210" width="150" height="26" rx="6" fill="#E11D48"/>
+  <text x="417" y="228" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">第二篇 · 国内作战</text>
+  <text x="342" y="264" font-size="18" font-weight="700" fill="#F8FAFC">微信 × 小红书全域</text>
+  <text x="342" y="292" font-size="12" fill="#94A3B8">中国本土生态 · 6 篇实操</text>
+  <line x1="342" y1="308" x2="542" y2="308" stroke="#334155" stroke-width="1"/>
+  <text x="342" y="336" font-size="13" fill="#E2E8F0">• 小红书 SEO × 微信双向闭环</text>
+  <text x="342" y="366" font-size="13" fill="#E2E8F0">• 搜一搜 · 视频号直播 · 小报童</text>
+  <text x="342" y="396" font-size="13" fill="#E2E8F0">• 知乎/微博与豆包元宝 GEO</text>
+  <text x="342" y="426" font-size="13" fill="#E2E8F0">• 抖音/B站/即刻与闲鱼测付费</text>
+  <rect x="342" y="454" width="200" height="34" rx="8" fill="#881337"/>
+  <text x="442" y="476" text-anchor="middle" font-size="12" font-weight="700" fill="#FECDD3">围墙生态 · 私域与合规防封</text>
+
+  <line x1="562" y1="350" x2="584" y2="350" stroke="#34D399" stroke-width="2.5"/>
+  <polygon points="590,350 581,344 581,356" fill="#34D399"/>
+
+  <!-- Pillar 3: Global Overseas -->
+  <rect x="592" y="192" width="236" height="315" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#34D399" stroke-width="1.8"/>
+  <rect x="610" y="210" width="150" height="26" rx="6" fill="#059669"/>
+  <text x="685" y="228" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">第三篇 · 海外出海</text>
+  <text x="610" y="264" font-size="18" font-weight="700" fill="#F8FAFC">全球社区 · UGC · 造词</text>
+  <text x="610" y="292" font-size="12" fill="#94A3B8">Global 生态 · 5 篇实操</text>
+  <line x1="610" y1="308" x2="810" y2="308" stroke="#334155" stroke-width="1"/>
+  <text x="610" y="336" font-size="13" fill="#E2E8F0">• Similarweb/Meta/Reddit 情报</text>
+  <text x="610" y="366" font-size="13" fill="#E2E8F0">• 领英私信/Fiverr 找前 10 用户</text>
+  <text x="610" y="396" font-size="13" fill="#E2E8F0">• TikTok Creator Farm 白名单</text>
+  <text x="610" y="426" font-size="13" fill="#E2E8F0">• 反向 SEO 造词增长与英文 GEO</text>
+  <rect x="610" y="454" width="200" height="34" rx="8" fill="#064E3B"/>
+  <text x="710" y="476" text-anchor="middle" font-size="12" font-weight="700" fill="#6EE7B7">开放网页 · 订阅制与放量红线</text>
+
+  <line x1="830" y1="350" x2="852" y2="350" stroke="#F59E0B" stroke-width="2.5"/>
+  <polygon points="858,350 849,344 849,356" fill="#F59E0B"/>
+
+  <!-- Pillar 4: Dual Cases & Toolkit -->
+  <rect x="860" y="192" width="204" height="315" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#F59E0B" stroke-width="1.8"/>
+  <rect x="876" y="210" width="160" height="26" rx="6" fill="#D97706"/>
+  <text x="956" y="228" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">第四篇 · 案例与工具箱</text>
+  <text x="876" y="264" font-size="18" font-weight="700" fill="#F8FAFC">正反案例与模板</text>
+  <text x="876" y="292" font-size="12" fill="#94A3B8">双市场对照 · 6 篇</text>
+  <line x1="876" y1="308" x2="1048" y2="308" stroke="#334155" stroke-width="1"/>
+  <text x="876" y="336" font-size="13" fill="#E2E8F0">• Higgsfield 造词增长专章</text>
+  <text x="876" y="366" font-size="13" fill="#E2E8F0">• AFFiNE × HeyGen/Gamma</text>
+  <text x="876" y="396" font-size="13" fill="#E2E8F0">• 国内 4 原型与失败复盘</text>
+  <text x="876" y="426" font-size="13" fill="#E2E8F0">• 三栏工具表与 48h 检查单</text>
+  <rect x="876" y="454" width="172" height="34" rx="8" fill="#78350F"/>
+  <text x="962" y="476" text-anchor="middle" font-size="12" font-weight="700" fill="#FDE68A">已证路径 · 边界 · 缺口</text>
+
+  <rect x="56" y="538" width="1008" height="54" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+  <text x="560" y="570" text-anchor="middle" font-size="14" font-weight="600" fill="#E2E8F0">全库铁律：80% 公共底层通用，20% 国内外本土化定制 ｜ 严守「已证实路径 · 成立边界 · 证据缺口」三分离</text>
+</svg>

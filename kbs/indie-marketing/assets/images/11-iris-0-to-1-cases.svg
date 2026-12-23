@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 490" width="1000" height="490">
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+  <rect width="1000" height="490" rx="16" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">图 11：流量 ≠ 赚钱——AFFiNE 反面教训、HeyGen/Gamma 0→1 与 PMF 红线（生姜 Iris 复盘）</text>
+
+  <!-- Card 1: AFFiNE Anti-pattern -->
+  <rect x="25" y="64" width="305" height="252" rx="14" fill="#FFF1F2" stroke="#E11D48" stroke-width="2"/>
+  <rect x="43" y="80" width="269" height="28" rx="7" fill="#E11D48"/>
+  <text x="177" y="99" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">✗ 反面教材：AFFiNE（8 万+ Star）</text>
+  <text x="43" y="132" font-size="12.5" font-weight="700" fill="#9F1239">融资千万美金 → 仅赚几十万美金</text>
+  <text x="43" y="158" font-size="12" fill="#475569">• 定位发散：To B/C/大客户全想做</text>
+  <text x="43" y="182" font-size="12" fill="#475569">• 官网炫底层框架（BlockSuite）无场景</text>
+  <text x="43" y="206" font-size="12" fill="#475569">• 狂抄 30 分钟高级功能，10 分钟人已走</text>
+  <rect x="43" y="236" width="269" height="62" rx="8" fill="#FFE4E6"/>
+  <text x="177" y="260" text-anchor="middle" font-size="12" font-weight="700" fill="#9F1239">对照：NocoBase 仅 2–3 万 Star</text>
+  <text x="177" y="282" text-anchor="middle" font-size="12" font-weight="700" fill="#BE123C">商业化跑通 → 年赚 1,000–2,000 万元</text>
+
+  <!-- Card 2: HeyGen -->
+  <rect x="348" y="64" width="304" height="252" rx="14" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <rect x="366" y="80" width="268" height="28" rx="7" fill="#059669"/>
+  <text x="500" y="99" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">✓ 正面标杆 1：HeyGen（ARR 1 亿$）</text>
+  <text x="366" y="132" font-size="12.5" font-weight="700" fill="#065F46">先验真付费 → 死磕单场景 → 极速转化</text>
+  <text x="366" y="158" font-size="12" fill="#334155">• 先去“全球版闲鱼”Fiverr 开店接单</text>
+  <text x="366" y="182" font-size="12" fill="#334155">• $30 对标 $100 月接 30 单验出真刚需</text>
+  <text x="366" y="206" font-size="12" fill="#334155">• 半年 1,800 场访谈（创始人亲做 973 场）</text>
+  <rect x="366" y="236" width="268" height="62" rx="8" fill="#D1FAE5"/>
+  <text x="500" y="260" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">把“注册 → Aha → 付款”压进 3 分钟</text>
+  <text x="500" y="282" text-anchor="middle" font-size="11.5" fill="#047857">死磕“数字人出镜口播”单一场景</text>
+
+  <!-- Card 3: Gamma -->
+  <rect x="670" y="64" width="305" height="252" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="688" y="80" width="269" height="28" rx="7" fill="#2563EB"/>
+  <text x="822" y="99" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">✓ 正面标杆 2：Gamma（敢踩刹车）</text>
+  <text x="688" y="132" font-size="12.5" font-weight="700" fill="#1E3A8A">PH 周注册飙到 3,000 → 98% 当场流失</text>
+  <text x="688" y="158" font-size="12" fill="#334155">• 发现编辑超 10 分钟激活率不到 10%</text>
+  <text x="688" y="182" font-size="12" fill="#334155">• 果断停掉一切增长动作整整 3 个月</text>
+  <text x="688" y="206" font-size="12" fill="#334155">• 半年上千场访谈 + All-in AI 重改激活</text>
+  <rect x="688" y="236" width="269" height="62" rx="8" fill="#DBEAFE"/>
+  <text x="822" y="260" text-anchor="middle" font-size="12" font-weight="700" fill="#1E40AF">2023 初迎来真正爆发式增长</text>
+  <text x="822" y="282" text-anchor="middle" font-size="11.5" fill="#1D4ED8">注册数是虚的，留存与付费才是真的</text>
+
+  <!-- Bottom: PMF Conversion Thresholds & Scaling Guardrails -->
+  <rect x="25" y="338" width="950" height="130" rx="14" fill="#0F172A"/>
+  <text x="50" y="368" font-size="14" font-weight="700" fill="#38BDF8">出海 0→1 必守两条硬刻度：注册转付费 PMF 红线 &amp; 放量资金门槛</text>
+
+  <rect x="50" y="384" width="160" height="66" rx="8" fill="#1E293B" stroke="#34D399" stroke-width="1.3"/>
+  <text x="130" y="408" text-anchor="middle" font-size="12" fill="#94A3B8">2C 普通消费</text>
+  <text x="130" y="434" text-anchor="middle" font-size="16" font-weight="800" fill="#34D399">&gt; 1.5%</text>
+
+  <rect x="225" y="384" width="160" height="66" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="305" y="408" text-anchor="middle" font-size="12" fill="#94A3B8">2ProC 专业个人</text>
+  <text x="305" y="434" text-anchor="middle" font-size="16" font-weight="800" fill="#38BDF8">5% – 8%</text>
+
+  <rect x="400" y="384" width="160" height="66" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="480" y="408" text-anchor="middle" font-size="12" fill="#94A3B8">2SMB 中小企业</text>
+  <text x="480" y="434" text-anchor="middle" font-size="16" font-weight="800" fill="#FBBF24">10% – 15%</text>
+
+  <rect x="580" y="384" width="372" height="66" rx="8" fill="#1E293B" stroke="#FB7185" stroke-width="1.3"/>
+  <text x="600" y="408" font-size="12" font-weight="700" fill="#FECDD3">放量节制纪律：</text>
+  <text x="600" y="428" font-size="11.5" fill="#E2E8F0">• ARR &lt; $50万前不上重广告、绝不找代投（月烧 $1万）</text>
+  <text x="600" y="444" font-size="11.5" fill="#E2E8F0">• 实打实赚到 $100万现金前不开海外办公室</text>
+</svg>
